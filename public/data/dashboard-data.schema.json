@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dashboard-data.schema.json",
+  "title": "Kobi Levi Design growth dashboard data",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schemaVersion",
+    "meta",
+    "sources",
+    "targets",
+    "links",
+    "posts",
+    "audience",
+    "snapshots",
+    "linkedin",
+    "searchConsole",
+    "paid",
+    "benchmark",
+    "tests",
+    "weekly"
+  ],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "meta": {
+      "type": "object",
+      "required": ["brand", "timezone", "dataThrough", "dataThroughLabel", "asOf", "winStart", "winEnd", "longTermBy", "retentionSeconds", "ageBands", "about", "conventions"],
+      "properties": {
+        "dataThrough": { "type": "string", "description": "YYYY-MM-DD. Latest reading date." },
+        "asOf": { "type": "string" },
+        "winStart": { "type": "string", "description": "KPI window start. Pacing baseline date." },
+        "winEnd": { "type": "string", "description": "KPI window end. Pacing target date." },
+        "longTermBy": { "type": "string" },
+        "retentionSeconds": {
+          "type": "array",
+          "items": { "type": "number" },
+          "description": "Seconds each posts[].ret point refers to. Must include 3. Current order is 0, 1, 2, 3, 5."
+        },
+        "ageBands": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Labels for audience age percentages, in order. Current labels are 18-24, 25-34, 35-44, 45-54, 55+."
+        }
+      }
+    },
+    "sources": {
+      "type": "object",
+      "description": "Prose source and read date for each collection. Shown in tooltips. Do not drop these when refreshing numbers.",
+      "required": ["dataThrough", "posts", "audience", "baselines", "gscDaily", "gscFixed", "paid", "benchmark", "tests", "weekly", "pacing"]
+    },
+    "targets": {
+      "type": "object",
+      "required": ["tiktokMedianViews", "tiktokFollowers", "linkedinPosts", "linkedinFollowers", "inquiries"],
+      "properties": {
+        "tiktokMedianViews": { "$ref": "#/$defs/countTarget" },
+        "tiktokFollowers": { "$ref": "#/$defs/countTarget" },
+        "linkedinPosts": { "$ref": "#/$defs/countTarget" },
+        "linkedinFollowers": { "$ref": "#/$defs/countTarget" },
+        "inquiries": {
+          "type": "object",
+          "required": ["label", "trackingOnly", "target", "source"],
+          "properties": { "target": { "type": "null" }, "trackingOnly": { "const": true } }
+        }
+      }
+    },
+    "posts": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/post" } },
+    "audience": {
+      "type": "object",
+      "description": "Keyed by TikTok post id. Omit a post when Studio has no audience export.",
+      "additionalProperties": { "$ref": "#/$defs/audience" }
+    },
+    "snapshots": {
+      "type": "object",
+      "required": ["tiktokFollowers", "linkedinFollowers", "linkedinPosts", "inquiries"],
+      "properties": {
+        "tiktokFollowers": { "type": "array", "items": { "$ref": "#/$defs/snap" } },
+        "linkedinFollowers": { "type": "array", "items": { "$ref": "#/$defs/snap" } },
+        "linkedinPosts": { "type": "array", "items": { "$ref": "#/$defs/snap" } },
+        "inquiries": { "type": "array", "items": { "$ref": "#/$defs/snap" } }
+      }
+    },
+    "linkedin": {
+      "type": "object",
+      "required": ["windowPosts", "account"],
+      "properties": {
+        "account": {
+          "type": "object",
+          "required": ["profileViewers", "postImpressions", "source"]
+        },
+        "windowPosts": { "type": "array", "items": { "$ref": "#/$defs/liPost" } }
+      }
+    },
+    "searchConsole": {
+      "type": "object",
+      "required": ["property", "start", "clicks", "impressions", "fixedWindows"],
+      "properties": {
+        "start": { "type": "string", "description": "Date of clicks[0] and impressions[0], YYYY-MM-DD." },
+        "clicks": { "type": "array", "items": { "type": "integer" } },
+        "impressions": { "type": "array", "items": { "type": "integer" }, "description": "Same length as clicks, one integer per day." },
+        "fixedWindows": {
+          "type": "object",
+          "additionalProperties": { "$ref": "#/$defs/gscWindow" },
+          "description": "Pre-aggregated Search Console tables. Cells are strings, as exported, including thousands separators. Not cut by the dashboard date filter."
+        }
+      }
+    },
+    "paid": {
+      "type": "object",
+      "required": ["sep2025", "facts"],
+      "properties": {
+        "sep2025": {
+          "type": "object",
+          "required": ["spend", "impressions", "clicks", "profileVisits", "follows"]
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["item", "finding", "source"]
+          }
+        }
+      }
+    },
+    "benchmark": {
+      "type": "object",
+      "required": ["readLabel", "accounts"],
+      "properties": { "accounts": { "type": "array", "items": { "$ref": "#/$defs/bench" } } }
+    },
+    "tests": {
+      "type": "object",
+      "required": ["items", "baseline"],
+      "properties": {
+        "baseline": {
+          "type": "object",
+          "required": ["source", "rows", "median_ret3s", "median_completion", "median_follows"]
+        }
+      }
+    },
+    "weekly": {
+      "type": "array",
+      "description": "Sunday reports, newest or oldest as appended. The daily job can leave this array unchanged.",
+      "items": {
+        "type": "object",
+        "required": ["week", "reportDate", "headline", "kpis", "account", "posts", "weekTotals", "site", "siteNotes", "bench", "recs", "sources"]
+      }
+    }
+  },
+  "$defs": {
+    "countTarget": {
+      "type": "object",
+      "required": ["label", "baseline", "target", "targetLabel", "by", "perDay", "source"],
+      "properties": {
+        "baseline": { "type": "number" },
+        "target": { "type": "number" },
+        "perDay": { "type": "boolean", "description": "When true, the pace line also states how much per day is still required." },
+        "longTerm": { "type": "number" },
+        "longTermBy": { "type": "string" }
+      }
+    },
+    "snap": {
+      "type": "object",
+      "required": ["date", "v", "note"],
+      "properties": {
+        "date": { "type": "string" },
+        "v": { "type": "number" },
+        "note": { "type": "string", "description": "Source and read date for this snapshot. Shown on the KPI tile." }
+      }
+    },
+    "post": {
+      "type": "object",
+      "required": ["id", "date", "code", "name", "shoe", "fmt", "paid", "views", "likes", "comments", "shares", "saves", "avgWatch", "completion", "follows", "reach", "profileViews", "ret"],
+      "properties": {
+        "fmt": { "enum": ["Video", "Carousel", "Unknown"] },
+        "paid": { "type": "boolean", "description": "True for the F1 boost and the Sep 2025 Heels ads. Organic KPIs exclude these." },
+        "avgWatch": { "type": ["number", "null"] },
+        "completion": { "type": ["number", "null"] },
+        "follows": { "type": ["number", "null"] },
+        "reach": { "type": ["number", "null"] },
+        "profileViews": { "type": ["number", "null"] },
+        "ret": {
+          "type": ["array", "null"],
+          "items": { "type": "number" },
+          "description": "Percent still watching at each meta.retentionSeconds point, or null when Studio showed no curve."
+        },
+        "unreliable": { "type": "boolean" },
+        "reliabilityNote": { "type": "string" }
+      }
+    },
+    "audience": {
+      "type": "object",
+      "required": ["age", "newViewers", "nonFollowers", "countries", "traffic"],
+      "properties": {
+        "age": { "type": "array", "items": { "type": "number" } },
+        "female": { "type": "number" },
+        "male": { "type": "number" },
+        "countries": { "type": "array", "items": { "type": "array", "minItems": 2, "maxItems": 2 } },
+        "traffic": { "type": "array", "items": { "type": "array", "minItems": 2, "maxItems": 2 } }
+      }
+    },
+    "liPost": {
+      "type": "object",
+      "required": ["n", "date", "dateNote", "title", "url", "impressions", "inNetworkPct", "outNetworkPct", "membersReached", "profileViewers", "followersGained", "socialEngagements", "engRate", "metricsNote"]
+    },
+    "gscWindow": {
+      "type": "object",
+      "required": ["range", "clicks", "impressions", "ctr", "position", "queries", "pages", "countries", "devices"],
+      "properties": {
+        "queries": { "type": "array", "description": "Rows of [query, clicks, impressions, ctr, position], all strings." },
+        "pages": { "type": "array", "description": "Rows of [page, clicks, impressions, ctr, position]." },
+        "countries": { "type": "array", "description": "Rows of [country, clicks, impressions, ctr, position]." },
+        "devices": { "type": "array", "description": "Rows of [device, clicks, impressions, ctr, position]." }
+      }
+    },
+    "bench": {
+      "type": "object",
+      "required": ["group", "account", "platform", "handle", "url", "followers", "likes", "posts", "posts30", "freq", "recentN", "medianViews", "medianPct", "topDate", "topTopic", "topViews", "topUrl", "inChart", "source", "notes"],
+      "properties": {
+        "followers": { "type": ["number", "null"] },
+        "likes": { "type": ["number", "null"] },
+        "posts": { "type": ["number", "null"] },
+        "posts30": { "type": ["number", "null"] },
+        "recentN": { "type": ["number", "null"] },
+        "medianViews": { "type": ["number", "null"] },
+        "medianPct": { "type": ["number", "null"] },
+        "topViews": { "type": ["number", "null"] },
+        "inChart": { "type": "boolean" }
+      }
+    }
+  }
+}
