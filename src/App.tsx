@@ -86,6 +86,7 @@ function Dashboard({ data }: { data: DashboardData }) {
             <strong>Paid, always flagged</strong>
             <span>F1 boost · 20 Nov 2026</span>
             <span>9 Heels ads · 16–17 Sep 2025</span>
+            <span>Sketch-to-shoe Promote · from 29 Nov 2026 (pending)</span>
           </div>
           <button type="button" className="text-btn" onClick={showPaid}>Show all paid posts</button>
           <button type="button" className="text-btn" onClick={reset}>Reset filters</button>

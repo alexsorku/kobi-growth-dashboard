@@ -57,7 +57,8 @@
       "tests.items": "tests",
       "tests.baseline": "TEST_BASELINE",
       "weekly": "WEEKLY"
-    }
+    },
+    "lastUpdated": "2026-11-29 19:51 Asia/Jerusalem"
   },
   "sources": {
     "dataThrough": "TikTok Studio read 29 Nov 2026 07:57 (Asia/Jerusalem); Search Console final to 27 Nov 2026",
@@ -66,15 +67,15 @@
     "audience": "TikTok Studio audience and traffic CSVs (audience_2026-11-28.csv, traffic_2026-11-28.csv), read 28 Nov 2026. Top 5 countries and top 4 traffic sources per post, % of viewers. Bird post (7711268348696235286) audience: Alex's Studio screenshot, 28 Nov (gender shown only as \"mostly female\", so no %). R3 and 7550533573137255713 have no audience data in Studio.",
     "tiktokFollowers": "TikTok followers: ~16 Nov = approximate baseline (KPI tracker, master brief); 23 Nov = KPI tracker Weekly Snapshot week 1; 28 Nov = TikTok public profile, read 28 Nov 2026. 29 Nov: TikTok Studio account page, read 29 Nov 2026 07:57 Israel time.",
     "linkedin": "LinkedIn: 651 followers and 0 posts = baseline (KPI tracker, approximate mid-Nov). 657 followers, account dashboard and post metrics: Kobi Platforms LinkedIn screenshots, 28 Nov 2026 at 15:06 Israel time. Verified. 29 Nov follower snapshot: Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time (verified, +2% 7d).",
-    "inquiries": "Inquiries: KPI tracker, Inquiry Log (ongoing) tab has no rows, read 28 Nov 2026. 29 Nov read: header only, no rows.",
+    "inquiries": "Inquiries: KPI tracker, Inquiry Log (ongoing) tab has no rows, read 28 Nov 2026. 29 Nov read: header only, no rows (count 0, kept as is). From 29 Nov 2026, start counting inquiries from GA4 generate_lead (CF7 form 640), GTM version \"Inquiry tracking: CF7 generate_lead (29 Nov)\", per Growth Marketing Manager 29 Nov 2026. WooCommerce purchases are not tracked yet. No GA4 generate_lead count has been read yet.",
     "baselines": "Baselines for pacing (KPI tracker, approximate mid-Nov): TikTok median views 112, TikTok followers 9, LinkedIn followers 651, LinkedIn posts 0.",
     "gscDaily": "Google Search Console, sc-domain:kobilevidesign.com, daily clicks and impressions from 30 Aug 2026, final days to 26 Nov 2026, read 28 Nov 2026.",
     "gscFixed": "Search Console fixed windows (28 days 30 Oct - 26 Nov, 90 days 29 Aug - 26 Nov), read 28 Nov 2026. Not date-filtered.",
-    "paid": "TikTok for Business API (ad account Kobi Levi0909, read 28 Nov 2026): lifetime spend $172.75 on 16-19 Sep 2025, 61,403 impressions, 352 clicks, 145 profile visits, 4 follows. $0 in the last 30 days. Paid-tab rows: TikTok for Business, KPI tracker and Growth Marketing Manager, read 28 Nov 2026.",
+    "paid": "TikTok for Business API (ad account Kobi Levi0909, read 28 Nov 2026): lifetime spend $172.75 on 16-19 Sep 2025, 61,403 impressions, 352 clicks, 145 profile visits, 4 follows. $0 in the last 30 days as of that 28 Nov read. Paid-tab rows: TikTok for Business, KPI tracker and Growth Marketing Manager, read 28 Nov 2026. Added 29 Nov 2026 (Growth Marketing Manager): in-app TikTok Promote of Sketch-to-shoe (7710614763914398998), $50 / 7 days, US, women 18-44, follower goal, charged in EUR (about €43-47), set up 29 Nov 2026, pending TikTok approval. Metrics (spend, views, follows, cost per follow, follows per 1,000 views) are pending (null) until Kobi Platforms sends numbers on 30 Nov and 6 Dec 2026. The post's organic numbers before the Promote stay in the organic baseline (posts[].paid remains false).",
     "benchmark": "Public benchmark of the approved watchlist vs Kobi, read 28 Nov 2026 (Asia/Jerusalem). TikTok account totals: official public profile pages. TikTok recent views: public embed lists; last-10 median is the 10 most recent videos by date (older pins excluded). Kobi median views: organic TikTok Studio posts 17-27 Nov (F1 paid boost excluded); public last-10 median is also 125. Instagram: official profile cards via web search, 28 Nov 2026 (post-level views not visible without sign-in; sign-in was not used). LinkedIn: official company page descriptions, 28 Nov 2026, followers only. A missing figure was left null and was not estimated.",
     "tests": "00_Kobi Posting Calendar (read 28 Nov 2026) and Alex, 28 Nov. K17 is not yet posted; scores stay empty until 72 hours after it goes live. 3-second hold for that test is compared with R0 Gum-heel runway (12%), TikTok Studio, read 28 Nov 2026, not the process-opener median. Opener pending Alex's OK: street-worn or a macro studio opener. The gum-heel close-up is for EE1 on 24 Dec (Alex, 28 Nov), not this test. EE1 is not a test slot. Baseline rows: TikTok Studio, posts_2026-11-28.csv, read 28 Nov 2026. Organic process-opener posts.",
     "weekly": "Sunday weekly deep report for 22-28 Nov 2026, written 29 Nov 2026. The daily routine does not have to edit this array. Text is stored as written, including its own rounded figures.",
-    "pacing": "Straight line from the KPI-tracker baseline on 17 Nov 2026 (winStart) to the 16 Dec 2026 target (winEnd). On pace when the current reading is at or above the line. Percent of target is current / target (the weekly report's '21% of target' is 125 / 600)."
+    "pacing": "Straight line from the KPI-tracker baseline on 17 Nov 2026 (winStart) to the 16 Dec 2026 target (winEnd). On pace when the current reading is at or above the line. Percent of target is current / target (the weekly report's '21% of target' is 125 / 600). From 29 Nov 2026 the 16 Dec follower targets used for pacing are TikTok 150 and LinkedIn 700. Stretch values (TikTok 300, LinkedIn 750) are shown on the target label and are not used for the pace line. Targets updated by the Growth Marketing Manager, 29 Nov 2026."
   },
   "targets": {
     "tiktokMedianViews": {
@@ -89,14 +90,13 @@
     "tiktokFollowers": {
       "label": "TikTok followers",
       "baseline": 9,
-      "target": 300,
-      "stretch": true,
-      "targetLabel": "300 stretch",
+      "target": 150,
+      "targetLabel": "150 (stretch 300)",
       "by": "2026-12-16",
       "longTerm": 5000,
       "longTermBy": "2027-03-16",
       "perDay": true,
-      "source": "Baseline 9: KPI tracker, approximate mid-Nov. Stretch target 300 by 16 Dec 2026. Long term 5,000 by 16 Mar 2027."
+      "source": "Baseline 9: KPI tracker, approximate mid-Nov. Target 150 by 16 Dec 2026 (Growth Marketing Manager, 29 Nov 2026; previously the 16 Dec figure was the 300 stretch). Stretch 300. Long term 5,000 by 16 Mar 2027."
     },
     "linkedinPosts": {
       "label": "LinkedIn posts",
@@ -110,19 +110,19 @@
     "linkedinFollowers": {
       "label": "LinkedIn followers",
       "baseline": 651,
-      "target": 750,
-      "targetLabel": "750",
+      "target": 700,
+      "targetLabel": "700 (stretch 750)",
       "by": "2026-12-16",
       "longTerm": 1500,
       "longTermBy": "2027-03-16",
       "perDay": true,
-      "source": "Baseline 651: KPI tracker, approximate mid-Nov. Target 750 by 16 Dec 2026. Long term 1,500 by 16 Mar 2027."
+      "source": "Baseline 651: KPI tracker, approximate mid-Nov. Target 700 by 16 Dec 2026 (Growth Marketing Manager, 29 Nov 2026; previously 750). Stretch 750. Long term 1,500 by 16 Mar 2027."
     },
     "inquiries": {
       "label": "Inquiries",
       "trackingOnly": true,
       "target": null,
-      "source": "Tracking only, no numeric target set. KPI tracker Inquiry Log."
+      "source": "Tracking only, no numeric target set. From 29 Nov 2026 the source is GA4 generate_lead from CF7 form 640, GTM version \"Inquiry tracking: CF7 generate_lead (29 Nov)\". WooCommerce purchases are not tracked yet. Existing KPI tracker Inquiry Log counts are kept as is (0 rows as of the 28 and 29 Nov 2026 reads). No GA4 generate_lead count has been read yet."
     }
   },
   "links": [
@@ -2951,6 +2951,20 @@
         "item": "F1 boost",
         "finding": "Carousel from 20 Nov, 1,799 views and 29 new followers. Cost unknown: it does not appear in the ad account, so it needs a receipt or the TikTok app Promote history.",
         "source": "TikTok Studio, 28 Nov 2026; Growth Marketing Manager"
+      },
+      {
+        "item": "Sketch-to-shoe Promote (pending)",
+        "finding": "In-app TikTok Promote of Sketch-to-shoe (TikTok item 7710614763914398998, code Sketch #1). $50 budget, 7 days, US, women 18-44, follower goal. Charged in EUR, about €43-47. Set up 29 Nov 2026. Status: pending TikTok approval. Kobi Platforms will send numbers on 30 Nov and 6 Dec 2026. Metrics to track, all pending (null) until those reads: spend, views, follows, cost per follow, follows per 1,000 views. Benchmark: F1 (7710167159288335639) at 16 follows per 1,000 views. The post's organic numbers before the Promote stay in the organic baseline (posts[].paid remains false on this item).",
+        "source": "Growth Marketing Manager, 29 Nov 2026",
+        "status": "pending TikTok approval",
+        "postId": "7710614763914398998",
+        "budgetUsd": 50,
+        "durationDays": 7,
+        "spend": null,
+        "views": null,
+        "follows": null,
+        "costPerFollow": null,
+        "followsPer1000Views": null
       },
       {
         "item": "Ad account spend, lifetime",
