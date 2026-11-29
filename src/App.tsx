@@ -126,7 +126,7 @@ function FilterGroup<T extends string>({ label, value, options, onChange }: { la
 function AppBody() {
   const [state, setState] = useState<LoadState>({ status: 'loading' })
   useEffect(() => {
-    const url = `${import.meta.env.BASE_URL}data/dashboard-data.json`
+    const url = `${import.meta.env.BASE_URL}data/dashboard-data.json?v=${Date.now()}`
     fetch(url, { cache: 'no-store' })
       .then(async (response) => {
         if (!response.ok) throw new Error(`Could not load ${url} (${response.status}).`)

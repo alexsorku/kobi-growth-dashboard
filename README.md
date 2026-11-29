@@ -13,7 +13,7 @@ npm install
 npm run dev
 ```
 
-Open [http://127.0.0.1:43123](http://127.0.0.1:43123).
+Open [http://127.0.0.1:43123/kobi-growth-dashboard/](http://127.0.0.1:43123/kobi-growth-dashboard/).
 
 ```bash
 npm test
@@ -26,15 +26,13 @@ npm run preview
 
 ## Deploy it, and get a shareable URL
 
-1. Run `npm run build`.
-2. Upload the `dist/` folder to any static host. Netlify Drop, Cloudflare Pages, S3, or GitHub Pages all work. The app is one page, so the host does not need a single-page-app redirect.
-3. The host URL is the shareable link. Theme choice is stored in the browser.
+The live site is GitHub Pages: [https://alexsorku.github.io/kobi-growth-dashboard/](https://alexsorku.github.io/kobi-growth-dashboard/).
 
-The site has no authentication. Anyone with the URL can read the figures. Use an unlisted project or a private bucket if this should not be public.
+Vite’s `base` is `/kobi-growth-dashboard/`. The data file is requested from `import.meta.env.BASE_URL` plus `data/dashboard-data.json`, with a `?v=<timestamp>` query so Pages does not keep a stale copy. `public/_headers` is not applied by GitHub Pages. `?theme=dark` and `?theme=light` still set the theme.
 
-Paths are relative (`base: './'`), so the folder can also be served from a subpath.
+A push to `main` runs `.github/workflows/deploy.yml` (`npm ci && npm run build`, then the Pages deploy actions). Pages must be set to deploy from GitHub Actions.
 
-To keep a replaced data file from sitting in a CDN cache, serve `data/dashboard-data.json` with `Cache-Control: no-cache`. `public/_headers` does this for Netlify and Cloudflare Pages. The app also requests the file with `cache: 'no-store'`.
+The site has no authentication. Anyone with the URL can read the figures.
 
 ## Daily data refresh
 
@@ -44,10 +42,7 @@ Replace **one file**, then redeploy:
 
 Do not edit the React code for a routine refresh. The dashboard does not bake the figures into the JavaScript bundle. After a deploy, the browser loads that JSON at startup.
 
-Two ways to ship the new file:
-
-- Replace `public/data/dashboard-data.json`, run `npm run build`, and upload `dist/` again.
-- On a host that is already deployed, replace only `data/dashboard-data.json` inside the published folder (the built copy of this file) and reload. No rebuild is required.
+Ship a refresh by replacing `public/data/dashboard-data.json` and pushing `main`. The Pages workflow rebuilds and publishes `dist/`. The browser asks for the JSON with a new `?v=` timestamp on each load.
 
 Keep `schemaVersion` at `1`. The full contract is [`public/data/dashboard-data.schema.json`](public/data/dashboard-data.schema.json). `meta.conventions` inside the JSON restates the rules a job needs if it never opens this README. `meta.legacyKeys` maps each JSON path back to the old TypeScript constant name (`POSTS`, `AUD`, `TT_FOLLOWERS`, and the rest).
 
