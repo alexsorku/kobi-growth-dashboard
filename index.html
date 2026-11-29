@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kobi Levi Design · Growth data dashboard</title>
+    <script>
+      try {
+        var params = new URLSearchParams(location.search)
+        var query = params.get('theme')
+        var stored = localStorage.getItem('kobi-dash-theme')
+        var theme = query === 'light' || query === 'dark' ? query : (stored === 'light' || stored === 'dark' ? stored : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'))
+        if (query === 'light' || query === 'dark') localStorage.setItem('kobi-dash-theme', query)
+        document.documentElement.setAttribute('data-theme', theme)
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
