@@ -58,25 +58,25 @@
    "tests.baseline": "TEST_BASELINE",
    "weekly": "WEEKLY"
   },
-  "lastUpdated": "2026-11-30 08:42 Asia/Jerusalem"
+  "lastUpdated": "2026-11-30 16:36 Asia/Jerusalem"
  },
  "sources": {
-  "dataThrough": "TikTok Studio and public profile recheck 30 Nov 2026 08:37 (Asia/Jerusalem); Search Console final to 28 Nov 2026",
+  "dataThrough": "TikTok Studio and public profile recheck 30 Nov 2026 08:37 (Asia/Jerusalem); TikTok Promote figures from Kobi Platforms/GMM, TikTok app on Alex's phone, 30 Nov 2026 16:16; GTM-PMC9R58 Version 49 published 30 Nov 2026 16:01; Search Console final to 28 Nov 2026",
   "posts": "TikTok Studio per-post analytics, /workspace/kobi-tiktok-analytics/posts_2026-11-28.csv, read 28 Nov 2026. Reach above 1,000 is rounded by Studio. Format and shoe: posting calendar / earlier Page data (28 Nov). Profile views: only the Bird post (Alex's Studio screenshot, 28 Nov). Paid: F1 (20 Nov carousel) was a paid boost; the 9 Sep 2025 \"You Never Had Heels\" posts are ads. K6 (7713208845983583510, Listen to the bench) and K12 (7712141590059420950, museum carousel) rechecked in TikTok Studio 30 Nov 2026 08:37 Israel time by opening the post URLs directly; both are organic (paid false). Like/comment/share/save counters were unlabelled on both posts. For the organic median of posts published 17 Nov 2026 onward, Sketch-to-shoe (7710614763914398998) uses its pre-promote organic 125 views (28 Nov Studio read), not the 261 total read in Studio on 30 Nov ~08:40, which may include Promote delivery.",
   "k12": "K12 museum carousel (photo), item 7712141590059420950, https://www.tiktok.com/@kobilevidesign/photo/7712141590059420950, posted 28 Nov 2026. Caption: 'My shoes on show at Museum Weißenfels in Germany…'. TikTok Studio recheck 30 Nov 2026 08:37 Israel time: views 107, likes 1, comments 0, shares 0, saves 0 (counters unlabelled), avg watch 3.56s, watched full 3.5%, new followers 0, total play time 8m35s. Retention still processing (ret left null). Traffic: For You 97.2%, Personal profile 2.8%. Reach was not re-read; the 29 Nov 07:57 Israel time read (views 105, avg watch 3.41s, watched full 2.9%, reach 1, still processing, flagged unreliable) is not carried forward for reach. Organic, paid false.",
   "audience": "TikTok Studio audience and traffic CSVs (audience_2026-11-28.csv, traffic_2026-11-28.csv), read 28 Nov 2026. Top 5 countries and top 4 traffic sources per post, % of viewers. Bird post (7711268348696235286) audience: Alex's Studio screenshot, 28 Nov (gender shown only as \"mostly female\", so no %). R3 and 7550533573137255713 have no audience data in Studio.",
   "tiktokFollowers": "TikTok followers: ~16 Nov = approximate baseline (KPI tracker, master brief); 23 Nov = KPI tracker Weekly Snapshot week 1; 28 Nov = TikTok public profile, read 28 Nov 2026. 29 Nov: TikTok Studio account page, read 29 Nov 2026 07:57 Israel time (40; likely a misread, see 30 Nov). 30 Nov: public profile and TikTok Studio both 51, read 30 Nov 2026 08:37 Israel time (confirmed). Studio 7-day net +2 on the same read. The 40 read on 29 Nov is inconsistent with a confirmed 51 and a 7-day net of +2, so that 40 is a likely misread; today's 51 is kept. Public profile also showed following 59 and total likes 231.",
-  "linkedin": "LinkedIn: 651 followers and 0 posts = baseline (KPI tracker, approximate mid-Nov). 657 followers, account dashboard and post metrics: Kobi Platforms LinkedIn screenshots, 28 Nov 2026 at 15:06 Israel time. Verified. 29 Nov follower snapshot: Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time (verified, +2% 7d).",
-  "inquiries": "Inquiries: KPI tracker, Inquiry Log (ongoing) tab has no rows, read 28 Nov 2026. 29 Nov read: header only, no rows (count 0, kept as is). From 29 Nov 2026, start counting inquiries from GA4 generate_lead (CF7 form 640), GTM version \"Inquiry tracking: CF7 generate_lead (29 Nov)\", per Growth Marketing Manager 29 Nov 2026. WooCommerce purchases are not tracked yet. No GA4 generate_lead count has been read yet.",
+  "linkedin": "LinkedIn: 651 followers and 0 posts = baseline (KPI tracker, approximate mid-Nov). 657 followers, account dashboard and post metrics: Kobi Platforms LinkedIn screenshots, 28 Nov 2026 at 15:06 Israel time. Verified. 29 Nov follower snapshot: Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time (verified, +2% 7d). 30 Nov follower snapshot: 658, Kobi Platforms, 30 Nov 2026 ~10:10-10:25 Asia/Jerusalem.",
+  "inquiries": "Inquiries: KPI tracker, Inquiry Log (ongoing) tab has no rows, read 28 Nov 2026. 29 Nov read: header only, no rows (count 0, kept as is). 30 Nov read: still 0 (header only). From 29 Nov 2026, start counting inquiries from GA4 generate_lead (CF7 form 640), GTM version \"Inquiry tracking: CF7 generate_lead (29 Nov)\", per Growth Marketing Manager 29 Nov 2026. No GA4 generate_lead count has been read yet. Purchase tracking: GTM-PMC9R58 Version 49 published 30 Nov 2026 at 16:01 Israel time now sends GA4 events view_cart, begin_checkout, add_payment_info and purchase (lowercase), plus TikTok and Meta checkout and purchase events. 7 legacy tags paused (old 'Purchase' capital P stops). paypal.com excluded as a referral. Purchase data baseline starts 30 Nov 16:01. 'purchase' is not a GA4 key event yet. Live purchase tracking was verified 30 Nov 2026 ~16:28 Asia/Jerusalem via PayPal test order #38816 (Penguin size 38, $690 USD, being refunded). On PayPal return, GA4 purchase, TikTok CompletePayment and Meta Purchase each fired once with transaction_id 38816. Exclude transaction_id 38816 (test, refunded) from all revenue and conversion numbers. Also exclude purchase_test.",
   "baselines": "Baselines for pacing (KPI tracker, approximate mid-Nov): TikTok median views 112, TikTok followers 9, LinkedIn followers 651, LinkedIn posts 0.",
   "gscDaily": "Google Search Console, sc-domain:kobilevidesign.com, daily clicks and impressions from 30 Aug 2026, final days to 26 Nov 2026, read 28 Nov 2026.",
   "gscFixed": "Search Console fixed windows (28 days 30 Oct - 26 Nov, 90 days 29 Aug - 26 Nov), read 28 Nov 2026. Not date-filtered.",
-  "paid": "TikTok for Business API (ad account Kobi Levi0909, read 28 Nov 2026): lifetime spend $172.75 on 16-19 Sep 2025, 61,403 impressions, 352 clicks, 145 profile visits, 4 follows. $0 in the last 30 days as of that 28 Nov read. Paid-tab rows: TikTok for Business, KPI tracker and Growth Marketing Manager, read 28 Nov 2026. Added 29 Nov 2026 (Growth Marketing Manager): in-app TikTok Promote of Sketch-to-shoe (7710614763914398998), $50 / 7 days, US, women 18-44, follower goal, charged in EUR (about €43-47), set up 29 Nov 2026, pending TikTok approval. Metrics (spend, views, follows, cost per follow, follows per 1,000 views) are pending (null) until Kobi Platforms sends numbers on 30 Nov and 6 Dec 2026. The post's organic numbers before the Promote stay in the organic baseline (posts[].paid remains false).",
+  "paid": "TikTok for Business API (ad account Kobi Levi0909, read 28 Nov 2026): lifetime spend $172.75 on 16-19 Sep 2025, 61,403 impressions, 352 clicks, 145 profile visits, 4 follows. $0 in the last 30 days as of that 28 Nov read. In-app Promote figures: Kobi Platforms/GMM, read from the TikTok app on Alex's phone, 30 Nov 2026 16:16 Asia/Jerusalem. Active Sketch-to-shoe Promote (7710614763914398998, goal 'More followers', started 29 Nov): EUR 5.24, 136 views, 12 followers, EUR 0.43 per follower; 14 likes, 21.3h watch time, 2s 44.3%, 6s 20.6%, full 3.1%, like rate 10.3%; ages 18-24 34%, 25-34 35%, 35-44 31%; regions TX 13%, CA 12%, FL 9%, PA 9%, MI 8%. Total budget and length unconfirmed (setup notes $50/7 days, about EUR 43-47, not confirmed live). Computed about 88 follows per 1,000 views (12/136) vs F1's 16/1,000. Completed 21 Nov boost ('split sneaker video'): EUR 10, 1.47K views, 28 followers (computed EUR 0.36/follower, about 19/1,000 views). Possible match with F1 (7710167159288335639) is not confirmed (see paid facts). Promote totals: EUR 15.24, 1.61K views, 40 followers, 29 profile views. The Sketch post's organic numbers stay in the organic baseline (posts[].paid remains false). GTM-PMC9R58 Version 49 published 30 Nov 2026 16:01: see sources and the GTM v49 paid fact.",
   "benchmark": "Public benchmark of the approved watchlist vs Kobi, read 28 Nov 2026 (Asia/Jerusalem). TikTok account totals: official public profile pages. TikTok recent views: public embed lists; last-10 median is the 10 most recent videos by date (older pins excluded). Kobi median views: organic TikTok Studio posts 17-27 Nov (F1 paid boost excluded); public last-10 median is also 125. Instagram: official profile cards via web search, 28 Nov 2026 (post-level views not visible without sign-in; sign-in was not used). LinkedIn: official company page descriptions, 28 Nov 2026, followers only. A missing figure was left null and was not estimated.",
   "tests": "00_Kobi Posting Calendar (read 28 Nov 2026) and Alex, 28 Nov. K17 is not yet posted; scores stay empty until 72 hours after it goes live. 3-second hold for that test is compared with R0 Gum-heel runway (12%), TikTok Studio, read 28 Nov 2026, not the process-opener median. Opener pending Alex's OK: street-worn or a macro studio opener. The gum-heel close-up is for EE1 on 24 Dec (Alex, 28 Nov), not this test. EE1 is not a test slot. Baseline rows: TikTok Studio, posts_2026-11-28.csv, read 28 Nov 2026. Organic process-opener posts.",
   "weekly": "Sunday weekly deep report for 22-28 Nov 2026, written 29 Nov 2026. The daily routine does not have to edit this array. Text is stored as written, including its own rounded figures.",
   "pacing": "Straight line from the KPI-tracker baseline on 17 Nov 2026 (winStart) to the 16 Dec 2026 target (winEnd). On pace when the current reading is at or above the line. Percent of target is current / target (the weekly report's '21% of target' is 125 / 600). From 29 Nov 2026 the 16 Dec follower targets used for pacing are TikTok 150 and LinkedIn 700. Stretch values (TikTok 300, LinkedIn 750) are shown on the target label and are not used for the pace line. Targets updated by the Growth Marketing Manager, 29 Nov 2026.",
-  "paidNote": "Sketch Promote numbers awaited from Kobi Platforms (30 Nov)",
+  "paidNote": "Sketch-to-shoe Promote active as of 30 Nov 2026 16:16: EUR 5.24, 136 views, 12 followers, EUR 0.43/follower. Total budget and length still unconfirmed.",
   "k6": "K6 Listen to the bench (calendar name), item 7713208845983583510, https://www.tiktok.com/@kobilevidesign/video/7713208845983583510, posted 29 Nov 2026. Caption: 'Turn the sound on Every sound here ends with a shoe #MadeByKobi'. Shoe from the posting calendar: Studio process (no single model). TikTok Studio recheck 30 Nov 2026 08:37 Israel time: views 101, likes 1, comments 0, shares 0, saves 0 (counters unlabelled), avg watch 2.75s, watched full 4.2%, new followers 0, total play time 6m29s. Retention: 'most viewers stopped at 0:02'; 1/2/3/5s % not read (ret left null). Traffic: For You 98.6%, Personal profile 1.4%. Reach and profile views were not read. Organic, paid false."
  },
  "targets": {
@@ -124,7 +124,7 @@
    "label": "Inquiries",
    "trackingOnly": true,
    "target": null,
-   "source": "Tracking only, no numeric target set. From 29 Nov 2026 the source is GA4 generate_lead from CF7 form 640, GTM version \"Inquiry tracking: CF7 generate_lead (29 Nov)\". WooCommerce purchases are not tracked yet. Existing KPI tracker Inquiry Log counts are kept as is (0 rows as of the 28 and 29 Nov 2026 reads). No GA4 generate_lead count has been read yet."
+   "source": "Tracking only, no numeric target set. From 29 Nov 2026 the source is GA4 generate_lead from CF7 form 640, GTM version \"Inquiry tracking: CF7 generate_lead (29 Nov)\". WooCommerce purchases are not tracked yet. Existing KPI tracker Inquiry Log counts are kept as is (0 rows as of the 28 and 29 Nov 2026 reads). No GA4 generate_lead count has been read yet. Purchase tracking baseline: GTM-PMC9R58 Version 49 published 30 Nov 2026 16:01 Israel time (GA4 purchase, lowercase). Live purchase tracking was verified 30 Nov 2026 ~16:28 Asia/Jerusalem via PayPal test order #38816 (Penguin size 38, $690 USD, being refunded). Exclude transaction_id 38816 (test, refunded) from all revenue and conversion numbers. Also exclude purchase_test. 'purchase' is not a key event yet."
   }
  },
  "links": [
@@ -2248,7 +2248,7 @@
    {
     "date": "2026-11-30",
     "v": 51,
-    "note": "TikTok public profile and TikTok Studio, both 51, read 30 Nov 2026 08:37 Israel time (confirmed). Studio 7-day net +2 on the same read. The 40 read on 29 Nov 2026 07:57 is inconsistent with a confirmed 51 and a 7-day net of +2, so that 40 is a likely misread; today's 51 is kept. Public profile also showed following 59 and total likes 231."
+    "note": "TikTok public profile and TikTok Studio, both 51, read 30 Nov 2026 08:37 Israel time (confirmed). Studio 7-day net +2 on the same read. The 40 read on 29 Nov 2026 07:57 is inconsistent with a confirmed 51 and a 7-day net of +2, so that 40 is a likely misread; today's 51 is kept. Public profile also showed following 59 and total likes 231. Paid vs organic (Promote screen, Kobi Platforms/GMM, 30 Nov 2026 16:16 Asia/Jerusalem): 40 followers attributed to boosts, so organic net gain since the mid-Nov baseline of 9 is about 2 (computed 51-9-40). Promote attribution may not match Studio exactly (Studio showed 0 follows on the Sketch post at 08:37)."
    }
   ],
   "linkedinFollowers": [
@@ -2269,8 +2269,8 @@
    },
    {
     "date": "2026-11-30",
-    "v": 657,
-    "note": "No new LinkedIn export shared; carried over from 29 Nov 2026 screenshots (not re-read)"
+    "v": 658,
+    "note": "Kobi Platforms, 30 Nov 2026 ~10:10-10:25 Asia/Jerusalem"
    }
   ],
   "linkedinPosts": [
@@ -2304,7 +2304,7 @@
    {
     "date": "2026-11-30",
     "v": 0,
-    "note": "KPI tracker Inquiries/Inquiry Log tab, header only, read 30 Nov 2026. GA4 generate_lead not readable from this run (no GA4 connector)."
+    "note": "KPI tracker Inquiries/Inquiry Log tab, header only, read 30 Nov 2026. GA4 generate_lead not readable from this run (no GA4 connector). Purchase tracking baseline starts 30 Nov 2026 16:01 Israel time (GTM-PMC9R58 v49, GA4 purchase). Live purchase tracking was verified 30 Nov 2026 ~16:28 Asia/Jerusalem via PayPal test order #38816 (Penguin size 38, $690 USD, being refunded; GA4 purchase, TikTok CompletePayment and Meta Purchase each fired once with transaction_id 38816). Exclude transaction_id 38816 (test, refunded) from all revenue and conversion numbers. Also exclude purchase_test."
    }
   ]
  },
@@ -2992,18 +2992,72 @@
     "source": "TikTok Studio, 28 Nov 2026; Growth Marketing Manager"
    },
    {
-    "item": "Sketch-to-shoe Promote (pending)",
-    "finding": "In-app TikTok Promote of Sketch-to-shoe (TikTok item 7710614763914398998, code Sketch #1). $50 budget, 7 days, US, women 18-44, follower goal. Charged in EUR, about €43-47. Set up 29 Nov 2026. Status: pending TikTok approval. Kobi Platforms will send numbers on 30 Nov and 6 Dec 2026. Metrics to track, all pending (null) until those reads: spend, views, follows, cost per follow, follows per 1,000 views. Benchmark: F1 (7710167159288335639) at 16 follows per 1,000 views. The post's organic numbers before the Promote stay in the organic baseline (posts[].paid remains false on this item). 30 Nov 2026 08:40 Studio read: Sketch post total views 261 (125 on 28 Nov), completion 8.5%, avg watch 6.41s, 0 new followers, traffic For You 91.5%. Part of the rise may be Promote delivery (not confirmed); spend/views/follows from the Promote not available yet.",
-    "source": "Growth Marketing Manager, 29 Nov 2026",
-    "status": "pending approval; no Promote status visible in TikTok Studio on 30 Nov 2026",
+    "item": "Sketch-to-shoe Promote (active)",
+    "finding": "In-app TikTok Promote of Sketch-to-shoe (TikTok item 7710614763914398998, code Sketch #1), goal 'More followers', started 29 Nov, status active as of 30 Nov 2026 16:16. Spend EUR 5.24 for 136 views and 12 followers, EUR 0.43 per follower (figure as given). Computed: about 88 follows per 1,000 views (12/136), vs F1's 16 per 1,000. Also: 14 likes, 21.3h watch time, 2s hold 44.3%, 6s hold 20.6%, watched to the end 3.1%, like rate 10.3%. Ages: 18-24 34%, 25-34 35%, 35-44 31%. Top regions: TX 13%, CA 12%, FL 9%, PA 9%, MI 8%. Total budget and length unconfirmed (setup notes said $50/7 days, about EUR 43-47, not confirmed live). The post's organic numbers before the Promote stay in the organic baseline (posts[].paid remains false; organic views 125 from the 28 Nov Studio read). Studio at 30 Nov 08:37-08:40 showed 261 total views (125 organic + 136 Promote = 261) and 0 follows on this post; Promote attribution of 12 follows at 16:16 does not match that earlier Studio follow count.",
+    "source": "Kobi Platforms/GMM, read from the TikTok app on Alex's phone, 30 Nov 2026 16:16 Asia/Jerusalem",
+    "status": "active; started 29 Nov; goal More followers; total budget and length unconfirmed",
     "postId": "7710614763914398998",
     "budgetUsd": 50,
     "durationDays": 7,
-    "spend": null,
+    "spend": 5.24,
+    "spendCurrency": "EUR",
+    "views": 136,
+    "follows": 12,
+    "costPerFollow": 0.43,
+    "followsPer1000Views": 88,
+    "likes": 14,
+    "watchTimeHours": 21.3,
+    "hold2s": 44.3,
+    "hold6s": 20.6,
+    "completion": 3.1,
+    "likeRate": 10.3,
+    "ages": {
+     "18-24": 34,
+     "25-34": 35,
+     "35-44": 31
+    },
+    "regions": {
+     "TX": 13,
+     "CA": 12,
+     "FL": 9,
+     "PA": 9,
+     "MI": 8
+    },
+    "budgetConfirmed": false
+   },
+   {
+    "item": "21 Nov completed Promote (split sneaker video)",
+    "finding": "Completed TikTok Promote, 21 Nov, described as 'split sneaker video': EUR 10 spend, 1.47K views, 28 followers. Computed: EUR 0.36 per follower (10/28) and about 19 follows per 1,000 views (28/1.47K). Possible match with F1 (item 7710167159288335639, 20 Nov carousel 'Remember the split sneaker?', already logged as a paid boost with 1,799 Studio views and 29 follows as of 28 Nov) is not confirmed. Differences: date 21 Nov vs 20 Nov, 'video' vs carousel, 1.47K Promote views vs 1,799 Studio views, 28 vs 29 follows. Logged as a separate Promote row until confirmed. F1's Studio figures are unchanged.",
+    "source": "Kobi Platforms/GMM, read from the TikTok app on Alex's phone, 30 Nov 2026 16:16 Asia/Jerusalem",
+    "status": "completed",
+    "postId": null,
+    "spend": 10,
+    "spendCurrency": "EUR",
     "views": null,
-    "follows": null,
-    "costPerFollow": null,
-    "followsPer1000Views": null
+    "viewsReported": "1.47K",
+    "follows": 28,
+    "costPerFollow": 0.36,
+    "followsPer1000Views": 19,
+    "possibleMatch": "F1 7710167159288335639 — not confirmed"
+   },
+   {
+    "item": "Promote totals (as of 30 Nov 16:16)",
+    "finding": "Promote totals: EUR 15.24 spent, 1.61K views, 40 followers, 29 profile views. Spend and followers add up from the two boosts (EUR 5.24 + 10; 12 + 28 followers). Views 136 + 1.47K are consistent with the reported 1.61K total. These are in-app Promote figures in EUR and may not appear in the TikTok for Business ad account (the 28 Nov ad-account read still showed $0 in the last 30 days).",
+    "source": "Kobi Platforms/GMM, read from the TikTok app on Alex's phone, 30 Nov 2026 16:16 Asia/Jerusalem",
+    "spend": 15.24,
+    "spendCurrency": "EUR",
+    "viewsReported": "1.61K",
+    "follows": 40,
+    "profileViews": 29
+   },
+   {
+    "item": "TikTok followers, paid vs organic",
+    "finding": "TikTok followers were 51 (TikTok Studio and public profile, 30 Nov 2026 08:37 Asia/Jerusalem). Mid-Nov baseline 9 (KPI tracker). 40 followers are attributed to boosts by TikTok's Promote screen (30 Nov 2026 16:16), so organic net gain since baseline is about 2 (computed 51-9-40). Promote attribution may not match Studio exactly: Studio showed 0 follows on the Sketch post at 08:37, while the Promote screen attributed 12 follows to that boost at 16:16.",
+    "source": "Kobi Platforms/GMM, read from the TikTok app on Alex's phone, 30 Nov 2026 16:16 Asia/Jerusalem; TikTok followers 51 from TikTok Studio and public profile, 30 Nov 2026 08:37 Asia/Jerusalem; baseline 9 from the KPI tracker (approximate mid-Nov)",
+    "followersTotal": 51,
+    "baseline": 9,
+    "paidAttributed": 40,
+    "organicNetSinceBaseline": 2
    },
    {
     "item": "Ad account spend, lifetime",
@@ -3012,7 +3066,7 @@
    },
    {
     "item": "Last 30 days",
-    "finding": "$0 spent. No campaign spend 30 Oct to 28 Nov 2026.",
+    "finding": "$0 spent. No campaign spend 30 Oct to 28 Nov 2026 in the TikTok for Business ad account (read 28 Nov 2026). Separately, in-app Promote spend of EUR 15.24 was read from the TikTok app Promote screen on 30 Nov 2026 16:16 (see Promote totals). In-app Promote may not appear in the ad account, as with the earlier F1 boost.",
     "source": "TikTok for Business, 28 Nov 2026"
    },
    {
@@ -3022,8 +3076,33 @@
    },
    {
     "item": "Pixel D302U5RC77U1PDQ6U6TG",
-    "finding": "Active. Events defined: PAGE_VIEW, LANDING_PAGE_VIEW, ENGAGED_SESSION. No Contact, Add to cart or Purchase event. Event counts are not readable here, so firing is unverified.",
+    "finding": "Active. Events defined: PAGE_VIEW, LANDING_PAGE_VIEW, ENGAGED_SESSION. No Contact, Add to cart or Purchase event. Event counts are not readable here, so firing is unverified. Addendum, 30 Nov 2026 16:01: GTM-PMC9R58 Version 49 now sends TikTok and Meta checkout and purchase events (and GA4 view_cart, begin_checkout, add_payment_info, purchase). The 28 Nov pixel-event inventory above was not re-read.",
     "source": "TikTok for Business, 28 Nov 2026"
+   },
+   {
+    "item": "GTM v49 purchase-tracking baseline",
+    "finding": "GTM-PMC9R58 Version 49 published 30 Nov 2026 at 16:01 Israel time. It sends the new GA4 events view_cart, begin_checkout, add_payment_info and purchase (lowercase), plus TikTok and Meta checkout and purchase events. 7 legacy tags were paused, so the old 'Purchase' (capital P) event stops. paypal.com is excluded as a referral. Treat purchase data from 30 Nov 16:01 onward as the new baseline. 'purchase' is not a GA4 key event yet. Live purchase tracking was verified 30 Nov 2026 ~16:28 Asia/Jerusalem via a real PayPal test order #38816 (Penguin size 38, $690 USD, being refunded). On PayPal return, GA4 purchase, TikTok CompletePayment and Meta Purchase each fired once with transaction_id 38816. Exclude transaction_id 38816 (test, refunded) from all revenue and conversion numbers. Also exclude purchase_test.",
+    "source": "Kobi Platforms/GMM, session 1 on 30 Nov 2026: GTM-PMC9R58 Version 49 published 30 Nov 2026 16:01 Asia/Jerusalem. Kobi Platforms follow-up, 30 Nov 2026 ~16:28 Asia/Jerusalem: live verification via test order 38816.",
+    "container": "GTM-PMC9R58",
+    "version": 49,
+    "published": "2026-11-30 16:01 Asia/Jerusalem",
+    "ga4Events": [
+     "view_cart",
+     "begin_checkout",
+     "add_payment_info",
+     "purchase"
+    ],
+    "exclude": "purchase_test; transaction_id 38816 (test, refunded)",
+    "purchaseIsKeyEvent": false,
+    "livePurchaseVerified": true,
+    "verifiedAt": "2026-11-30 ~16:28 Asia/Jerusalem",
+    "testOrder": {
+     "transaction_id": "38816",
+     "item": "Penguin size 38",
+     "amountUsd": 690,
+     "status": "being refunded",
+     "excludeFromRevenueAndConversions": true
+    }
    }
   ]
  },
