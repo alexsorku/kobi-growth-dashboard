@@ -58,14 +58,14 @@
    "tests.baseline": "TEST_BASELINE",
    "weekly": "WEEKLY"
   },
-  "lastUpdated": "2026-11-30 08:55 Asia/Jerusalem"
+  "lastUpdated": "2026-11-30 08:42 Asia/Jerusalem"
  },
  "sources": {
-  "dataThrough": "TikTok Studio read 30 Nov 2026 ~08:40 (Asia/Jerusalem); Search Console final to 28 Nov 2026",
-  "posts": "TikTok Studio per-post analytics, /workspace/kobi-tiktok-analytics/posts_2026-11-28.csv, read 28 Nov 2026. Reach above 1,000 is rounded by Studio. Format and shoe: posting calendar / earlier Page data (28 Nov). Profile views: only the Bird post (Alex's Studio screenshot, 28 Nov). Paid: F1 (20 Nov carousel) was a paid boost; the 9 Sep 2025 \"You Never Had Heels\" posts are ads.",
-  "k12": "K12 museum carousel, posted 28 Nov 22:00. TikTok Studio read 29 Nov 07:57 Israel time: still processing (reach 1), so numbers are early and unreliable. No retention data.",
+  "dataThrough": "TikTok Studio and public profile recheck 30 Nov 2026 08:37 (Asia/Jerusalem); Search Console final to 28 Nov 2026",
+  "posts": "TikTok Studio per-post analytics, /workspace/kobi-tiktok-analytics/posts_2026-11-28.csv, read 28 Nov 2026. Reach above 1,000 is rounded by Studio. Format and shoe: posting calendar / earlier Page data (28 Nov). Profile views: only the Bird post (Alex's Studio screenshot, 28 Nov). Paid: F1 (20 Nov carousel) was a paid boost; the 9 Sep 2025 \"You Never Had Heels\" posts are ads. K6 (7713208845983583510, Listen to the bench) and K12 (7712141590059420950, museum carousel) rechecked in TikTok Studio 30 Nov 2026 08:37 Israel time by opening the post URLs directly; both are organic (paid false). Like/comment/share/save counters were unlabelled on both posts. For the organic median of posts published 17 Nov 2026 onward, Sketch-to-shoe (7710614763914398998) uses its pre-promote organic 125 views (28 Nov Studio read), not the 261 total read in Studio on 30 Nov ~08:40, which may include Promote delivery.",
+  "k12": "K12 museum carousel (photo), item 7712141590059420950, https://www.tiktok.com/@kobilevidesign/photo/7712141590059420950, posted 28 Nov 2026. Caption: 'My shoes on show at Museum Weißenfels in Germany…'. TikTok Studio recheck 30 Nov 2026 08:37 Israel time: views 107, likes 1, comments 0, shares 0, saves 0 (counters unlabelled), avg watch 3.56s, watched full 3.5%, new followers 0, total play time 8m35s. Retention still processing (ret left null). Traffic: For You 97.2%, Personal profile 2.8%. Reach was not re-read; the 29 Nov 07:57 Israel time read (views 105, avg watch 3.41s, watched full 2.9%, reach 1, still processing, flagged unreliable) is not carried forward for reach. Organic, paid false.",
   "audience": "TikTok Studio audience and traffic CSVs (audience_2026-11-28.csv, traffic_2026-11-28.csv), read 28 Nov 2026. Top 5 countries and top 4 traffic sources per post, % of viewers. Bird post (7711268348696235286) audience: Alex's Studio screenshot, 28 Nov (gender shown only as \"mostly female\", so no %). R3 and 7550533573137255713 have no audience data in Studio.",
-  "tiktokFollowers": "TikTok followers: ~16 Nov = approximate baseline (KPI tracker, master brief); 23 Nov = KPI tracker Weekly Snapshot week 1; 28 Nov = TikTok public profile, read 28 Nov 2026. 29 Nov: TikTok Studio account page, read 29 Nov 2026 07:57 Israel time.",
+  "tiktokFollowers": "TikTok followers: ~16 Nov = approximate baseline (KPI tracker, master brief); 23 Nov = KPI tracker Weekly Snapshot week 1; 28 Nov = TikTok public profile, read 28 Nov 2026. 29 Nov: TikTok Studio account page, read 29 Nov 2026 07:57 Israel time (40; likely a misread, see 30 Nov). 30 Nov: public profile and TikTok Studio both 51, read 30 Nov 2026 08:37 Israel time (confirmed). Studio 7-day net +2 on the same read. The 40 read on 29 Nov is inconsistent with a confirmed 51 and a 7-day net of +2, so that 40 is a likely misread; today's 51 is kept. Public profile also showed following 59 and total likes 231.",
   "linkedin": "LinkedIn: 651 followers and 0 posts = baseline (KPI tracker, approximate mid-Nov). 657 followers, account dashboard and post metrics: Kobi Platforms LinkedIn screenshots, 28 Nov 2026 at 15:06 Israel time. Verified. 29 Nov follower snapshot: Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time (verified, +2% 7d).",
   "inquiries": "Inquiries: KPI tracker, Inquiry Log (ongoing) tab has no rows, read 28 Nov 2026. 29 Nov read: header only, no rows (count 0, kept as is). From 29 Nov 2026, start counting inquiries from GA4 generate_lead (CF7 form 640), GTM version \"Inquiry tracking: CF7 generate_lead (29 Nov)\", per Growth Marketing Manager 29 Nov 2026. WooCommerce purchases are not tracked yet. No GA4 generate_lead count has been read yet.",
   "baselines": "Baselines for pacing (KPI tracker, approximate mid-Nov): TikTok median views 112, TikTok followers 9, LinkedIn followers 651, LinkedIn posts 0.",
@@ -76,7 +76,8 @@
   "tests": "00_Kobi Posting Calendar (read 28 Nov 2026) and Alex, 28 Nov. K17 is not yet posted; scores stay empty until 72 hours after it goes live. 3-second hold for that test is compared with R0 Gum-heel runway (12%), TikTok Studio, read 28 Nov 2026, not the process-opener median. Opener pending Alex's OK: street-worn or a macro studio opener. The gum-heel close-up is for EE1 on 24 Dec (Alex, 28 Nov), not this test. EE1 is not a test slot. Baseline rows: TikTok Studio, posts_2026-11-28.csv, read 28 Nov 2026. Organic process-opener posts.",
   "weekly": "Sunday weekly deep report for 22-28 Nov 2026, written 29 Nov 2026. The daily routine does not have to edit this array. Text is stored as written, including its own rounded figures.",
   "pacing": "Straight line from the KPI-tracker baseline on 17 Nov 2026 (winStart) to the 16 Dec 2026 target (winEnd). On pace when the current reading is at or above the line. Percent of target is current / target (the weekly report's '21% of target' is 125 / 600). From 29 Nov 2026 the 16 Dec follower targets used for pacing are TikTok 150 and LinkedIn 700. Stretch values (TikTok 300, LinkedIn 750) are shown on the target label and are not used for the pace line. Targets updated by the Growth Marketing Manager, 29 Nov 2026.",
-  "paidNote": "Sketch Promote numbers awaited from Kobi Platforms (30 Nov)"
+  "paidNote": "Sketch Promote numbers awaited from Kobi Platforms (30 Nov)",
+  "k6": "K6 Listen to the bench (calendar name), item 7713208845983583510, https://www.tiktok.com/@kobilevidesign/video/7713208845983583510, posted 29 Nov 2026. Caption: 'Turn the sound on Every sound here ends with a shoe #MadeByKobi'. Shoe from the posting calendar: Studio process (no single model). TikTok Studio recheck 30 Nov 2026 08:37 Israel time: views 101, likes 1, comments 0, shares 0, saves 0 (counters unlabelled), avg watch 2.75s, watched full 4.2%, new followers 0, total play time 6m29s. Retention: 'most viewers stopped at 0:02'; 1/2/3/5s % not read (ret left null). Traffic: For You 98.6%, Personal profile 1.4%. Reach and profile views were not read. Organic, paid false."
  },
  "targets": {
   "tiktokMedianViews": {
@@ -785,19 +786,39 @@
    "shoe": "Museum Germany pieces",
    "fmt": "Carousel",
    "paid": false,
-   "views": 105,
+   "views": 107,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatch": 3.41,
-   "completion": 2.9,
+   "avgWatch": 3.56,
+   "completion": 3.5,
    "follows": 0,
-   "reach": 1,
+   "reach": null,
    "profileViews": null,
    "ret": null,
-   "unreliable": true,
-   "reliabilityNote": "TikTok Studio read 29 Nov 07:57 Israel time: still processing (reach 1), so numbers are early and unreliable. No retention data."
+   "note": "TikTok Studio recheck 30 Nov 2026 08:37 Israel time. Caption: 'My shoes on show at Museum Weißenfels in Germany…'. URL: https://www.tiktok.com/@kobilevidesign/photo/7712141590059420950. Like/comment/share/save counters were unlabelled. Retention still processing (ret left null). Total play time 8m35s. Traffic: For You 97.2%, Personal profile 2.8%. Reach not re-read (29 Nov 07:57 read was 1, still processing, and is not carried forward). Organic, paid false."
+  },
+  {
+   "id": "7713208845983583510",
+   "date": "2026-11-29",
+   "code": "K6",
+   "name": "Listen to the bench",
+   "shoe": "Studio process (no single model)",
+   "fmt": "Video",
+   "paid": false,
+   "views": 101,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 2.75,
+   "completion": 4.2,
+   "follows": 0,
+   "reach": null,
+   "profileViews": null,
+   "ret": null,
+   "note": "TikTok Studio recheck 30 Nov 2026 08:37 Israel time. Calendar name: Listen to the bench. Caption: 'Turn the sound on Every sound here ends with a shoe #MadeByKobi'. URL: https://www.tiktok.com/@kobilevidesign/video/7713208845983583510. Shoe from the posting calendar: Studio process (no single model). Like/comment/share/save counters were unlabelled. Retention: 'most viewers stopped at 0:02'; 1/2/3/5s % not read (ret left null). Total play time 6m29s. Traffic: For You 98.6%, Personal profile 1.4%. Reach and profile views not read. Organic, paid false."
   }
  ],
  "audience": {
@@ -2222,12 +2243,12 @@
    {
     "date": "2026-11-29",
     "v": 40,
-    "note": "TikTok Studio account page, read 29 Nov 2026 07:57 Israel time"
+    "note": "TikTok Studio account page, read 29 Nov 2026 07:57 Israel time. Likely a misread: the 30 Nov 08:37 recheck found 51 on both the public profile and Studio, with Studio 7-day net +2."
    },
    {
     "date": "2026-11-30",
     "v": 51,
-    "note": "TikTok Studio analytics overview 'Total followers', read 30 Nov 2026 ~08:40 Israel time. Net +2 in last 7 days per the same page, so the jump from 40 is unexplained; recheck."
+    "note": "TikTok public profile and TikTok Studio, both 51, read 30 Nov 2026 08:37 Israel time (confirmed). Studio 7-day net +2 on the same read. The 40 read on 29 Nov 2026 07:57 is inconsistent with a confirmed 51 and a 7-day net of +2, so that 40 is a likely misread; today's 51 is kept. Public profile also showed following 59 and total likes 231."
    }
   ],
   "linkedinFollowers": [
