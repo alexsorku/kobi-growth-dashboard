@@ -1,3892 +1,3910 @@
 {
-  "schemaVersion": 1,
-  "meta": {
-    "brand": "Kobi Levi Design",
-    "product": "Growth data dashboard",
-    "timezone": "Asia/Jerusalem",
-    "dataThrough": "2026-11-29",
-    "dataThroughLabel": "29 Nov 2026",
-    "asOf": "2026-11-29",
-    "winStart": "2026-11-17",
-    "winEnd": "2026-12-16",
-    "longTermBy": "2027-03-16",
-    "retentionSeconds": [
-      0,
-      1,
-      2,
-      3,
-      5
-    ],
-    "ageBands": [
-      "18-24",
-      "25-34",
-      "35-44",
-      "45-54",
-      "55+"
-    ],
-    "about": "Single data file for the Kobi Levi Design growth dashboard. A daily job replaces this file and the site is redeployed. Do not invent numbers. Use null when a figure was not read.",
-    "conventions": [
-      "Dates are YYYY-MM-DD.",
-      "posts[].ret is the percent still watching at meta.retentionSeconds (0, 1, 2, 3 and 5 seconds). The 3-second hold is the entry aligned with 3. null means Studio showed no curve.",
-      "audience[postId].age is five percentages in meta.ageBands order. female and male are omitted when Studio did not give a percentage (the Bird post was described only as mostly female).",
-      "paid true is a paid boost or an ad. Codes starting with AD are the Sep 2025 Heels ads (16-17 Sep 2025). F1 is the 20 Nov 2026 paid boost.",
-      "unreliable true: the post stays in the view median and is excluded from the hook-rate average and from audience mixes.",
-      "null means the source had no figure. Do not substitute an estimate.",
-      "searchConsole.fixedWindows cells are strings as exported, including thousands separators. Daily clicks and impressions are integers, one per day from searchConsole.start.",
-      "targets drive the KPI tiles. Pacing is a straight line from each baseline on winStart to the target on winEnd. Percent of target is current divided by target.",
-      "weekly is the Sunday report. A daily refresh can leave weekly unchanged and only replace the blocks that were re-read.",
-      "Snapshot note fields are the source and read date for that reading. Collection-level wording lives in sources."
-    ],
-    "legacyKeys": {
-      "posts": "POSTS",
-      "audience": "AUD",
-      "snapshots.tiktokFollowers": "TT_FOLLOWERS",
-      "snapshots.linkedinFollowers": "LI_FOLLOWERS",
-      "snapshots.linkedinPosts": "LI_POSTS",
-      "snapshots.inquiries": "INQUIRIES",
-      "linkedin.windowPosts": "LI_WINDOW_POSTS",
-      "linkedin.account": "LI_ACCOUNT",
-      "searchConsole.start": "GSC_START",
-      "searchConsole.clicks": "GSC_CLICKS",
-      "searchConsole.impressions": "GSC_IMPR",
-      "searchConsole.fixedWindows": "GSC",
-      "paid.sep2025": "SEP25",
-      "paid.facts": "PAID_FACTS",
-      "benchmark.readLabel": "BENCH_READ",
-      "benchmark.accounts": "BENCH",
-      "tests.items": "tests",
-      "tests.baseline": "TEST_BASELINE",
-      "weekly": "WEEKLY"
-    },
-    "lastUpdated": "2026-11-29 19:51 Asia/Jerusalem"
-  },
-  "sources": {
-    "dataThrough": "TikTok Studio read 29 Nov 2026 07:57 (Asia/Jerusalem); Search Console final to 27 Nov 2026",
-    "posts": "TikTok Studio per-post analytics, /workspace/kobi-tiktok-analytics/posts_2026-11-28.csv, read 28 Nov 2026. Reach above 1,000 is rounded by Studio. Format and shoe: posting calendar / earlier Page data (28 Nov). Profile views: only the Bird post (Alex's Studio screenshot, 28 Nov). Paid: F1 (20 Nov carousel) was a paid boost; the 9 Sep 2025 \"You Never Had Heels\" posts are ads.",
-    "k12": "K12 museum carousel, posted 28 Nov 22:00. TikTok Studio read 29 Nov 07:57 Israel time: still processing (reach 1), so numbers are early and unreliable. No retention data.",
-    "audience": "TikTok Studio audience and traffic CSVs (audience_2026-11-28.csv, traffic_2026-11-28.csv), read 28 Nov 2026. Top 5 countries and top 4 traffic sources per post, % of viewers. Bird post (7711268348696235286) audience: Alex's Studio screenshot, 28 Nov (gender shown only as \"mostly female\", so no %). R3 and 7550533573137255713 have no audience data in Studio.",
-    "tiktokFollowers": "TikTok followers: ~16 Nov = approximate baseline (KPI tracker, master brief); 23 Nov = KPI tracker Weekly Snapshot week 1; 28 Nov = TikTok public profile, read 28 Nov 2026. 29 Nov: TikTok Studio account page, read 29 Nov 2026 07:57 Israel time.",
-    "linkedin": "LinkedIn: 651 followers and 0 posts = baseline (KPI tracker, approximate mid-Nov). 657 followers, account dashboard and post metrics: Kobi Platforms LinkedIn screenshots, 28 Nov 2026 at 15:06 Israel time. Verified. 29 Nov follower snapshot: Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time (verified, +2% 7d).",
-    "inquiries": "Inquiries: KPI tracker, Inquiry Log (ongoing) tab has no rows, read 28 Nov 2026. 29 Nov read: header only, no rows (count 0, kept as is). From 29 Nov 2026, start counting inquiries from GA4 generate_lead (CF7 form 640), GTM version \"Inquiry tracking: CF7 generate_lead (29 Nov)\", per Growth Marketing Manager 29 Nov 2026. WooCommerce purchases are not tracked yet. No GA4 generate_lead count has been read yet.",
-    "baselines": "Baselines for pacing (KPI tracker, approximate mid-Nov): TikTok median views 112, TikTok followers 9, LinkedIn followers 651, LinkedIn posts 0.",
-    "gscDaily": "Google Search Console, sc-domain:kobilevidesign.com, daily clicks and impressions from 30 Aug 2026, final days to 26 Nov 2026, read 28 Nov 2026.",
-    "gscFixed": "Search Console fixed windows (28 days 30 Oct - 26 Nov, 90 days 29 Aug - 26 Nov), read 28 Nov 2026. Not date-filtered.",
-    "paid": "TikTok for Business API (ad account Kobi Levi0909, read 28 Nov 2026): lifetime spend $172.75 on 16-19 Sep 2025, 61,403 impressions, 352 clicks, 145 profile visits, 4 follows. $0 in the last 30 days as of that 28 Nov read. Paid-tab rows: TikTok for Business, KPI tracker and Growth Marketing Manager, read 28 Nov 2026. Added 29 Nov 2026 (Growth Marketing Manager): in-app TikTok Promote of Sketch-to-shoe (7710614763914398998), $50 / 7 days, US, women 18-44, follower goal, charged in EUR (about €43-47), set up 29 Nov 2026, pending TikTok approval. Metrics (spend, views, follows, cost per follow, follows per 1,000 views) are pending (null) until Kobi Platforms sends numbers on 30 Nov and 6 Dec 2026. The post's organic numbers before the Promote stay in the organic baseline (posts[].paid remains false).",
-    "benchmark": "Public benchmark of the approved watchlist vs Kobi, read 28 Nov 2026 (Asia/Jerusalem). TikTok account totals: official public profile pages. TikTok recent views: public embed lists; last-10 median is the 10 most recent videos by date (older pins excluded). Kobi median views: organic TikTok Studio posts 17-27 Nov (F1 paid boost excluded); public last-10 median is also 125. Instagram: official profile cards via web search, 28 Nov 2026 (post-level views not visible without sign-in; sign-in was not used). LinkedIn: official company page descriptions, 28 Nov 2026, followers only. A missing figure was left null and was not estimated.",
-    "tests": "00_Kobi Posting Calendar (read 28 Nov 2026) and Alex, 28 Nov. K17 is not yet posted; scores stay empty until 72 hours after it goes live. 3-second hold for that test is compared with R0 Gum-heel runway (12%), TikTok Studio, read 28 Nov 2026, not the process-opener median. Opener pending Alex's OK: street-worn or a macro studio opener. The gum-heel close-up is for EE1 on 24 Dec (Alex, 28 Nov), not this test. EE1 is not a test slot. Baseline rows: TikTok Studio, posts_2026-11-28.csv, read 28 Nov 2026. Organic process-opener posts.",
-    "weekly": "Sunday weekly deep report for 22-28 Nov 2026, written 29 Nov 2026. The daily routine does not have to edit this array. Text is stored as written, including its own rounded figures.",
-    "pacing": "Straight line from the KPI-tracker baseline on 17 Nov 2026 (winStart) to the 16 Dec 2026 target (winEnd). On pace when the current reading is at or above the line. Percent of target is current / target (the weekly report's '21% of target' is 125 / 600). From 29 Nov 2026 the 16 Dec follower targets used for pacing are TikTok 150 and LinkedIn 700. Stretch values (TikTok 300, LinkedIn 750) are shown on the target label and are not used for the pace line. Targets updated by the Growth Marketing Manager, 29 Nov 2026."
-  },
-  "targets": {
-    "tiktokMedianViews": {
-      "label": "TikTok median organic views",
-      "baseline": 112,
-      "target": 600,
-      "targetLabel": "600+",
-      "by": "2026-12-16",
-      "perDay": false,
-      "source": "Baseline 112: KPI tracker, approximate mid-Nov. Target 600+ median organic views by 16 Dec 2026."
-    },
-    "tiktokFollowers": {
-      "label": "TikTok followers",
-      "baseline": 9,
-      "target": 150,
-      "targetLabel": "150 (stretch 300)",
-      "by": "2026-12-16",
-      "longTerm": 5000,
-      "longTermBy": "2027-03-16",
-      "perDay": true,
-      "source": "Baseline 9: KPI tracker, approximate mid-Nov. Target 150 by 16 Dec 2026 (Growth Marketing Manager, 29 Nov 2026; previously the 16 Dec figure was the 300 stretch). Stretch 300. Long term 5,000 by 16 Mar 2027."
-    },
-    "linkedinPosts": {
-      "label": "LinkedIn posts",
-      "baseline": 0,
-      "target": 7,
-      "targetLabel": "7",
-      "by": "2026-12-16",
-      "perDay": false,
-      "source": "Baseline 0: KPI tracker. Target 7 posts published by 16 Dec 2026."
-    },
-    "linkedinFollowers": {
-      "label": "LinkedIn followers",
-      "baseline": 651,
-      "target": 700,
-      "targetLabel": "700 (stretch 750)",
-      "by": "2026-12-16",
-      "longTerm": 1500,
-      "longTermBy": "2027-03-16",
-      "perDay": true,
-      "source": "Baseline 651: KPI tracker, approximate mid-Nov. Target 700 by 16 Dec 2026 (Growth Marketing Manager, 29 Nov 2026; previously 750). Stretch 750. Long term 1,500 by 16 Mar 2027."
-    },
-    "inquiries": {
-      "label": "Inquiries",
-      "trackingOnly": true,
-      "target": null,
-      "source": "Tracking only, no numeric target set. From 29 Nov 2026 the source is GA4 generate_lead from CF7 form 640, GTM version \"Inquiry tracking: CF7 generate_lead (29 Nov)\". WooCommerce purchases are not tracked yet. Existing KPI tracker Inquiry Log counts are kept as is (0 rows as of the 28 and 29 Nov 2026 reads). No GA4 generate_lead count has been read yet."
-    }
-  },
-  "links": [
-    {
-      "title": "Kobi Levi - 30-Day KPI Tracker",
-      "site": "Google Sheets",
-      "date": "read 28 Nov 2026",
-      "href": "https://docs.google.com/spreadsheets/d/1suVmqhdeqv9GAs-SEeo9DAJ4kY7TZK7jjLTdrrCc41g"
-    },
-    {
-      "title": "TikTok @kobilevidesign",
-      "site": "tiktok.com",
-      "date": "read 28 Nov 2026",
-      "href": "https://www.tiktok.com/@kobilevidesign"
-    },
-    {
-      "title": "Weissenfels museum post",
-      "site": "linkedin.com",
-      "date": "live about 15:03, 28 Nov 2026",
-      "href": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532429068928151552/"
-    }
+ "schemaVersion": 1,
+ "meta": {
+  "brand": "Kobi Levi Design",
+  "product": "Growth data dashboard",
+  "timezone": "Asia/Jerusalem",
+  "dataThrough": "2026-11-30",
+  "dataThroughLabel": "30 Nov 2026",
+  "asOf": "2026-11-30",
+  "winStart": "2026-11-17",
+  "winEnd": "2026-12-16",
+  "longTermBy": "2027-03-16",
+  "retentionSeconds": [
+   0,
+   1,
+   2,
+   3,
+   5
   ],
-  "posts": [
-    {
-      "id": "7359577893510384929",
-      "date": "2024-04-19",
-      "code": "ARC",
-      "name": "Real footwear art magic",
-      "shoe": "Archive",
-      "fmt": "Unknown",
-      "paid": false,
-      "views": 1096,
-      "likes": 19,
-      "comments": 0,
-      "shares": 2,
-      "saves": 3,
-      "avgWatch": 5.49,
-      "completion": 4,
-      "follows": 2,
-      "reach": 870,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7360085825830358304",
-      "date": "2024-04-21",
-      "code": "ARC",
-      "name": "Which one is your favorite?",
-      "shoe": "Archive",
-      "fmt": "Unknown",
-      "paid": false,
-      "views": 1152,
-      "likes": 12,
-      "comments": 0,
-      "shares": 6,
-      "saves": 1,
-      "avgWatch": 4.71,
-      "completion": 1.7,
-      "follows": 0,
-      "reach": 928,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7548184727472131350",
-      "date": "2025-09-09",
-      "code": "ARC",
-      "name": "Everlasting- Timeless Footwear",
-      "shoe": "Archive",
-      "fmt": "Unknown",
-      "paid": false,
-      "views": 115,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avgWatch": 6.81,
-      "completion": 2.9,
-      "follows": 0,
-      "reach": 111,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7548187156825591062",
-      "date": "2025-09-09",
-      "code": "ARC",
-      "name": "123 4 5 6 7 8, so many pieces",
-      "shoe": "Archive",
-      "fmt": "Unknown",
-      "paid": false,
-      "views": 109,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avgWatch": 4.02,
-      "completion": 0,
-      "follows": 1,
-      "reach": 104,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7548414649495031073",
-      "date": "2025-09-10",
-      "code": "ARC",
-      "name": "CapCut heels",
-      "shoe": "Archive",
-      "fmt": "Unknown",
-      "paid": false,
-      "views": 110,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avgWatch": 3.07,
-      "completion": 0.8,
-      "follows": 0,
-      "reach": 111,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7548482955769810208",
-      "date": "2025-09-10",
-      "code": "ARC",
-      "name": "Cheers",
-      "shoe": "Archive",
-      "fmt": "Unknown",
-      "paid": false,
-      "views": 113,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avgWatch": 2.7,
-      "completion": 0.8,
-      "follows": 0,
-      "reach": 108,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7548706264113564961",
-      "date": "2025-09-11",
-      "code": "ARC",
-      "name": "Archive post 09/11 (4961)",
-      "shoe": "Archive",
-      "fmt": "Unknown",
-      "paid": false,
-      "views": 1208,
-      "likes": 9,
-      "comments": 0,
-      "shares": 0,
-      "saves": 2,
-      "avgWatch": 2.7,
-      "completion": 8.5,
-      "follows": 0,
-      "reach": 1100,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7550682208848153888",
-      "date": "2025-09-16",
-      "code": "ARC",
-      "name": "Archive post 09/16 (3888)",
-      "shoe": "Archive",
-      "fmt": "Unknown",
-      "paid": false,
-      "views": 114,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avgWatch": 1.77,
-      "completion": 0.8,
-      "follows": 0,
-      "reach": 103,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7550533573137255713",
-      "date": "2025-09-16",
-      "code": "ARC",
-      "name": "Archive post 09/16 (5713)",
-      "shoe": "Archive",
-      "fmt": "Unknown",
-      "paid": false,
-      "views": 83,
-      "likes": 0,
-      "comments": 0,
-      "shares": 1,
-      "saves": 0,
-      "avgWatch": 4.38,
-      "completion": 17,
-      "follows": 0,
-      "reach": 83,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7550479714817690902",
-      "date": "2025-09-16",
-      "code": "AD1",
-      "name": "Heels ad (09/16, 0902)",
-      "shoe": "Heels ad creative",
-      "fmt": "Video",
-      "paid": true,
-      "views": 6305,
-      "likes": 3,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avgWatch": 1.45,
-      "completion": 0.6,
-      "follows": 0,
-      "reach": 6300,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7550478149054778646",
-      "date": "2025-09-16",
-      "code": "AD2",
-      "name": "Heels ad (09/16, 8646)",
-      "shoe": "Heels ad creative",
-      "fmt": "Video",
-      "paid": true,
-      "views": 2447,
-      "likes": 1,
-      "comments": 0,
-      "shares": 1,
-      "saves": 0,
-      "avgWatch": 1.9,
-      "completion": 0.6,
-      "follows": 1,
-      "reach": 2400,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7550478149054762262",
-      "date": "2025-09-16",
-      "code": "AD3",
-      "name": "Heels ad (09/16, 2262)",
-      "shoe": "Heels ad creative",
-      "fmt": "Video",
-      "paid": true,
-      "views": 1384,
-      "likes": 4,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avgWatch": 1.7,
-      "completion": 0.7,
-      "follows": 0,
-      "reach": 1400,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7550479633121053974",
-      "date": "2025-09-16",
-      "code": "AD4",
-      "name": "Heels ad (09/16, 3974)",
-      "shoe": "Heels ad creative",
-      "fmt": "Video",
-      "paid": true,
-      "views": 8524,
-      "likes": 21,
-      "comments": 1,
-      "shares": 0,
-      "saves": 1,
-      "avgWatch": 2.6,
-      "completion": 1.9,
-      "follows": 2,
-      "reach": 8400,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7551071023546780950",
-      "date": "2025-09-17",
-      "code": "AD5",
-      "name": "Heels ad (09/17, 0950)",
-      "shoe": "Heels ad creative",
-      "fmt": "Video",
-      "paid": true,
-      "views": 9339,
-      "likes": 4,
-      "comments": 0,
-      "shares": 1,
-      "saves": 0,
-      "avgWatch": 1.03,
-      "completion": 0.5,
-      "follows": 0,
-      "reach": 9200,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7551071023546830102",
-      "date": "2025-09-17",
-      "code": "AD6",
-      "name": "Heels ad (09/17, 0102)",
-      "shoe": "Heels ad creative",
-      "fmt": "Video",
-      "paid": true,
-      "views": 11000,
-      "likes": 25,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avgWatch": 1.96,
-      "completion": 0.3,
-      "follows": 2,
-      "reach": 11000,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7551071023072824598",
-      "date": "2025-09-17",
-      "code": "AD7",
-      "name": "Heels ad (09/17, 4598)",
-      "shoe": "Heels ad creative",
-      "fmt": "Video",
-      "paid": true,
-      "views": 7268,
-      "likes": 14,
-      "comments": 1,
-      "shares": 4,
-      "saves": 1,
-      "avgWatch": 1.45,
-      "completion": 0.3,
-      "follows": 1,
-      "reach": 7200,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7551071023546797334",
-      "date": "2025-09-17",
-      "code": "AD8",
-      "name": "Heels ad (09/17, 7334)",
-      "shoe": "Heels ad creative",
-      "fmt": "Video",
-      "paid": true,
-      "views": 4654,
-      "likes": 4,
-      "comments": 0,
-      "shares": 0,
-      "saves": 1,
-      "avgWatch": 1.52,
-      "completion": 0.4,
-      "follows": 0,
-      "reach": 4600,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7551071025107078422",
-      "date": "2025-09-17",
-      "code": "AD9",
-      "name": "Heels ad (09/17, 8422)",
-      "shoe": "Heels ad creative",
-      "fmt": "Video",
-      "paid": true,
-      "views": 7235,
-      "likes": 11,
-      "comments": 0,
-      "shares": 1,
-      "saves": 0,
-      "avgWatch": 2,
-      "completion": 0.5,
-      "follows": 1,
-      "reach": 7100,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7709154513973792022",
-      "date": "2026-11-17",
-      "code": "R0",
-      "name": "Gum-heel runway",
-      "shoe": "Chewing Gum (heel)",
-      "fmt": "Video",
-      "paid": false,
-      "views": 156,
-      "likes": 2,
-      "comments": 0,
-      "shares": 0,
-      "saves": 1,
-      "avgWatch": 1.7,
-      "completion": 2.4,
-      "follows": 0,
-      "reach": 148,
-      "profileViews": null,
-      "ret": [
-        100,
-        38,
-        17,
-        12,
-        9
-      ]
-    },
-    {
-      "id": "7709165279489658134",
-      "date": "2026-11-18",
-      "code": "F0",
-      "name": "Things I turned into shoes",
-      "shoe": "Everyday-object shoes",
-      "fmt": "Carousel",
-      "paid": false,
-      "views": 253,
-      "likes": 9,
-      "comments": 5,
-      "shares": 3,
-      "saves": 1,
-      "avgWatch": 4.79,
-      "completion": 11.1,
-      "follows": 0,
-      "reach": 276,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7709249350131518742",
-      "date": "2026-11-19",
-      "code": "R1",
-      "name": "Heels with sneakers in the bag",
-      "shoe": "Split Sneakers",
-      "fmt": "Video",
-      "paid": false,
-      "views": 146,
-      "likes": 3,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avgWatch": 3.98,
-      "completion": 10.1,
-      "follows": 0,
-      "reach": 153,
-      "profileViews": null,
-      "ret": [
-        100,
-        68,
-        56,
-        45,
-        35
-      ]
-    },
-    {
-      "id": "7710167159288335639",
-      "date": "2026-11-20",
-      "code": "F1",
-      "name": "Remember the split sneaker?",
-      "shoe": "Split Sneakers",
-      "fmt": "Carousel",
-      "paid": true,
-      "views": 1799,
-      "likes": 24,
-      "comments": 0,
-      "shares": 0,
-      "saves": 4,
-      "avgWatch": 5.51,
-      "completion": 5.8,
-      "follows": 29,
-      "reach": 1300,
-      "profileViews": null,
-      "ret": null
-    },
-    {
-      "id": "7710672292266741014",
-      "date": "2026-11-21",
-      "code": "R6",
-      "name": "Sliced Sneakers",
-      "shoe": "Sliced Sneakers",
-      "fmt": "Video",
-      "paid": false,
-      "views": 193,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 1,
-      "avgWatch": 3.76,
-      "completion": 6.3,
-      "follows": 0,
-      "reach": 207,
-      "profileViews": null,
-      "ret": [
-        100,
-        70,
-        39,
-        32,
-        23
-      ]
-    },
-    {
-      "id": "7710711731185700099",
-      "date": "2026-11-21",
-      "code": "K1",
-      "name": "Melting heels reveal",
-      "shoe": "Pink melting pumps",
-      "fmt": "Video",
-      "paid": false,
-      "views": 125,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avgWatch": 4.84,
-      "completion": 5,
-      "follows": 0,
-      "reach": 144,
-      "profileViews": null,
-      "ret": [
-        100,
-        74,
-        59,
-        52,
-        32
-      ]
-    },
-    {
-      "id": "7710614763914398998",
-      "date": "2026-11-22",
-      "code": "Sketch #1",
-      "name": "Sketch-to-shoe",
-      "shoe": "Black drip pump",
-      "fmt": "Video",
-      "paid": false,
-      "views": 125,
-      "likes": 10,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avgWatch": 6.09,
-      "completion": 8.6,
-      "follows": 0,
-      "reach": 164,
-      "profileViews": null,
-      "ret": [
-        100,
-        84,
-        71,
-        58,
-        33
-      ]
-    },
-    {
-      "id": "7711782273040895235",
-      "date": "2026-11-24",
-      "code": "R3",
-      "name": "Twisted Sneakers",
-      "shoe": "Twisted Sneakers",
-      "fmt": "Video",
-      "paid": false,
-      "views": 59,
-      "likes": 5,
-      "comments": 0,
-      "shares": 0,
-      "saves": 2,
-      "avgWatch": 5.61,
-      "completion": 8.3,
-      "follows": 0,
-      "reach": 128,
-      "profileViews": null,
-      "ret": [
-        100,
-        79,
-        50,
-        36,
-        27
-      ]
-    },
-    {
-      "id": "7711268348696235286",
-      "date": "2026-11-25",
-      "code": "R-Bird",
-      "name": "Bird inspired heels",
-      "shoe": "Bird heels",
-      "fmt": "Carousel",
-      "paid": false,
-      "views": 99,
-      "likes": 20,
-      "comments": 1,
-      "shares": 1,
-      "saves": 4,
-      "avgWatch": 3.48,
-      "completion": 14.3,
-      "follows": 1,
-      "reach": 205,
-      "profileViews": 3,
-      "ret": null
-    },
-    {
-      "id": "7712362138928467203",
-      "date": "2026-11-26",
-      "code": "NTS1",
-      "name": "Mallard Duck",
-      "shoe": "Mallard Duck",
-      "fmt": "Video",
-      "paid": false,
-      "views": 103,
-      "likes": 11,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "avgWatch": 3.8,
-      "completion": 2.2,
-      "follows": 0,
-      "reach": 149,
-      "profileViews": null,
-      "ret": [
-        100,
-        80,
-        68,
-        53,
-        21
-      ]
-    },
-    {
-      "id": "7712076303955938582",
-      "date": "2026-11-27",
-      "code": "K4",
-      "name": "Fake-shoe comment reply",
-      "shoe": "Split Sneakers",
-      "fmt": "Video",
-      "paid": false,
-      "views": 106,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avgWatch": 4.39,
-      "completion": 2.5,
-      "follows": 0,
-      "reach": 2,
-      "profileViews": null,
-      "ret": [
-        100,
-        78,
-        53,
-        45,
-        36
-      ],
-      "unreliable": true,
-      "reliabilityNote": "Studio shows 2 viewers, so reach, audience and hook rate are flagged and left out of totals and averages."
-    },
-    {
-      "id": "7712141590059420950",
-      "date": "2026-11-28",
-      "code": "K12",
-      "name": "Museum Weissenfels carousel",
-      "shoe": "Museum Germany pieces",
-      "fmt": "Carousel",
-      "paid": false,
-      "views": 105,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avgWatch": 3.41,
-      "completion": 2.9,
-      "follows": 0,
-      "reach": 1,
-      "profileViews": null,
-      "ret": null,
-      "unreliable": true,
-      "reliabilityNote": "TikTok Studio read 29 Nov 07:57 Israel time: still processing (reach 1), so numbers are early and unreliable. No retention data."
-    }
+  "ageBands": [
+   "18-24",
+   "25-34",
+   "35-44",
+   "45-54",
+   "55+"
   ],
-  "audience": {
-    "7711268348696235286": {
-      "age": [
-        43.6,
-        39.2,
-        10.6,
-        1.8,
-        4.8
-      ],
-      "newViewers": 99,
-      "nonFollowers": 97,
-      "countries": [
-        [
-          "Russia",
-          29.2
-        ],
-        [
-          "Israel",
-          12.7
-        ]
-      ],
-      "traffic": []
-    },
-    "7710167159288335639": {
-      "age": [
-        22,
-        30,
-        22,
-        13,
-        13
-      ],
-      "female": 43,
-      "male": 54,
-      "newViewers": 99,
-      "nonFollowers": 99,
-      "countries": [
-        [
-          "South Africa",
-          74.3
-        ],
-        [
-          "United Kingdom",
-          15.6
-        ],
-        [
-          "United States",
-          3.8
-        ],
-        [
-          "Others",
-          2.8
-        ],
-        [
-          "Mali",
-          1.1
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          88.9
-        ],
-        [
-          "Personal profile",
-          6.3
-        ],
-        [
-          "Other",
-          2.6
-        ],
-        [
-          "Following",
-          2
-        ]
-      ]
-    },
-    "7709165279489658134": {
-      "age": [
-        32,
-        43,
-        13,
-        8,
-        4
-      ],
-      "female": 74,
-      "male": 25,
-      "newViewers": 100,
-      "nonFollowers": 97,
-      "countries": [
-        [
-          "Others",
-          28.5
-        ],
-        [
-          "Israel",
-          20.9
-        ],
-        [
-          "Russia",
-          12.1
-        ],
-        [
-          "United States",
-          10.8
-        ],
-        [
-          "Germany",
-          6.2
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          94.4
-        ],
-        [
-          "Personal profile",
-          3.6
-        ],
-        [
-          "Other",
-          2
-        ],
-        [
-          "Search",
-          0.1
-        ]
-      ]
-    },
-    "7710672292266741014": {
-      "age": [
-        34,
-        39,
-        15,
-        6,
-        6
-      ],
-      "female": 65,
-      "male": 34,
-      "newViewers": 98,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "United Kingdom",
-          59.8
-        ],
-        [
-          "Others",
-          16.9
-        ],
-        [
-          "Israel",
-          3.4
-        ],
-        [
-          "Ireland",
-          3
-        ],
-        [
-          "Italy",
-          3
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          94.1
-        ],
-        [
-          "Personal profile",
-          4.6
-        ],
-        [
-          "Search",
-          1.3
-        ],
-        [
-          "Following",
-          0.1
-        ]
-      ]
-    },
-    "7710614763914398998": {
-      "age": [
-        44,
-        34,
-        14,
-        4,
-        4
-      ],
-      "female": 71,
-      "male": 28,
-      "newViewers": 91,
-      "nonFollowers": 99,
-      "countries": [
-        [
-          "Israel",
-          30.3
-        ],
-        [
-          "Others",
-          18.6
-        ],
-        [
-          "Belarus",
-          16
-        ],
-        [
-          "United States",
-          10.1
-        ],
-        [
-          "United Kingdom",
-          7.4
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          95.2
-        ],
-        [
-          "Personal profile",
-          4.8
-        ],
-        [
-          "Following",
-          0.1
-        ],
-        [
-          "Direct messages",
-          0.1
-        ]
-      ]
-    },
-    "7709154513973792022": {
-      "age": [
-        32,
-        41,
-        22,
-        3,
-        2
-      ],
-      "female": 73,
-      "male": 23,
-      "newViewers": 97,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "Others",
-          29.4
-        ],
-        [
-          "Israel",
-          21.3
-        ],
-        [
-          "United Kingdom",
-          18.9
-        ],
-        [
-          "Italy",
-          6.1
-        ],
-        [
-          "Poland",
-          4.9
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          95.1
-        ],
-        [
-          "Personal profile",
-          4.3
-        ],
-        [
-          "Search",
-          0.6
-        ],
-        [
-          "Sound",
-          0.1
-        ]
-      ]
-    },
-    "7709249350131518742": {
-      "age": [
-        32,
-        40,
-        16,
-        6,
-        6
-      ],
-      "female": 61,
-      "male": 39,
-      "newViewers": 95,
-      "nonFollowers": 99,
-      "countries": [
-        [
-          "Israel",
-          89
-        ],
-        [
-          "Belarus",
-          2.6
-        ],
-        [
-          "Others",
-          2.6
-        ],
-        [
-          "France",
-          1.1
-        ],
-        [
-          "Italy",
-          1.1
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          93.7
-        ],
-        [
-          "Personal profile",
-          6.3
-        ],
-        [
-          "Following",
-          0.1
-        ],
-        [
-          "Direct messages",
-          0.1
-        ]
-      ]
-    },
-    "7710711731185700099": {
-      "age": [
-        36,
-        37,
-        19,
-        4,
-        4
-      ],
-      "female": 85,
-      "male": 15,
-      "newViewers": 88,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "Israel",
-          89.6
-        ],
-        [
-          "Palestine",
-          2.5
-        ],
-        [
-          "Canada",
-          1.9
-        ],
-        [
-          "Netherlands",
-          1.2
-        ],
-        [
-          "United States",
-          1.2
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          92.6
-        ],
-        [
-          "Personal profile",
-          6.8
-        ],
-        [
-          "Direct messages",
-          0.6
-        ],
-        [
-          "Following",
-          0.1
-        ]
-      ]
-    },
-    "7548706264113564961": {
-      "age": [
-        14,
-        39,
-        28,
-        13,
-        6
-      ],
-      "female": 77,
-      "male": 21,
-      "newViewers": 88,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "Indonesia",
-          53.6
-        ],
-        [
-          "Others",
-          22.5
-        ],
-        [
-          "Israel",
-          14.2
-        ],
-        [
-          "United States",
-          2.8
-        ],
-        [
-          "Nigeria",
-          2.3
-        ]
-      ],
-      "traffic": [
-        [
-          "Search",
-          81.1
-        ],
-        [
-          "For You",
-          12.8
-        ],
-        [
-          "Other",
-          3.9
-        ],
-        [
-          "Personal profile",
-          2.2
-        ]
-      ]
-    },
-    "7548184727472131350": {
-      "age": [
-        31,
-        46,
-        13,
-        8,
-        2
-      ],
-      "female": 70,
-      "male": 23,
-      "newViewers": 94,
-      "nonFollowers": 99,
-      "countries": [
-        [
-          "Israel",
-          79.7
-        ],
-        [
-          "United Kingdom",
-          5.1
-        ],
-        [
-          "Others",
-          4.4
-        ],
-        [
-          "United States",
-          3.6
-        ],
-        [
-          "Germany",
-          2.2
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          72.3
-        ],
-        [
-          "Personal profile",
-          20.4
-        ],
-        [
-          "Other",
-          7.3
-        ],
-        [
-          "Following",
-          0.1
-        ]
-      ]
-    },
-    "7712076303955938582": {
-      "age": [
-        48,
-        37,
-        5,
-        5,
-        5
-      ],
-      "female": 66,
-      "male": 34,
-      "newViewers": 0,
-      "nonFollowers": 99,
-      "countries": [
-        [
-          "Israel",
-          33.1
-        ],
-        [
-          "Belarus",
-          17.8
-        ],
-        [
-          "Others",
-          17.2
-        ],
-        [
-          "United States",
-          6.5
-        ],
-        [
-          "Palestine",
-          5.3
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          99.4
-        ],
-        [
-          "Personal profile",
-          0.6
-        ],
-        [
-          "Following",
-          0.1
-        ],
-        [
-          "Direct messages",
-          0.1
-        ]
-      ]
-    },
-    "7712362138928467203": {
-      "age": [
-        42,
-        45,
-        7,
-        3,
-        3
-      ],
-      "female": 79,
-      "male": 19,
-      "newViewers": 95,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "Israel",
-          26
-        ],
-        [
-          "Ukraine",
-          17.6
-        ],
-        [
-          "Belarus",
-          13.7
-        ],
-        [
-          "Others",
-          10.4
-        ],
-        [
-          "Kazakhstan",
-          8.8
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          97.8
-        ],
-        [
-          "Personal profile",
-          2.2
-        ],
-        [
-          "Following",
-          0.1
-        ],
-        [
-          "Direct messages",
-          0.1
-        ]
-      ]
-    },
-    "7548414649495031073": {
-      "age": [
-        48,
-        32,
-        14,
-        4,
-        2
-      ],
-      "female": 69,
-      "male": 28,
-      "newViewers": 93,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "Israel",
-          87.1
-        ],
-        [
-          "United States",
-          4.1
-        ],
-        [
-          "United Kingdom",
-          2.4
-        ],
-        [
-          "Germany",
-          1.6
-        ],
-        [
-          "Ethiopia",
-          1
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          80.5
-        ],
-        [
-          "Personal profile",
-          19.5
-        ],
-        [
-          "Following",
-          0.1
-        ],
-        [
-          "Search",
-          0.1
-        ]
-      ]
-    },
-    "7551071023546780950": {
-      "age": [
-        0,
-        12,
-        37,
-        32,
-        19
-      ],
-      "female": 100,
-      "male": 0,
-      "newViewers": 79,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "United States",
-          96.2
-        ],
-        [
-          "Puerto Rico",
-          1.2
-        ],
-        [
-          "Others",
-          1.1
-        ],
-        [
-          "United Kingdom",
-          1
-        ],
-        [
-          "Canada",
-          1
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          98.7
-        ],
-        [
-          "Search",
-          0.7
-        ],
-        [
-          "Personal profile",
-          0.6
-        ],
-        [
-          "Following",
-          0.1
-        ]
-      ]
-    },
-    "7551071023546830102": {
-      "age": [
-        0,
-        11,
-        38,
-        33,
-        18
-      ],
-      "female": 100,
-      "male": 0,
-      "newViewers": 85,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "United States",
-          96.4
-        ],
-        [
-          "Puerto Rico",
-          1.2
-        ],
-        [
-          "Others",
-          1.1
-        ],
-        [
-          "Germany",
-          1
-        ],
-        [
-          "United Kingdom",
-          1
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          99
-        ],
-        [
-          "Personal profile",
-          0.6
-        ],
-        [
-          "Search",
-          0.4
-        ],
-        [
-          "Following",
-          0.1
-        ]
-      ]
-    },
-    "7551071023072824598": {
-      "age": [
-        0,
-        13,
-        37,
-        31,
-        19
-      ],
-      "female": 100,
-      "male": 0,
-      "newViewers": 79,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "United States",
-          95.3
-        ],
-        [
-          "Others",
-          1.5
-        ],
-        [
-          "Puerto Rico",
-          1.4
-        ],
-        [
-          "United Kingdom",
-          1
-        ],
-        [
-          "Germany",
-          1
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          99.1
-        ],
-        [
-          "Personal profile",
-          0.7
-        ],
-        [
-          "Search",
-          0.2
-        ],
-        [
-          "Following",
-          0.1
-        ]
-      ]
-    },
-    "7551071023546797334": {
-      "age": [
-        0,
-        14,
-        35,
-        31,
-        20
-      ],
-      "female": 100,
-      "male": 0,
-      "newViewers": 74,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "United States",
-          94.5
-        ],
-        [
-          "Others",
-          1.7
-        ],
-        [
-          "Puerto Rico",
-          1.4
-        ],
-        [
-          "United Kingdom",
-          1
-        ],
-        [
-          "Israel",
-          1
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          98.4
-        ],
-        [
-          "Search",
-          0.9
-        ],
-        [
-          "Personal profile",
-          0.7
-        ],
-        [
-          "Sound",
-          0.1
-        ]
-      ]
-    },
-    "7551071025107078422": {
-      "age": [
-        0,
-        13,
-        38,
-        30,
-        19
-      ],
-      "female": 100,
-      "male": 0,
-      "newViewers": 77,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "United States",
-          96.1
-        ],
-        [
-          "Puerto Rico",
-          1.3
-        ],
-        [
-          "Others",
-          1.1
-        ],
-        [
-          "United Kingdom",
-          1
-        ],
-        [
-          "Germany",
-          1
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          98.7
-        ],
-        [
-          "Search",
-          0.8
-        ],
-        [
-          "Personal profile",
-          0.5
-        ],
-        [
-          "Following",
-          0.1
-        ]
-      ]
-    },
-    "7550682208848153888": {
-      "age": [
-        33,
-        37,
-        9,
-        15,
-        6
-      ],
-      "female": 78,
-      "male": 22,
-      "newViewers": 64,
-      "nonFollowers": 99,
-      "countries": [
-        [
-          "Israel",
-          86
-        ],
-        [
-          "United States",
-          3
-        ],
-        [
-          "Others",
-          3
-        ],
-        [
-          "Finland",
-          1.5
-        ],
-        [
-          "Netherlands",
-          1.5
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          76.9
-        ],
-        [
-          "Personal profile",
-          21.6
-        ],
-        [
-          "Other",
-          1.5
-        ],
-        [
-          "Sound",
-          0.1
-        ]
-      ]
-    },
-    "7550479714817690902": {
-      "age": [
-        0,
-        10,
-        32,
-        36,
-        22
-      ],
-      "female": 100,
-      "male": 0,
-      "newViewers": 100,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "United States",
-          96.4
-        ],
-        [
-          "United Kingdom",
-          1
-        ],
-        [
-          "Puerto Rico",
-          1
-        ],
-        [
-          "Germany",
-          1
-        ],
-        [
-          "Guam",
-          1
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          98.7
-        ],
-        [
-          "Personal profile",
-          0.8
-        ],
-        [
-          "Search",
-          0.5
-        ],
-        [
-          "Following",
-          0.1
-        ]
-      ]
-    },
-    "7550478149054778646": {
-      "age": [
-        1,
-        16,
-        30,
-        32,
-        21
-      ],
-      "female": 99,
-      "male": 1,
-      "newViewers": 100,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "United States",
-          90.1
-        ],
-        [
-          "Others",
-          4
-        ],
-        [
-          "United Kingdom",
-          1.7
-        ],
-        [
-          "Germany",
-          1
-        ],
-        [
-          "Israel",
-          1
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          94
-        ],
-        [
-          "Search",
-          4.7
-        ],
-        [
-          "Personal profile",
-          1.2
-        ],
-        [
-          "Following",
-          0.1
-        ]
-      ]
-    },
-    "7550478149054762262": {
-      "age": [
-        3,
-        16,
-        31,
-        31,
-        19
-      ],
-      "female": 96,
-      "male": 4,
-      "newViewers": 99,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "United States",
-          86.1
-        ],
-        [
-          "Others",
-          6.1
-        ],
-        [
-          "United Kingdom",
-          2.4
-        ],
-        [
-          "Germany",
-          1.2
-        ],
-        [
-          "France",
-          1
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          87.6
-        ],
-        [
-          "Search",
-          11.6
-        ],
-        [
-          "Personal profile",
-          0.7
-        ],
-        [
-          "Following",
-          0.1
-        ]
-      ]
-    },
-    "7550479633121053974": {
-      "age": [
-        2,
-        16,
-        27,
-        31,
-        24
-      ],
-      "female": 97,
-      "male": 3,
-      "newViewers": 100,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "United States",
-          91.2
-        ],
-        [
-          "Others",
-          4.6
-        ],
-        [
-          "Philippines",
-          1.2
-        ],
-        [
-          "United Kingdom",
-          1
-        ],
-        [
-          "Puerto Rico",
-          1
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          92
-        ],
-        [
-          "Search",
-          6.6
-        ],
-        [
-          "Personal profile",
-          1.3
-        ],
-        [
-          "Following",
-          0.1
-        ]
-      ]
-    },
-    "7548482955769810208": {
-      "age": [
-        42,
-        41,
-        6,
-        6,
-        5
-      ],
-      "female": 81,
-      "male": 17,
-      "newViewers": 94,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "Israel",
-          84.8
-        ],
-        [
-          "Pakistan",
-          4.8
-        ],
-        [
-          "United States",
-          4
-        ],
-        [
-          "Germany",
-          1
-        ],
-        [
-          "United Kingdom",
-          1
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          83.9
-        ],
-        [
-          "Personal profile",
-          16.1
-        ],
-        [
-          "Search",
-          0.1
-        ],
-        [
-          "Other",
-          0.1
-        ]
-      ]
-    },
-    "7548187156825591062": {
-      "age": [
-        26,
-        42,
-        17,
-        11,
-        4
-      ],
-      "female": 58,
-      "male": 36,
-      "newViewers": 93,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "Israel",
-          71.8
-        ],
-        [
-          "United States",
-          8.1
-        ],
-        [
-          "Palestine",
-          7.3
-        ],
-        [
-          "Pakistan",
-          3.2
-        ],
-        [
-          "Others",
-          3.2
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          83.1
-        ],
-        [
-          "Personal profile",
-          16.9
-        ],
-        [
-          "Sound",
-          0.1
-        ],
-        [
-          "Following",
-          0.1
-        ]
-      ]
-    },
-    "7360085825830358304": {
-      "age": [
-        55,
-        28,
-        7,
-        7,
-        3
-      ],
-      "female": 80,
-      "male": 17,
-      "newViewers": 96,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "Others",
-          39.7
-        ],
-        [
-          "Netherlands",
-          12.7
-        ],
-        [
-          "United Kingdom",
-          9.3
-        ],
-        [
-          "Bulgaria",
-          8.5
-        ],
-        [
-          "Germany",
-          5.4
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          62.5
-        ],
-        [
-          "Search",
-          33.2
-        ],
-        [
-          "Personal profile",
-          3.3
-        ],
-        [
-          "Other",
-          1
-        ]
-      ]
-    },
-    "7359577893510384929": {
-      "age": [
-        49,
-        35,
-        9,
-        4,
-        3
-      ],
-      "female": 77,
-      "male": 18,
-      "newViewers": 98,
-      "nonFollowers": 100,
-      "countries": [
-        [
-          "Others",
-          44.7
-        ],
-        [
-          "United Kingdom",
-          9.1
-        ],
-        [
-          "Netherlands",
-          7.9
-        ],
-        [
-          "Hungary",
-          7.5
-        ],
-        [
-          "Germany",
-          5.7
-        ]
-      ],
-      "traffic": [
-        [
-          "For You",
-          51.1
-        ],
-        [
-          "Search",
-          43.7
-        ],
-        [
-          "Personal profile",
-          4.1
-        ],
-        [
-          "Other",
-          1.1
-        ]
-      ]
-    }
+  "about": "Single data file for the Kobi Levi Design growth dashboard. A daily job replaces this file and the site is redeployed. Do not invent numbers. Use null when a figure was not read.",
+  "conventions": [
+   "Dates are YYYY-MM-DD.",
+   "posts[].ret is the percent still watching at meta.retentionSeconds (0, 1, 2, 3 and 5 seconds). The 3-second hold is the entry aligned with 3. null means Studio showed no curve.",
+   "audience[postId].age is five percentages in meta.ageBands order. female and male are omitted when Studio did not give a percentage (the Bird post was described only as mostly female).",
+   "paid true is a paid boost or an ad. Codes starting with AD are the Sep 2025 Heels ads (16-17 Sep 2025). F1 is the 20 Nov 2026 paid boost.",
+   "unreliable true: the post stays in the view median and is excluded from the hook-rate average and from audience mixes.",
+   "null means the source had no figure. Do not substitute an estimate.",
+   "searchConsole.fixedWindows cells are strings as exported, including thousands separators. Daily clicks and impressions are integers, one per day from searchConsole.start.",
+   "targets drive the KPI tiles. Pacing is a straight line from each baseline on winStart to the target on winEnd. Percent of target is current divided by target.",
+   "weekly is the Sunday report. A daily refresh can leave weekly unchanged and only replace the blocks that were re-read.",
+   "Snapshot note fields are the source and read date for that reading. Collection-level wording lives in sources."
+  ],
+  "legacyKeys": {
+   "posts": "POSTS",
+   "audience": "AUD",
+   "snapshots.tiktokFollowers": "TT_FOLLOWERS",
+   "snapshots.linkedinFollowers": "LI_FOLLOWERS",
+   "snapshots.linkedinPosts": "LI_POSTS",
+   "snapshots.inquiries": "INQUIRIES",
+   "linkedin.windowPosts": "LI_WINDOW_POSTS",
+   "linkedin.account": "LI_ACCOUNT",
+   "searchConsole.start": "GSC_START",
+   "searchConsole.clicks": "GSC_CLICKS",
+   "searchConsole.impressions": "GSC_IMPR",
+   "searchConsole.fixedWindows": "GSC",
+   "paid.sep2025": "SEP25",
+   "paid.facts": "PAID_FACTS",
+   "benchmark.readLabel": "BENCH_READ",
+   "benchmark.accounts": "BENCH",
+   "tests.items": "tests",
+   "tests.baseline": "TEST_BASELINE",
+   "weekly": "WEEKLY"
   },
-  "snapshots": {
-    "tiktokFollowers": [
-      {
-        "date": "2026-11-16",
-        "v": 9,
-        "note": "approximate baseline, KPI tracker"
-      },
-      {
-        "date": "2026-11-23",
-        "v": 38,
-        "note": "KPI tracker, Weekly Snapshot week 1"
-      },
-      {
-        "date": "2026-11-28",
-        "v": 40,
-        "note": "TikTok public profile, read 28 Nov 2026"
-      },
-      {
-        "date": "2026-11-29",
-        "v": 40,
-        "note": "TikTok Studio account page, read 29 Nov 2026 07:57 Israel time"
-      }
+  "lastUpdated": "2026-11-30 08:55 Asia/Jerusalem"
+ },
+ "sources": {
+  "dataThrough": "TikTok Studio read 30 Nov 2026 ~08:40 (Asia/Jerusalem); Search Console final to 28 Nov 2026",
+  "posts": "TikTok Studio per-post analytics, /workspace/kobi-tiktok-analytics/posts_2026-11-28.csv, read 28 Nov 2026. Reach above 1,000 is rounded by Studio. Format and shoe: posting calendar / earlier Page data (28 Nov). Profile views: only the Bird post (Alex's Studio screenshot, 28 Nov). Paid: F1 (20 Nov carousel) was a paid boost; the 9 Sep 2025 \"You Never Had Heels\" posts are ads.",
+  "k12": "K12 museum carousel, posted 28 Nov 22:00. TikTok Studio read 29 Nov 07:57 Israel time: still processing (reach 1), so numbers are early and unreliable. No retention data.",
+  "audience": "TikTok Studio audience and traffic CSVs (audience_2026-11-28.csv, traffic_2026-11-28.csv), read 28 Nov 2026. Top 5 countries and top 4 traffic sources per post, % of viewers. Bird post (7711268348696235286) audience: Alex's Studio screenshot, 28 Nov (gender shown only as \"mostly female\", so no %). R3 and 7550533573137255713 have no audience data in Studio.",
+  "tiktokFollowers": "TikTok followers: ~16 Nov = approximate baseline (KPI tracker, master brief); 23 Nov = KPI tracker Weekly Snapshot week 1; 28 Nov = TikTok public profile, read 28 Nov 2026. 29 Nov: TikTok Studio account page, read 29 Nov 2026 07:57 Israel time.",
+  "linkedin": "LinkedIn: 651 followers and 0 posts = baseline (KPI tracker, approximate mid-Nov). 657 followers, account dashboard and post metrics: Kobi Platforms LinkedIn screenshots, 28 Nov 2026 at 15:06 Israel time. Verified. 29 Nov follower snapshot: Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time (verified, +2% 7d).",
+  "inquiries": "Inquiries: KPI tracker, Inquiry Log (ongoing) tab has no rows, read 28 Nov 2026. 29 Nov read: header only, no rows (count 0, kept as is). From 29 Nov 2026, start counting inquiries from GA4 generate_lead (CF7 form 640), GTM version \"Inquiry tracking: CF7 generate_lead (29 Nov)\", per Growth Marketing Manager 29 Nov 2026. WooCommerce purchases are not tracked yet. No GA4 generate_lead count has been read yet.",
+  "baselines": "Baselines for pacing (KPI tracker, approximate mid-Nov): TikTok median views 112, TikTok followers 9, LinkedIn followers 651, LinkedIn posts 0.",
+  "gscDaily": "Google Search Console, sc-domain:kobilevidesign.com, daily clicks and impressions from 30 Aug 2026, final days to 26 Nov 2026, read 28 Nov 2026.",
+  "gscFixed": "Search Console fixed windows (28 days 30 Oct - 26 Nov, 90 days 29 Aug - 26 Nov), read 28 Nov 2026. Not date-filtered.",
+  "paid": "TikTok for Business API (ad account Kobi Levi0909, read 28 Nov 2026): lifetime spend $172.75 on 16-19 Sep 2025, 61,403 impressions, 352 clicks, 145 profile visits, 4 follows. $0 in the last 30 days as of that 28 Nov read. Paid-tab rows: TikTok for Business, KPI tracker and Growth Marketing Manager, read 28 Nov 2026. Added 29 Nov 2026 (Growth Marketing Manager): in-app TikTok Promote of Sketch-to-shoe (7710614763914398998), $50 / 7 days, US, women 18-44, follower goal, charged in EUR (about €43-47), set up 29 Nov 2026, pending TikTok approval. Metrics (spend, views, follows, cost per follow, follows per 1,000 views) are pending (null) until Kobi Platforms sends numbers on 30 Nov and 6 Dec 2026. The post's organic numbers before the Promote stay in the organic baseline (posts[].paid remains false).",
+  "benchmark": "Public benchmark of the approved watchlist vs Kobi, read 28 Nov 2026 (Asia/Jerusalem). TikTok account totals: official public profile pages. TikTok recent views: public embed lists; last-10 median is the 10 most recent videos by date (older pins excluded). Kobi median views: organic TikTok Studio posts 17-27 Nov (F1 paid boost excluded); public last-10 median is also 125. Instagram: official profile cards via web search, 28 Nov 2026 (post-level views not visible without sign-in; sign-in was not used). LinkedIn: official company page descriptions, 28 Nov 2026, followers only. A missing figure was left null and was not estimated.",
+  "tests": "00_Kobi Posting Calendar (read 28 Nov 2026) and Alex, 28 Nov. K17 is not yet posted; scores stay empty until 72 hours after it goes live. 3-second hold for that test is compared with R0 Gum-heel runway (12%), TikTok Studio, read 28 Nov 2026, not the process-opener median. Opener pending Alex's OK: street-worn or a macro studio opener. The gum-heel close-up is for EE1 on 24 Dec (Alex, 28 Nov), not this test. EE1 is not a test slot. Baseline rows: TikTok Studio, posts_2026-11-28.csv, read 28 Nov 2026. Organic process-opener posts.",
+  "weekly": "Sunday weekly deep report for 22-28 Nov 2026, written 29 Nov 2026. The daily routine does not have to edit this array. Text is stored as written, including its own rounded figures.",
+  "pacing": "Straight line from the KPI-tracker baseline on 17 Nov 2026 (winStart) to the 16 Dec 2026 target (winEnd). On pace when the current reading is at or above the line. Percent of target is current / target (the weekly report's '21% of target' is 125 / 600). From 29 Nov 2026 the 16 Dec follower targets used for pacing are TikTok 150 and LinkedIn 700. Stretch values (TikTok 300, LinkedIn 750) are shown on the target label and are not used for the pace line. Targets updated by the Growth Marketing Manager, 29 Nov 2026.",
+  "paidNote": "Sketch Promote numbers awaited from Kobi Platforms (30 Nov)"
+ },
+ "targets": {
+  "tiktokMedianViews": {
+   "label": "TikTok median organic views",
+   "baseline": 112,
+   "target": 600,
+   "targetLabel": "600+",
+   "by": "2026-12-16",
+   "perDay": false,
+   "source": "Baseline 112: KPI tracker, approximate mid-Nov. Target 600+ median organic views by 16 Dec 2026."
+  },
+  "tiktokFollowers": {
+   "label": "TikTok followers",
+   "baseline": 9,
+   "target": 150,
+   "targetLabel": "150 (stretch 300)",
+   "by": "2026-12-16",
+   "longTerm": 5000,
+   "longTermBy": "2027-03-16",
+   "perDay": true,
+   "source": "Baseline 9: KPI tracker, approximate mid-Nov. Target 150 by 16 Dec 2026 (Growth Marketing Manager, 29 Nov 2026; previously the 16 Dec figure was the 300 stretch). Stretch 300. Long term 5,000 by 16 Mar 2027."
+  },
+  "linkedinPosts": {
+   "label": "LinkedIn posts",
+   "baseline": 0,
+   "target": 7,
+   "targetLabel": "7",
+   "by": "2026-12-16",
+   "perDay": false,
+   "source": "Baseline 0: KPI tracker. Target 7 posts published by 16 Dec 2026."
+  },
+  "linkedinFollowers": {
+   "label": "LinkedIn followers",
+   "baseline": 651,
+   "target": 700,
+   "targetLabel": "700 (stretch 750)",
+   "by": "2026-12-16",
+   "longTerm": 1500,
+   "longTermBy": "2027-03-16",
+   "perDay": true,
+   "source": "Baseline 651: KPI tracker, approximate mid-Nov. Target 700 by 16 Dec 2026 (Growth Marketing Manager, 29 Nov 2026; previously 750). Stretch 750. Long term 1,500 by 16 Mar 2027."
+  },
+  "inquiries": {
+   "label": "Inquiries",
+   "trackingOnly": true,
+   "target": null,
+   "source": "Tracking only, no numeric target set. From 29 Nov 2026 the source is GA4 generate_lead from CF7 form 640, GTM version \"Inquiry tracking: CF7 generate_lead (29 Nov)\". WooCommerce purchases are not tracked yet. Existing KPI tracker Inquiry Log counts are kept as is (0 rows as of the 28 and 29 Nov 2026 reads). No GA4 generate_lead count has been read yet."
+  }
+ },
+ "links": [
+  {
+   "title": "Kobi Levi - 30-Day KPI Tracker",
+   "site": "Google Sheets",
+   "date": "read 28 Nov 2026",
+   "href": "https://docs.google.com/spreadsheets/d/1suVmqhdeqv9GAs-SEeo9DAJ4kY7TZK7jjLTdrrCc41g"
+  },
+  {
+   "title": "TikTok @kobilevidesign",
+   "site": "tiktok.com",
+   "date": "read 28 Nov 2026",
+   "href": "https://www.tiktok.com/@kobilevidesign"
+  },
+  {
+   "title": "Weissenfels museum post",
+   "site": "linkedin.com",
+   "date": "live about 15:03, 28 Nov 2026",
+   "href": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532429068928151552/"
+  }
+ ],
+ "posts": [
+  {
+   "id": "7359577893510384929",
+   "date": "2024-04-19",
+   "code": "ARC",
+   "name": "Real footwear art magic",
+   "shoe": "Archive",
+   "fmt": "Unknown",
+   "paid": false,
+   "views": 1096,
+   "likes": 19,
+   "comments": 0,
+   "shares": 2,
+   "saves": 3,
+   "avgWatch": 5.49,
+   "completion": 4,
+   "follows": 2,
+   "reach": 870,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7360085825830358304",
+   "date": "2024-04-21",
+   "code": "ARC",
+   "name": "Which one is your favorite?",
+   "shoe": "Archive",
+   "fmt": "Unknown",
+   "paid": false,
+   "views": 1152,
+   "likes": 12,
+   "comments": 0,
+   "shares": 6,
+   "saves": 1,
+   "avgWatch": 4.71,
+   "completion": 1.7,
+   "follows": 0,
+   "reach": 928,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7548184727472131350",
+   "date": "2025-09-09",
+   "code": "ARC",
+   "name": "Everlasting- Timeless Footwear",
+   "shoe": "Archive",
+   "fmt": "Unknown",
+   "paid": false,
+   "views": 115,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 6.81,
+   "completion": 2.9,
+   "follows": 0,
+   "reach": 111,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7548187156825591062",
+   "date": "2025-09-09",
+   "code": "ARC",
+   "name": "123 4 5 6 7 8, so many pieces",
+   "shoe": "Archive",
+   "fmt": "Unknown",
+   "paid": false,
+   "views": 109,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 4.02,
+   "completion": 0,
+   "follows": 1,
+   "reach": 104,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7548414649495031073",
+   "date": "2025-09-10",
+   "code": "ARC",
+   "name": "CapCut heels",
+   "shoe": "Archive",
+   "fmt": "Unknown",
+   "paid": false,
+   "views": 110,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 3.07,
+   "completion": 0.8,
+   "follows": 0,
+   "reach": 111,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7548482955769810208",
+   "date": "2025-09-10",
+   "code": "ARC",
+   "name": "Cheers",
+   "shoe": "Archive",
+   "fmt": "Unknown",
+   "paid": false,
+   "views": 113,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 2.7,
+   "completion": 0.8,
+   "follows": 0,
+   "reach": 108,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7548706264113564961",
+   "date": "2025-09-11",
+   "code": "ARC",
+   "name": "Archive post 09/11 (4961)",
+   "shoe": "Archive",
+   "fmt": "Unknown",
+   "paid": false,
+   "views": 1208,
+   "likes": 9,
+   "comments": 0,
+   "shares": 0,
+   "saves": 2,
+   "avgWatch": 2.7,
+   "completion": 8.5,
+   "follows": 0,
+   "reach": 1100,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7550682208848153888",
+   "date": "2025-09-16",
+   "code": "ARC",
+   "name": "Archive post 09/16 (3888)",
+   "shoe": "Archive",
+   "fmt": "Unknown",
+   "paid": false,
+   "views": 114,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 1.77,
+   "completion": 0.8,
+   "follows": 0,
+   "reach": 103,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7550533573137255713",
+   "date": "2025-09-16",
+   "code": "ARC",
+   "name": "Archive post 09/16 (5713)",
+   "shoe": "Archive",
+   "fmt": "Unknown",
+   "paid": false,
+   "views": 83,
+   "likes": 0,
+   "comments": 0,
+   "shares": 1,
+   "saves": 0,
+   "avgWatch": 4.38,
+   "completion": 17,
+   "follows": 0,
+   "reach": 83,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7550479714817690902",
+   "date": "2025-09-16",
+   "code": "AD1",
+   "name": "Heels ad (09/16, 0902)",
+   "shoe": "Heels ad creative",
+   "fmt": "Video",
+   "paid": true,
+   "views": 6305,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 1.45,
+   "completion": 0.6,
+   "follows": 0,
+   "reach": 6300,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7550478149054778646",
+   "date": "2025-09-16",
+   "code": "AD2",
+   "name": "Heels ad (09/16, 8646)",
+   "shoe": "Heels ad creative",
+   "fmt": "Video",
+   "paid": true,
+   "views": 2447,
+   "likes": 1,
+   "comments": 0,
+   "shares": 1,
+   "saves": 0,
+   "avgWatch": 1.9,
+   "completion": 0.6,
+   "follows": 1,
+   "reach": 2400,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7550478149054762262",
+   "date": "2025-09-16",
+   "code": "AD3",
+   "name": "Heels ad (09/16, 2262)",
+   "shoe": "Heels ad creative",
+   "fmt": "Video",
+   "paid": true,
+   "views": 1384,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 1.7,
+   "completion": 0.7,
+   "follows": 0,
+   "reach": 1400,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7550479633121053974",
+   "date": "2025-09-16",
+   "code": "AD4",
+   "name": "Heels ad (09/16, 3974)",
+   "shoe": "Heels ad creative",
+   "fmt": "Video",
+   "paid": true,
+   "views": 8524,
+   "likes": 21,
+   "comments": 1,
+   "shares": 0,
+   "saves": 1,
+   "avgWatch": 2.6,
+   "completion": 1.9,
+   "follows": 2,
+   "reach": 8400,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7551071023546780950",
+   "date": "2025-09-17",
+   "code": "AD5",
+   "name": "Heels ad (09/17, 0950)",
+   "shoe": "Heels ad creative",
+   "fmt": "Video",
+   "paid": true,
+   "views": 9339,
+   "likes": 4,
+   "comments": 0,
+   "shares": 1,
+   "saves": 0,
+   "avgWatch": 1.03,
+   "completion": 0.5,
+   "follows": 0,
+   "reach": 9200,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7551071023546830102",
+   "date": "2025-09-17",
+   "code": "AD6",
+   "name": "Heels ad (09/17, 0102)",
+   "shoe": "Heels ad creative",
+   "fmt": "Video",
+   "paid": true,
+   "views": 11000,
+   "likes": 25,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 1.96,
+   "completion": 0.3,
+   "follows": 2,
+   "reach": 11000,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7551071023072824598",
+   "date": "2025-09-17",
+   "code": "AD7",
+   "name": "Heels ad (09/17, 4598)",
+   "shoe": "Heels ad creative",
+   "fmt": "Video",
+   "paid": true,
+   "views": 7268,
+   "likes": 14,
+   "comments": 1,
+   "shares": 4,
+   "saves": 1,
+   "avgWatch": 1.45,
+   "completion": 0.3,
+   "follows": 1,
+   "reach": 7200,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7551071023546797334",
+   "date": "2025-09-17",
+   "code": "AD8",
+   "name": "Heels ad (09/17, 7334)",
+   "shoe": "Heels ad creative",
+   "fmt": "Video",
+   "paid": true,
+   "views": 4654,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saves": 1,
+   "avgWatch": 1.52,
+   "completion": 0.4,
+   "follows": 0,
+   "reach": 4600,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7551071025107078422",
+   "date": "2025-09-17",
+   "code": "AD9",
+   "name": "Heels ad (09/17, 8422)",
+   "shoe": "Heels ad creative",
+   "fmt": "Video",
+   "paid": true,
+   "views": 7235,
+   "likes": 11,
+   "comments": 0,
+   "shares": 1,
+   "saves": 0,
+   "avgWatch": 2,
+   "completion": 0.5,
+   "follows": 1,
+   "reach": 7100,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7709154513973792022",
+   "date": "2026-11-17",
+   "code": "R0",
+   "name": "Gum-heel runway",
+   "shoe": "Chewing Gum (heel)",
+   "fmt": "Video",
+   "paid": false,
+   "views": 156,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saves": 1,
+   "avgWatch": 1.7,
+   "completion": 2.4,
+   "follows": 0,
+   "reach": 148,
+   "profileViews": null,
+   "ret": [
+    100,
+    38,
+    17,
+    12,
+    9
+   ]
+  },
+  {
+   "id": "7709165279489658134",
+   "date": "2026-11-18",
+   "code": "F0",
+   "name": "Things I turned into shoes",
+   "shoe": "Everyday-object shoes",
+   "fmt": "Carousel",
+   "paid": false,
+   "views": 253,
+   "likes": 9,
+   "comments": 5,
+   "shares": 3,
+   "saves": 1,
+   "avgWatch": 4.79,
+   "completion": 11.1,
+   "follows": 0,
+   "reach": 276,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7709249350131518742",
+   "date": "2026-11-19",
+   "code": "R1",
+   "name": "Heels with sneakers in the bag",
+   "shoe": "Split Sneakers",
+   "fmt": "Video",
+   "paid": false,
+   "views": 146,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 3.98,
+   "completion": 10.1,
+   "follows": 0,
+   "reach": 153,
+   "profileViews": null,
+   "ret": [
+    100,
+    68,
+    56,
+    45,
+    35
+   ]
+  },
+  {
+   "id": "7710167159288335639",
+   "date": "2026-11-20",
+   "code": "F1",
+   "name": "Remember the split sneaker?",
+   "shoe": "Split Sneakers",
+   "fmt": "Carousel",
+   "paid": true,
+   "views": 1799,
+   "likes": 24,
+   "comments": 0,
+   "shares": 0,
+   "saves": 4,
+   "avgWatch": 5.51,
+   "completion": 5.8,
+   "follows": 29,
+   "reach": 1300,
+   "profileViews": null,
+   "ret": null
+  },
+  {
+   "id": "7710672292266741014",
+   "date": "2026-11-21",
+   "code": "R6",
+   "name": "Sliced Sneakers",
+   "shoe": "Sliced Sneakers",
+   "fmt": "Video",
+   "paid": false,
+   "views": 193,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 1,
+   "avgWatch": 3.76,
+   "completion": 6.3,
+   "follows": 0,
+   "reach": 207,
+   "profileViews": null,
+   "ret": [
+    100,
+    70,
+    39,
+    32,
+    23
+   ]
+  },
+  {
+   "id": "7710711731185700099",
+   "date": "2026-11-21",
+   "code": "K1",
+   "name": "Melting heels reveal",
+   "shoe": "Pink melting pumps",
+   "fmt": "Video",
+   "paid": false,
+   "views": 125,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 4.84,
+   "completion": 5,
+   "follows": 0,
+   "reach": 144,
+   "profileViews": null,
+   "ret": [
+    100,
+    74,
+    59,
+    52,
+    32
+   ]
+  },
+  {
+   "id": "7710614763914398998",
+   "date": "2026-11-22",
+   "code": "Sketch #1",
+   "name": "Sketch-to-shoe",
+   "shoe": "Black drip pump",
+   "fmt": "Video",
+   "paid": false,
+   "views": 125,
+   "likes": 10,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 6.09,
+   "completion": 8.6,
+   "follows": 0,
+   "reach": 164,
+   "profileViews": null,
+   "ret": [
+    100,
+    84,
+    71,
+    58,
+    33
+   ]
+  },
+  {
+   "id": "7711782273040895235",
+   "date": "2026-11-24",
+   "code": "R3",
+   "name": "Twisted Sneakers",
+   "shoe": "Twisted Sneakers",
+   "fmt": "Video",
+   "paid": false,
+   "views": 59,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "saves": 2,
+   "avgWatch": 5.61,
+   "completion": 8.3,
+   "follows": 0,
+   "reach": 128,
+   "profileViews": null,
+   "ret": [
+    100,
+    79,
+    50,
+    36,
+    27
+   ]
+  },
+  {
+   "id": "7711268348696235286",
+   "date": "2026-11-25",
+   "code": "R-Bird",
+   "name": "Bird inspired heels",
+   "shoe": "Bird heels",
+   "fmt": "Carousel",
+   "paid": false,
+   "views": 99,
+   "likes": 20,
+   "comments": 1,
+   "shares": 1,
+   "saves": 4,
+   "avgWatch": 3.48,
+   "completion": 14.3,
+   "follows": 1,
+   "reach": 205,
+   "profileViews": 3,
+   "ret": null
+  },
+  {
+   "id": "7712362138928467203",
+   "date": "2026-11-26",
+   "code": "NTS1",
+   "name": "Mallard Duck",
+   "shoe": "Mallard Duck",
+   "fmt": "Video",
+   "paid": false,
+   "views": 103,
+   "likes": 11,
+   "comments": 1,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 3.8,
+   "completion": 2.2,
+   "follows": 0,
+   "reach": 149,
+   "profileViews": null,
+   "ret": [
+    100,
+    80,
+    68,
+    53,
+    21
+   ]
+  },
+  {
+   "id": "7712076303955938582",
+   "date": "2026-11-27",
+   "code": "K4",
+   "name": "Fake-shoe comment reply",
+   "shoe": "Split Sneakers",
+   "fmt": "Video",
+   "paid": false,
+   "views": 106,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 4.39,
+   "completion": 2.5,
+   "follows": 0,
+   "reach": 2,
+   "profileViews": null,
+   "ret": [
+    100,
+    78,
+    53,
+    45,
+    36
+   ],
+   "unreliable": true,
+   "reliabilityNote": "Studio shows 2 viewers, so reach, audience and hook rate are flagged and left out of totals and averages."
+  },
+  {
+   "id": "7712141590059420950",
+   "date": "2026-11-28",
+   "code": "K12",
+   "name": "Museum Weissenfels carousel",
+   "shoe": "Museum Germany pieces",
+   "fmt": "Carousel",
+   "paid": false,
+   "views": 105,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "avgWatch": 3.41,
+   "completion": 2.9,
+   "follows": 0,
+   "reach": 1,
+   "profileViews": null,
+   "ret": null,
+   "unreliable": true,
+   "reliabilityNote": "TikTok Studio read 29 Nov 07:57 Israel time: still processing (reach 1), so numbers are early and unreliable. No retention data."
+  }
+ ],
+ "audience": {
+  "7711268348696235286": {
+   "age": [
+    43.6,
+    39.2,
+    10.6,
+    1.8,
+    4.8
+   ],
+   "newViewers": 99,
+   "nonFollowers": 97,
+   "countries": [
+    [
+     "Russia",
+     29.2
     ],
-    "linkedinFollowers": [
-      {
-        "date": "2026-11-16",
-        "v": 651,
-        "note": "baseline, KPI tracker (approximate)"
-      },
-      {
-        "date": "2026-11-28",
-        "v": 657,
-        "note": "Kobi Platforms LinkedIn screenshots, 28 Nov 2026 at 15:06 Israel time (verified)"
-      },
-      {
-        "date": "2026-11-29",
-        "v": 657,
-        "note": "Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time (verified, +2% 7d)"
-      }
-    ],
-    "linkedinPosts": [
-      {
-        "date": "2026-11-16",
-        "v": 0,
-        "note": "baseline, KPI tracker"
-      },
-      {
-        "date": "2026-11-24",
-        "v": 1,
-        "note": "Post #1 'For 25 years…', about 24 Nov; screenshots 28 Nov 2026, 15:06 Israel time"
-      },
-      {
-        "date": "2026-11-28",
-        "v": 2,
-        "note": "Post #2 Weissenfels museum post, live about 15:03, 28 Nov 2026; screenshots 28 Nov 2026, 15:06 Israel time"
-      }
-    ],
-    "inquiries": [
-      {
-        "date": "2026-11-28",
-        "v": 0,
-        "note": "KPI tracker Inquiry Log, read 28 Nov 2026"
-      },
-      {
-        "date": "2026-11-29",
-        "v": 0,
-        "note": "KPI tracker Inquiry Log (header only, no rows), read 29 Nov 2026"
-      }
+    [
+     "Israel",
+     12.7
     ]
+   ],
+   "traffic": []
   },
-  "linkedin": {
-    "windowPosts": [
-      {
-        "n": 1,
-        "date": "2026-11-24",
-        "dateNote": "about 24 Nov",
-        "title": "For 25 years…",
-        "url": "",
-        "impressions": 671,
-        "inNetworkPct": 42,
-        "outNetworkPct": 58,
-        "membersReached": 397,
-        "profileViewers": 6,
-        "followersGained": 3,
-        "socialEngagements": 43,
-        "engRate": 6.4,
-        "metricsNote": "Engagement is 6.4% of impressions (27 reactions, 13 comments, 2 reposts, 1 save per Platforms' page read). Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time. Was 611 impressions on 28 Nov 15:06."
-      },
-      {
-        "n": 2,
-        "date": "2026-11-28",
-        "dateNote": "live about 15:03, 28 Nov",
-        "title": "Weissenfels museum post",
-        "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532429068928151552/",
-        "impressions": 117,
-        "inNetworkPct": 74,
-        "outNetworkPct": 26,
-        "membersReached": 52,
-        "profileViewers": 0,
-        "followersGained": 0,
-        "socialEngagements": 5,
-        "engRate": 4.3,
-        "metricsNote": "24h read: 5 reactions, 0 comments, reposts or saves. Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time."
-      }
+  "7710167159288335639": {
+   "age": [
+    22,
+    30,
+    22,
+    13,
+    13
+   ],
+   "female": 43,
+   "male": 54,
+   "newViewers": 99,
+   "nonFollowers": 99,
+   "countries": [
+    [
+     "South Africa",
+     74.3
     ],
-    "account": {
-      "profileViewers": 10,
-      "postImpressions": 790,
-      "source": "Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time (last 7 days; 9 search appearances 17-23 Nov)"
-    }
-  },
-  "searchConsole": {
-    "property": "sc-domain:kobilevidesign.com",
-    "start": "2026-08-30",
-    "clicks": [
-      9,
-      8,
-      16,
-      15,
-      22,
-      10,
-      14,
-      17,
-      22,
-      36,
-      31,
-      27,
-      18,
-      15,
-      14,
-      9,
-      16,
-      21,
-      33,
-      31,
-      22,
-      22,
-      21,
-      21,
-      15,
-      10,
-      6,
-      9,
-      15,
-      11,
-      23,
-      14,
-      14,
-      9,
-      11,
-      16,
-      14,
-      10,
-      16,
-      16,
-      12,
-      6,
-      8,
-      7,
-      13,
-      13,
-      13,
-      18,
-      27,
-      67,
-      63,
-      41,
-      29,
-      13,
-      24,
-      17,
-      10,
-      12,
-      8,
-      11,
-      14,
-      18,
-      14,
-      7,
-      8,
-      15,
-      9,
-      12,
-      13,
-      13,
-      12,
-      17,
-      20,
-      27,
-      23,
-      17,
-      8,
-      8,
-      10,
-      16,
-      22,
-      10,
-      16,
-      15,
-      4,
-      7,
-      24,
-      17,
-      11,
-      9
+    [
+     "United Kingdom",
+     15.6
     ],
-    "impressions": [
-      366,
-      411,
-      472,
-      501,
-      513,
-      513,
-      470,
-      490,
-      502,
-      546,
-      546,
-      454,
-      455,
-      416,
-      458,
-      481,
-      517,
-      490,
-      515,
-      498,
-      474,
-      416,
-      396,
-      510,
-      459,
-      625,
-      565,
-      601,
-      649,
-      593,
-      540,
-      492,
-      421,
-      422,
-      453,
-      451,
-      450,
-      443,
-      448,
-      477,
-      590,
-      714,
-      798,
-      687,
-      640,
-      543,
-      569,
-      577,
-      643,
-      592,
-      563,
-      534,
-      534,
-      456,
-      482,
-      388,
-      381,
-      406,
-      419,
-      403,
-      383,
-      329,
-      327,
-      343,
-      360,
-      394,
-      332,
-      350,
-      369,
-      344,
-      401,
-      404,
-      432,
-      414,
-      470,
-      405,
-      390,
-      466,
-      492,
-      439,
-      376,
-      445,
-      424,
-      381,
-      354,
-      371,
-      395,
-      421,
-      409,
-      399
+    [
+     "United States",
+     3.8
     ],
-    "fixedWindows": {
-      "Last 28 days": {
-        "range": "30 Oct - 26 Nov 2026",
-        "clicks": "393",
-        "impressions": "11,037",
-        "ctr": "3.56%",
-        "position": "4.40",
-        "queries": [
-          [
-            "kobi levi",
-            "109",
-            "293",
-            "37.2%",
-            "2.3"
-          ],
-          [
-            "kobi levi shoes",
-            "39",
-            "104",
-            "37.5%",
-            "2.2"
-          ],
-          [
-            "kobilevidesign",
-            "17",
-            "22",
-            "77.3%",
-            "1.0"
-          ],
-          [
-            "kobi levi design",
-            "9",
-            "14",
-            "64.3%",
-            "1.0"
-          ],
-          [
-            "kobi levi shoes (Hebrew)",
-            "7",
-            "24",
-            "29.2%",
-            "1.0"
-          ],
-          [
-            "kobi levi schuhe",
-            "5",
-            "17",
-            "29.4%",
-            "1.0"
-          ],
-          [
-            "where to buy",
-            "2",
-            "4",
-            "50.0%",
-            "6.5"
-          ],
-          [
-            "xxxpump",
-            "2",
-            "53",
-            "3.8%",
-            "7.2"
-          ],
-          [
-            "banana shoes",
-            "1",
-            "729",
-            "0.1%",
-            "2.7"
-          ],
-          [
-            "heart heels",
-            "1",
-            "105",
-            "1.0%",
-            "1.8"
-          ]
-        ],
-        "pages": [
-          [
-            "/ (home)",
-            "219",
-            "1,834",
-            "11.9%",
-            "4.0"
-          ],
-          [
-            "/shop/",
-            "88",
-            "766",
-            "11.5%",
-            "3.6"
-          ],
-          [
-            "/about/",
-            "20",
-            "713",
-            "2.8%",
-            "3.0"
-          ],
-          [
-            "/product/xxx-pump/",
-            "14",
-            "194",
-            "7.2%",
-            "8.0"
-          ],
-          [
-            "/product/harp-black/",
-            "12",
-            "121",
-            "9.9%",
-            "3.9"
-          ],
-          [
-            "/product/chewing-gum-oxfords/",
-            "9",
-            "581",
-            "1.5%",
-            "3.1"
-          ],
-          [
-            "/product/banana/ (sold out)",
-            "8",
-            "1,826",
-            "0.4%",
-            "3.1"
-          ],
-          [
-            "/product/chewing-gum/ (sold out)",
-            "7",
-            "251",
-            "2.8%",
-            "6.3"
-          ],
-          [
-            "/product/mallard-duck/",
-            "6",
-            "238",
-            "2.5%",
-            "3.4"
-          ],
-          [
-            "/product/violin/",
-            "4",
-            "174",
-            "2.3%",
-            "5.6"
-          ]
-        ],
-        "countries": [
-          [
-            "USA",
-            "127",
-            "5,016",
-            "2.5%",
-            "4.5"
-          ],
-          [
-            "Germany",
-            "45",
-            "335",
-            "13.4%",
-            "2.8"
-          ],
-          [
-            "Israel",
-            "41",
-            "303",
-            "13.5%",
-            "4.2"
-          ],
-          [
-            "UK",
-            "22",
-            "556",
-            "4.0%",
-            "3.6"
-          ],
-          [
-            "Spain",
-            "15",
-            "140",
-            "10.7%",
-            "2.9"
-          ],
-          [
-            "Canada",
-            "12",
-            "236",
-            "5.1%",
-            "4.6"
-          ]
-        ],
-        "devices": [
-          [
-            "Mobile",
-            "264",
-            "7,469",
-            "3.5%",
-            "4.5"
-          ],
-          [
-            "Desktop",
-            "116",
-            "3,440",
-            "3.4%",
-            "4.2"
-          ],
-          [
-            "Tablet",
-            "13",
-            "128",
-            "10.2%",
-            "3.2"
-          ]
-        ]
-      },
-      "Last 90 days": {
-        "range": "29 Aug - 26 Nov 2026",
-        "clicks": "1,513",
-        "impressions": "42,285",
-        "ctr": "3.58%",
-        "position": "4.17",
-        "queries": [
-          [
-            "kobi levi",
-            "419",
-            "1,006",
-            "41.7%",
-            "2.4"
-          ],
-          [
-            "kobi levi shoes",
-            "227",
-            "465",
-            "48.8%",
-            "1.5"
-          ],
-          [
-            "kobilevidesign",
-            "70",
-            "110",
-            "63.6%",
-            "1.0"
-          ],
-          [
-            "kobi levi design",
-            "25",
-            "35",
-            "71.4%",
-            "1.0"
-          ],
-          [
-            "kobi levi shoes (Hebrew)",
-            "23",
-            "90",
-            "25.6%",
-            "5.5"
-          ],
-          [
-            "kobi levi schuhe",
-            "20",
-            "58",
-            "34.5%",
-            "1.0"
-          ],
-          [
-            "banana shoes",
-            "10",
-            "3,468",
-            "0.3%",
-            "2.2"
-          ],
-          [
-            "duck heels",
-            "8",
-            "187",
-            "4.3%",
-            "1.8"
-          ],
-          [
-            "kobi levi heels",
-            "8",
-            "25",
-            "32.0%",
-            "1.0"
-          ],
-          [
-            "gum heels",
-            "7",
-            "99",
-            "7.1%",
-            "1.8"
-          ]
-        ],
-        "pages": [
-          [
-            "/ (home)",
-            "859",
-            "7,453",
-            "11.5%",
-            "4.5"
-          ],
-          [
-            "/shop/",
-            "323",
-            "2,805",
-            "11.5%",
-            "4.4"
-          ],
-          [
-            "/about/",
-            "52",
-            "2,504",
-            "2.1%",
-            "2.7"
-          ],
-          [
-            "/product/banana/ (sold out)",
-            "41",
-            "8,070",
-            "0.5%",
-            "2.8"
-          ],
-          [
-            "/product/chewing-gum-sneaker/",
-            "41",
-            "1,127",
-            "3.6%",
-            "3.7"
-          ],
-          [
-            "/product/chewing-gum-oxfords/",
-            "40",
-            "1,907",
-            "2.1%",
-            "3.2"
-          ],
-          [
-            "/product/chewing-gum/ (sold out)",
-            "39",
-            "843",
-            "4.6%",
-            "4.3"
-          ],
-          [
-            "/product/xxx-pump/",
-            "34",
-            "492",
-            "6.9%",
-            "8.2"
-          ],
-          [
-            "/product/mallard-duck/",
-            "30",
-            "716",
-            "4.2%",
-            "3.3"
-          ],
-          [
-            "/product/violin/",
-            "15",
-            "770",
-            "1.9%",
-            "4.2"
-          ]
-        ],
-        "countries": [
-          [
-            "USA",
-            "580",
-            "20,791",
-            "2.8%",
-            "4.3"
-          ],
-          [
-            "Israel",
-            "142",
-            "957",
-            "14.8%",
-            "5.4"
-          ],
-          [
-            "Germany",
-            "119",
-            "1,403",
-            "8.5%",
-            "2.7"
-          ],
-          [
-            "UK",
-            "93",
-            "2,594",
-            "3.6%",
-            "3.5"
-          ],
-          [
-            "Canada",
-            "51",
-            "1,018",
-            "5.0%",
-            "4.0"
-          ],
-          [
-            "Australia",
-            "39",
-            "1,001",
-            "3.9%",
-            "3.2"
-          ]
-        ],
-        "devices": [
-          [
-            "Mobile",
-            "1,124",
-            "26,290",
-            "4.3%",
-            "3.9"
-          ],
-          [
-            "Desktop",
-            "364",
-            "15,591",
-            "2.3%",
-            "4.7"
-          ],
-          [
-            "Tablet",
-            "25",
-            "404",
-            "6.2%",
-            "3.3"
-          ]
-        ]
-      }
-    }
-  },
-  "paid": {
-    "sep2025": {
-      "spend": 172.75,
-      "impressions": 61403,
-      "clicks": 352,
-      "profileVisits": 145,
-      "follows": 4
-    },
-    "facts": [
-      {
-        "item": "F1 boost",
-        "finding": "Carousel from 20 Nov, 1,799 views and 29 new followers. Cost unknown: it does not appear in the ad account, so it needs a receipt or the TikTok app Promote history.",
-        "source": "TikTok Studio, 28 Nov 2026; Growth Marketing Manager"
-      },
-      {
-        "item": "Sketch-to-shoe Promote (pending)",
-        "finding": "In-app TikTok Promote of Sketch-to-shoe (TikTok item 7710614763914398998, code Sketch #1). $50 budget, 7 days, US, women 18-44, follower goal. Charged in EUR, about €43-47. Set up 29 Nov 2026. Status: pending TikTok approval. Kobi Platforms will send numbers on 30 Nov and 6 Dec 2026. Metrics to track, all pending (null) until those reads: spend, views, follows, cost per follow, follows per 1,000 views. Benchmark: F1 (7710167159288335639) at 16 follows per 1,000 views. The post's organic numbers before the Promote stay in the organic baseline (posts[].paid remains false on this item).",
-        "source": "Growth Marketing Manager, 29 Nov 2026",
-        "status": "pending TikTok approval",
-        "postId": "7710614763914398998",
-        "budgetUsd": 50,
-        "durationDays": 7,
-        "spend": null,
-        "views": null,
-        "follows": null,
-        "costPerFollow": null,
-        "followsPer1000Views": null
-      },
-      {
-        "item": "Ad account spend, lifetime",
-        "finding": "$172.75, all on 16-19 Sep 2025: 61,403 impressions, 352 clicks, 145 profile visits, 4 follows.",
-        "source": "TikTok for Business, ad account Kobi Levi0909, 28 Nov 2026"
-      },
-      {
-        "item": "Last 30 days",
-        "finding": "$0 spent. No campaign spend 30 Oct to 28 Nov 2026.",
-        "source": "TikTok for Business, 28 Nov 2026"
-      },
-      {
-        "item": "Planned test",
-        "finding": "Spark Ads, $300 a month from 17 Dec 2026, after a 14 Dec Pixel check. The tracker Paid tab still shows an older $100 plan.",
-        "source": "Growth Marketing Manager 28 Nov; KPI tracker, 28 Nov 2026"
-      },
-      {
-        "item": "Pixel D302U5RC77U1PDQ6U6TG",
-        "finding": "Active. Events defined: PAGE_VIEW, LANDING_PAGE_VIEW, ENGAGED_SESSION. No Contact, Add to cart or Purchase event. Event counts are not readable here, so firing is unverified.",
-        "source": "TikTok for Business, 28 Nov 2026"
-      }
+    [
+     "Others",
+     2.8
+    ],
+    [
+     "Mali",
+     1.1
     ]
-  },
-  "benchmark": {
-    "readLabel": "28 Nov 2026",
-    "accounts": [
-      {
-        "group": "kobi",
-        "account": "Kobi Levi Design",
-        "platform": "TikTok",
-        "handle": "@kobilevidesign",
-        "url": "https://www.tiktok.com/@kobilevidesign",
-        "followers": 40,
-        "likes": 219,
-        "posts": 26,
-        "posts30": 10,
-        "freq": "11 posts from 17-27 Nov (10 organic + 1 paid boost), about daily",
-        "recentN": 10,
-        "medianViews": 125,
-        "medianPct": 312.5,
-        "topDate": "2026-11-18",
-        "topTopic": "Things I turned into shoes (organic carousel). The 20 Nov F1 carousel had 1,799 views but was a paid boost.",
-        "topViews": 253,
-        "topUrl": "https://www.tiktok.com/@kobilevidesign/video/7709165279489658134",
-        "inChart": true,
-        "source": "Public profile + TikTok Studio, 28 Nov 2026",
-        "notes": "Organic median from Studio posts 17-27 Nov. Public embed last-10 median is also 125, and includes F1."
-      },
-      {
-        "group": "top5",
-        "account": "I Can Make Shoes",
-        "platform": "TikTok",
-        "handle": "@icanmakeshoes",
-        "url": "https://www.tiktok.com/@icanmakeshoes",
-        "followers": 33436,
-        "likes": 157561,
-        "posts": 584,
-        "posts30": 10,
-        "freq": "at least 10 posts dated 29 Oct-28 Nov among 13 embed videos",
-        "recentN": 10,
-        "medianViews": 2058.5,
-        "medianPct": 6.16,
-        "topDate": "2026-11-06",
-        "topTopic": "Making your own shoes from home really is easier than you'd think (teaching hook)",
-        "topViews": 111100,
-        "topUrl": "https://www.tiktok.com/@icanmakeshoes/video/7705113987515485473",
-        "inChart": true,
-        "source": "Public profile + embed, 28 Nov 2026",
-        "notes": "Last-10 are all from 6-27 Nov. Two older pins are not in the median."
-      },
-      {
-        "group": "top5",
-        "account": "Manuel Dreesmann",
-        "platform": "TikTok",
-        "handle": "@manuel.dreesmann",
-        "url": "https://www.tiktok.com/@manuel.dreesmann",
-        "followers": 13772,
-        "likes": 37507,
-        "posts": 405,
-        "posts30": 8,
-        "freq": "at least 8 posts dated 29 Oct-28 Nov among 10 embed videos",
-        "recentN": 10,
-        "medianViews": 43050,
-        "medianPct": 312.59,
-        "topDate": "2026-11-07",
-        "topTopic": "From the atelier",
-        "topViews": 89500,
-        "topUrl": "https://www.tiktok.com/@manuel.dreesmann/video/7705430417356115222",
-        "inChart": true,
-        "source": "Public profile + embed, 28 Nov 2026. Official video page confirmed 89,500 views.",
-        "notes": "Atelier process clips. Closest views-to-follower multiple to Kobi."
-      },
-      {
-        "group": "top5",
-        "account": "Miista",
-        "platform": "TikTok",
-        "handle": "@miista",
-        "url": "https://www.tiktok.com/@miista",
-        "followers": 26563,
-        "likes": 213957,
-        "posts": 309,
-        "posts30": 0,
-        "freq": "0 posts dated 29 Oct-28 Nov on the public embed list; latest visible is 23 Oct",
-        "recentN": 10,
-        "medianViews": 5548,
-        "medianPct": 20.89,
-        "topDate": "2026-09-03",
-        "topTopic": "GAURI courts process (\"witchy goth boot for weird art girls\")",
-        "topViews": 99800,
-        "topUrl": "https://www.tiktok.com/@miista/video/7681280774531829025",
-        "inChart": true,
-        "source": "Public profile + embed, 28 Nov 2026",
-        "notes": "Last-10 median is of earlier 2026 process videos, not of the last 30 days. Verified."
-      },
-      {
-        "group": "top5",
-        "account": "Carmina Shoemaker",
-        "platform": "TikTok",
-        "handle": "@carminashoemaker",
-        "url": "https://www.tiktok.com/@carminashoemaker",
-        "followers": 23503,
-        "likes": 90466,
-        "posts": 99,
-        "posts30": 6,
-        "freq": "at least 6 posts dated 29 Oct-28 Nov among 13 embed videos",
-        "recentN": 10,
-        "medianViews": 3642,
-        "medianPct": 15.5,
-        "topDate": "2026-10-06",
-        "topTopic": "SOLE EDGE TRIMMING (process, rotating cutter)",
-        "topViews": 21200,
-        "topUrl": "https://www.tiktok.com/@carminashoemaker/video/7693455338342780182",
-        "inChart": true,
-        "source": "Public profile + embed, 28 Nov 2026. Horween clip confirmed at 9,654 views on the official video page.",
-        "notes": "Last-10 median excludes older pins (2.9M brass toe plates, May 2025)."
-      },
-      {
-        "group": "top5",
-        "account": "Iris van Herpen",
-        "platform": "TikTok",
-        "handle": "@irisvanherpen",
-        "url": "https://www.tiktok.com/@irisvanherpen",
-        "followers": 51472,
-        "likes": 758165,
-        "posts": 135,
-        "posts30": 1,
-        "freq": "at least 1 post dated 29 Oct-28 Nov among 13 embed videos",
-        "recentN": 10,
-        "medianViews": 10800,
-        "medianPct": 20.98,
-        "topDate": "2026-10-15",
-        "topTopic": "Creative Constellations / Lumorphosis gown process with Casey Curran",
-        "topViews": 73100,
-        "topUrl": "https://www.tiktok.com/@irisvanherpen/video/7696923690688056609",
-        "inChart": true,
-        "source": "Public profile + embed, 28 Nov 2026",
-        "notes": "Only the 26 Nov Lisa / Architectonics clip (702 views) falls in the last 30 days."
-      },
-      {
-        "group": "big_house",
-        "account": "Schiaparelli",
-        "platform": "TikTok",
-        "handle": "not listed",
-        "url": "",
-        "followers": null,
-        "likes": null,
-        "posts": null,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Approved watchlist, 28 Nov 2026 (Instagram, YouTube and LinkedIn only)",
-        "notes": "No official TikTok handle was listed. Covered on Instagram and LinkedIn."
-      },
-      {
-        "group": "big_house",
-        "account": "Loewe",
-        "platform": "TikTok",
-        "handle": "@loewe",
-        "url": "https://www.tiktok.com/@loewe",
-        "followers": 2436767,
-        "likes": 70115159,
-        "posts": 640,
-        "posts30": 6,
-        "freq": "at least 6 posts dated 29 Oct-28 Nov among 10 embed videos",
-        "recentN": 10,
-        "medianViews": 1021050,
-        "medianPct": 41.9,
-        "topDate": "2026-10-27",
-        "topTopic": "On set of the Spring Summer 2027 precollection campaign",
-        "topViews": 1400000,
-        "topUrl": "https://www.tiktok.com/@loewe/video/7701355223184428321",
-        "inChart": true,
-        "source": "Public profile + embed, 28 Nov 2026",
-        "notes": "Verified. Campaign clips, not craft process. Two 27 and 23 Oct clips both show 1.4M views. Scale is not a like-for-like model for Kobi."
-      },
-      {
-        "group": "big_house",
-        "account": "United Nude",
-        "platform": "TikTok",
-        "handle": "@unitednude",
-        "url": "https://www.tiktok.com/@unitednude",
-        "followers": 12307,
-        "likes": 44818,
-        "posts": 191,
-        "posts30": 5,
-        "freq": "at least 5 posts dated 29 Oct-28 Nov among 10 embed videos",
-        "recentN": 10,
-        "medianViews": 301,
-        "medianPct": 2.45,
-        "topDate": "2026-10-18",
-        "topTopic": "threeasFOUR NYFW collab (product / campaign)",
-        "topViews": 4859,
-        "topUrl": "https://www.tiktok.com/@unitednude/video/7698044528992816414",
-        "inChart": true,
-        "source": "Public profile + embed, 28 Nov 2026",
-        "notes": "Similar follower size to Manuel Dreesmann, far lower median views."
-      },
-      {
-        "group": "rest",
-        "account": "Rose Anvil",
-        "platform": "TikTok",
-        "handle": "@rose_anvil",
-        "url": "https://www.tiktok.com/@rose_anvil",
-        "followers": 63255,
-        "likes": 874305,
-        "posts": 2463,
-        "posts30": 10,
-        "freq": "at least 10 posts dated 29 Oct-28 Nov among 12 embed videos, many of them sale posts",
-        "recentN": 10,
-        "medianViews": 241,
-        "medianPct": 0.38,
-        "topDate": "2026-11-27",
-        "topTopic": "Stitch a hidden pocket onto any boot (sale week)",
-        "topViews": 450,
-        "topUrl": "https://www.tiktok.com/@rose_anvil/video/7712619228200733966",
-        "inChart": true,
-        "source": "Public profile + embed, 28 Nov 2026",
-        "notes": "High cadence, low reach per post in this window. Older viral pins are not in the last-10 median."
-      },
-      {
-        "group": "rest",
-        "account": "The Shoe Surgeon",
-        "platform": "TikTok",
-        "handle": "@theshoesurgeon",
-        "url": "https://www.tiktok.com/@theshoesurgeon",
-        "followers": 127243,
-        "likes": 903494,
-        "posts": 206,
-        "posts30": 0,
-        "freq": "0 posts dated 29 Oct-28 Nov on the public embed list",
-        "recentN": 10,
-        "medianViews": 54200,
-        "medianPct": 42.6,
-        "topDate": "2024-11-27",
-        "topTopic": "Derrick Henry in the unreleased Pirarucu Fish Scale Backpack",
-        "topViews": 252700,
-        "topUrl": "https://www.tiktok.com/@theshoesurgeon/video/7442044571770473770",
-        "inChart": false,
-        "source": "Public profile + embed, 28 Nov 2026",
-        "notes": "Verified. Last 10 visible videos are all May-Nov 2024, so the median is not a current-cadence figure."
-      },
-      {
-        "group": "rest",
-        "account": "Cobbler G",
-        "platform": "TikTok",
-        "handle": "@cobbler_g",
-        "url": "https://www.tiktok.com/@cobbler_g",
-        "followers": 192208,
-        "likes": 2080793,
-        "posts": 133,
-        "posts30": 0,
-        "freq": "0 posts dated 29 Oct-28 Nov on the public embed list; latest visible is 30 Aug 2026",
-        "recentN": 10,
-        "medianViews": 71500,
-        "medianPct": 37.2,
-        "topDate": "2026-05-18",
-        "topTopic": "Burgundy red bottoms on Samuel Windsor shoes",
-        "topViews": 1700000,
-        "topUrl": "https://www.tiktok.com/@cobbler_g/video/7641266770099146006",
-        "inChart": true,
-        "source": "Public profile + embed, 28 Nov 2026",
-        "notes": "Last-10 median is of Mar-Aug 2026 repair videos, not of the last 30 days."
-      },
-      {
-        "group": "rest",
-        "account": "Robert Wun",
-        "platform": "TikTok",
-        "handle": "@robertwun",
-        "url": "https://www.tiktok.com/@robertwun",
-        "followers": 4779,
-        "likes": 2466,
-        "posts": 1,
-        "posts30": 0,
-        "freq": "0 posts in the last 30 days; only 1 video on the account, dated 20 Feb 2024",
-        "recentN": 1,
-        "medianViews": 24500,
-        "medianPct": 512.66,
-        "topDate": "2024-02-20",
-        "topTopic": "Spring Summer 2024 Couture Collection For Love",
-        "topViews": 24500,
-        "topUrl": "https://www.tiktok.com/@robertwun/video/7337520873173241121",
-        "inChart": false,
-        "source": "Public profile + embed, 28 Nov 2026",
-        "notes": "A single 2024 post, not comparable with active accounts."
-      },
-      {
-        "group": "rest",
-        "account": "MSCHF",
-        "platform": "TikTok",
-        "handle": "@mschf",
-        "url": "https://www.tiktok.com/@mschf",
-        "followers": 9138,
-        "likes": 41556,
-        "posts": 0,
-        "posts30": 0,
-        "freq": "not visible (0 videos on this handle)",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Public profile + embed, 28 Nov 2026",
-        "notes": "Verified handle with followers and likes, but 0 public videos. This may not be the posting account."
-      },
-      {
-        "group": "rest",
-        "account": "Alex the Cobbler",
-        "platform": "TikTok",
-        "handle": "@alex.cobbler",
-        "url": "https://www.tiktok.com/@alex.cobbler",
-        "followers": null,
-        "likes": null,
-        "posts": null,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Public profile returned status 10221 on 28 Nov 2026",
-        "notes": "The listed handle did not resolve to a public account today."
-      },
-      {
-        "group": "kobi",
-        "account": "Kobi Levi Design",
-        "platform": "Instagram",
-        "handle": "@kobilevidesign",
-        "url": "https://www.instagram.com/kobilevidesign/",
-        "followers": 35100,
-        "likes": null,
-        "posts": null,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Official Instagram profile via web search, 28 Nov 2026 (35.1K followers, 491 following)",
-        "notes": "Post count, total likes, posting frequency and post views were not on the public snippet."
-      },
-      {
-        "group": "top5",
-        "account": "I Can Make Shoes",
-        "platform": "Instagram",
-        "handle": "@icanmake_shoes",
-        "url": "https://www.instagram.com/icanmake_shoes/",
-        "followers": 64000,
-        "likes": null,
-        "posts": 2685,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Official Instagram profile via web search, 28 Nov 2026 (2,685 posts, 64K followers, 3,402 following)",
-        "notes": "Total likes, posting frequency and post views not visible."
-      },
-      {
-        "group": "top5",
-        "account": "Manuel Dreesmann",
-        "platform": "Instagram",
-        "handle": "@manuel_dreesmann",
-        "url": "https://www.instagram.com/manuel_dreesmann/",
-        "followers": null,
-        "likes": null,
-        "posts": null,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Official Instagram profile, 28 Nov 2026",
-        "notes": "Public follower and post counts were not visible today (the official page did not return a public count card; a direct fetch returned 429)."
-      },
-      {
-        "group": "top5",
-        "account": "Miista",
-        "platform": "Instagram",
-        "handle": "@miista",
-        "url": "https://www.instagram.com/miista/",
-        "followers": 879000,
-        "likes": null,
-        "posts": 7869,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Official Instagram profile via web search, 28 Nov 2026 (7,869 posts, 879K followers, 8,178 following, verified)",
-        "notes": "Total likes, posting frequency and post views not visible."
-      },
-      {
-        "group": "top5",
-        "account": "Carmina Shoemaker",
-        "platform": "Instagram",
-        "handle": "@carminashoemaker",
-        "url": "https://www.instagram.com/carminashoemaker/",
-        "followers": 276000,
-        "likes": null,
-        "posts": 2941,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Official Instagram profile via web search, 28 Nov 2026 (2,941 posts, 276K followers, 112 following, verified)",
-        "notes": "Total likes, posting frequency and post views not visible."
-      },
-      {
-        "group": "top5",
-        "account": "Iris van Herpen",
-        "platform": "Instagram",
-        "handle": "@irisvanherpen",
-        "url": "https://www.instagram.com/irisvanherpen/",
-        "followers": 2200000,
-        "likes": null,
-        "posts": 1898,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Official Instagram profile via web search, 28 Nov 2026 (1,898 posts, 2.2M followers, 349 following, verified)",
-        "notes": "Total likes, posting frequency and post views not visible."
-      },
-      {
-        "group": "big_house",
-        "account": "Schiaparelli",
-        "platform": "Instagram",
-        "handle": "@schiaparelli",
-        "url": "https://www.instagram.com/schiaparelli/",
-        "followers": 3700000,
-        "likes": null,
-        "posts": 1418,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Official Instagram profile via web search, 28 Nov 2026 (1,418 posts, 3.7M followers)",
-        "notes": "Total likes, posting frequency and post views not visible."
-      },
-      {
-        "group": "big_house",
-        "account": "Loewe",
-        "platform": "Instagram",
-        "handle": "@loewe",
-        "url": "https://www.instagram.com/loewe/",
-        "followers": 6900000,
-        "likes": null,
-        "posts": 7787,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Official Instagram profile via web search, 28 Nov 2026 (7,787 posts, 6.9M followers)",
-        "notes": "Total likes, posting frequency and post views not visible."
-      },
-      {
-        "group": "big_house",
-        "account": "United Nude",
-        "platform": "Instagram",
-        "handle": "@unitednude",
-        "url": "https://www.instagram.com/unitednude/",
-        "followers": 239000,
-        "likes": null,
-        "posts": 2435,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Official Instagram profile via web search, 28 Nov 2026 (2,435 posts, 239K followers)",
-        "notes": "Total likes, posting frequency and post views not visible."
-      },
-      {
-        "group": "top5",
-        "account": "Iris van Herpen",
-        "platform": "LinkedIn",
-        "handle": "company/irisvanherpen",
-        "url": "https://www.linkedin.com/company/irisvanherpen",
-        "followers": 37156,
-        "likes": null,
-        "posts": null,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Official LinkedIn company page, 28 Nov 2026: 37,156 followers",
-        "notes": "Post count, likes, frequency and post views not visible."
-      },
-      {
-        "group": "top5",
-        "account": "Carmina Shoemaker",
-        "platform": "LinkedIn",
-        "handle": "company/carmina-shoemaker",
-        "url": "https://www.linkedin.com/company/carmina-shoemaker/",
-        "followers": 2877,
-        "likes": null,
-        "posts": null,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Official LinkedIn company page, 28 Nov 2026: 2,877 followers",
-        "notes": "Post count, likes, frequency and post views not visible."
-      },
-      {
-        "group": "big_house",
-        "account": "Schiaparelli",
-        "platform": "LinkedIn",
-        "handle": "company/elsa-schiaparelli-sas",
-        "url": "https://www.linkedin.com/company/elsa-schiaparelli-sas/",
-        "followers": 201843,
-        "likes": null,
-        "posts": null,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Official LinkedIn company page, 28 Nov 2026: 201,843 followers",
-        "notes": "Post count, likes, frequency and post views not visible."
-      },
-      {
-        "group": "big_house",
-        "account": "Loewe",
-        "platform": "LinkedIn",
-        "handle": "company/loewe",
-        "url": "https://www.linkedin.com/company/loewe/",
-        "followers": 930956,
-        "likes": null,
-        "posts": null,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Official LinkedIn company page, 28 Nov 2026: 930,956 followers",
-        "notes": "Post count, likes, frequency and post views not visible."
-      },
-      {
-        "group": "big_house",
-        "account": "United Nude",
-        "platform": "LinkedIn",
-        "handle": "company/united-nude",
-        "url": "https://www.linkedin.com/company/united-nude",
-        "followers": 3925,
-        "likes": null,
-        "posts": null,
-        "posts30": null,
-        "freq": "not visible",
-        "recentN": null,
-        "medianViews": null,
-        "medianPct": null,
-        "topDate": null,
-        "topTopic": null,
-        "topViews": null,
-        "topUrl": null,
-        "inChart": false,
-        "source": "Official LinkedIn company page, 28 Nov 2026: 3,925 followers",
-        "notes": "Post count, likes, frequency and post views not visible."
-      }
-    ]
-  },
-  "tests": {
-    "items": [
-      {
-        "post_id": "K17",
-        "date": "2026-12-11",
-        "variable_changed": "opener (pending: street-worn vs macro studio)",
-        "description": "Chewing Gum Sneaker. Opener pending Alex's OK: street-worn, or a macro studio opener. Scored against the Gum runway opener (R0, 12% still watching at 3s). EE1 on 24 Dec uses a close-up of the gum heel, per Alex (28 Nov); that close-up is not this test.",
-        "ret_3s": null,
-        "completion": null,
-        "follows": null,
-        "views": null,
-        "scored_at": null,
-        "verdict": "",
-        "compare_ret3s": 12,
-        "compare_label": "Gum runway opener (R0), 12% at 3s"
-      }
+   ],
+   "traffic": [
+    [
+     "For You",
+     88.9
     ],
-    "baseline": {
-      "source": "TikTok Studio, posts_2026-11-28.csv, read 28 Nov 2026. Organic process-opener posts.",
-      "rows": [
-        {
-          "id": "7710614763914398998",
-          "date": "2026-11-22",
-          "name": "Sketch-to-shoe",
-          "ret3s": 58,
-          "completion": 8.6,
-          "follows": 0,
-          "views": 125
-        },
-        {
-          "id": "7710711731185700099",
-          "date": "2026-11-21",
-          "name": "Melting heels reveal",
-          "ret3s": 52,
-          "completion": 5,
-          "follows": 0,
-          "views": 125
-        },
-        {
-          "id": "7712362138928467203",
-          "date": "2026-11-26",
-          "name": "Mallard Duck",
-          "ret3s": 53,
-          "completion": 2.2,
-          "follows": 0,
-          "views": 103
-        },
-        {
-          "id": "7709249350131518742",
-          "date": "2026-11-19",
-          "name": "Heels with sneakers in the bag",
-          "ret3s": 45,
-          "completion": 10.1,
-          "follows": 0,
-          "views": 146
-        }
-      ],
-      "median_ret3s": 52.5,
-      "median_completion": 6.8,
-      "median_follows": 0
-    }
+    [
+     "Personal profile",
+     6.3
+    ],
+    [
+     "Other",
+     2.6
+    ],
+    [
+     "Following",
+     2
+    ]
+   ]
   },
-  "weekly": [
-    {
-      "week": "22-28 Nov 2026",
-      "reportDate": "Sun 29 Nov 2026",
-      "headline": "Views flat at about 100 per post and follower growth near zero without paid. Carousels and process openers lead on quality. LinkedIn posts on track, LinkedIn followers and TikTok followers behind.",
-      "kpis": [
-        [
-          "TikTok median views per post (organic, 17 Nov window)",
-          "600+",
-          "125 (11 organic posts, 17-28 Nov). This week 104 (6 posts) vs 156 prior week (5 posts)",
-          "TikTok Studio, read 29 Nov",
-          "Behind: 21% of target"
-        ],
-        [
-          "TikTok followers",
-          "300 (stretch)",
-          "40. Net +4 in 21-27 Nov, +31 in 31 Oct-27 Nov (29 from paid F1)",
-          "TikTok Studio, read 29 Nov",
-          "Behind: needs about 15 a day to 16 Dec"
-        ],
-        [
-          "LinkedIn posts",
-          "7",
-          "2 (LI-1 about 24 Nov, LI-2 28 Nov); 5 scheduled 1-15 Dec, none approved yet",
-          "Posting Calendar + Kobi Platforms screenshots, 28 Nov",
-          "On track, zero buffer (tracker tab still shows 0)"
-        ],
-        [
-          "LinkedIn followers",
-          "750",
-          "657 (+6 vs 651 baseline)",
-          "Kobi Platforms screenshots, 28 Nov 15:06",
-          "Behind: needs +93 in 17 days"
-        ],
-        [
-          "Inquiries",
-          "Track",
-          "0 logged",
-          "KPI tracker Inquiries tab, read 29 Nov",
-          "Not measured yet"
-        ],
-        [
-          "Long term (16 Mar 2027)",
-          "5,000 TikTok / 1,500 LinkedIn",
-          "40 (0.8%) / 657 (43.8%)",
-          "As above",
-          "-"
-        ]
-      ],
-      "account": [
-        [
-          "Video views (account, incl. paid F1 tail)",
-          "2.8K",
-          "+1.8K vs prior 7 days"
-        ],
-        [
-          "Profile views",
-          "42",
-          "+33"
-        ],
-        [
-          "Likes / comments / shares",
-          "76 / 2 / 1",
-          "+54 / -3 / -2"
-        ],
-        [
-          "Net followers",
-          "4",
-          "-23 (prior week had the paid F1 boost)"
-        ],
-        [
-          "Traffic sources",
-          "For You 86.3%, Profile 9.1%, Sound 4%, Search 0.6%, Following 0%",
-          "-"
-        ],
-        [
-          "Audience (account level)",
-          "Locked until 100 followers",
-          "Per-post: 64-85% female, mostly 18-34, Israel top country on most posts, US 6.5-10.8% where shown"
-        ],
-        [
-          "Best posting times",
-          "Locked until 100 followers",
-          "-"
-        ]
-      ],
-      "posts": [
-        [
-          "22 Nov",
-          "Sketch #1 Sketch-to-shoe (Black drip pump)",
-          "Video",
-          "125",
-          "6.09s",
-          "8.6%",
-          "8.0%",
-          "0",
-          "0",
-          "Best watch time of the week"
-        ],
-        [
-          "24 Nov",
-          "R3 Twisted Sneakers",
-          "Video",
-          "59",
-          "5.61s",
-          "8.3%",
-          "11.9%",
-          "2",
-          "0",
-          "Low reach, good hold"
-        ],
-        [
-          "25 Nov",
-          "R-Bird Bird inspired heels (IG repost)",
-          "Carousel",
-          "99",
-          "3.48s",
-          "14.3%",
-          "26.3%",
-          "4",
-          "1",
-          "Best completion, engagement, saves; only follow"
-        ],
-        [
-          "26 Nov",
-          "NTS1 Mallard Duck (name the shoe)",
-          "Video",
-          "103",
-          "3.8s",
-          "2.2%",
-          "11.7%",
-          "0",
-          "0",
-          "Lowest completion"
-        ],
-        [
-          "27 Nov",
-          "K4 Fake-shoe comment reply (walking)",
-          "Video",
-          "106",
-          "4.39s",
-          "2.5%",
-          "0.9%",
-          "0",
-          "0",
-          "Walking opener, weak"
-        ],
-        [
-          "28 Nov",
-          "K12 Museum Weissenfels",
-          "Carousel",
-          "105",
-          "3.41s",
-          "2.9%",
-          "1.0%",
-          "0",
-          "0",
-          "Under 24h, Studio still processing"
-        ]
-      ],
-      "weekTotals": "Organic 22-28 Nov: 597 views, engagement rate 9.5% (57 likes+comments+shares+saves), 6 saves, 1 follow (1.7 per 1,000 views), view-weighted avg watch 4.44s, median completion 5.6%. Prior week organic 17-21 Nov: 875 views, 3.1% engagement, 3 saves, 0 follows, 3.72s, 6.3%. Paid: F1 (20 Nov, boosted) 1,799 views, 29 follows (16 per 1,000), excluded from organic. No paid running 22-28 Nov; Spark test planned from 17 Dec. ER = (likes+comments+shares+saves)/views.",
-      "site": [
-        [
-          "22-28 Nov",
-          "85",
-          "2,684",
-          "3.2%",
-          "5.3"
-        ],
-        [
-          "15-21 Nov",
-          "97",
-          "3,023",
-          "3.2%",
-          "4.4"
-        ],
-        [
-          "8-14 Nov",
-          "124",
-          "2,916",
-          "4.3%",
-          "4.5"
-        ]
-      ],
-      "siteNotes": "Search Console, sc-domain:kobilevidesign.com, read 29 Nov (includes provisional data for the last days). Clicks -12% week on week. Top queries are branded: 'kobi levi' 23 clicks / 62 impr., 'kobi levi shoes' 11 / 32. Top pages: home 54 clicks / 474 impr., /shop/ 16 / 202, /product/banana/ 2 / 347 (0.6% CTR, sold out), /product/swan/ 1 / 137, /contact-us/ 1 / 10. Top countries by clicks: US 22 (1,103 impr.), Israel 12, Germany 11, UK 8.",
-      "bench": "Public last-10 TikTok medians, read 28 Nov (not refreshed this week): Kobi 125 (40 followers); Manuel Dreesmann 43,050 (13.8K); Iris van Herpen 10,800 (51.5K); Miista 5,548 (26.6K); Carmina 3,642 (23.5K); I Can Make Shoes 2,058.5 (33.4K, top clip 111.1K); United Nude 301 (12.3K); Rose Anvil 241 (63.3K). Process-led accounts sit far above product-led ones of the same size.",
-      "recs": [
-        "Follows are the bottleneck, not posting volume. Organic 22-28 Nov: 597 views gave 1 follow (1.7 per 1,000). Paid F1 gave 29 follows from 1,799 views (16 per 1,000). At +4 a week TikTok ends near 50 by 16 Dec, not 300. Strategy should decide whether to propose a small Spark boost of the best process post before 17 Dec (needs Alex's explicit spend OK) or reset the 16 Dec follower goal.",
-        "Keep carousels of finished shoes. Bird carousel: 14.3% completion, 26.3% engagement, 4 of the week's 6 saves and its only follow. The 18 Nov 'Things I turned into shoes' carousel is still the top organic post (254 views). The exhibition carousel (K12) is weak so far (2.9%, under 24h), so the shoe should be the subject. Add a follow cue to the 9 Dec carousel test.",
-        "Process openers hold, walking and name-the-shoe openers don't. Sketch-to-shoe 6.09s and Twisted Sneakers 5.61s avg watch vs the K4 walking reply (4.39s, 2.5%) and NTS1 duck (3.8s, 2.2%). NTS2 on 4 Dec uses the same name-the-shoe format: rework its opener to the making-of, or log it as a test.",
-        "LinkedIn followers are at risk. LI-1 gave 3 followers from 611 impressions. At that rate the 5 remaining posts add about 15, short of +93. Get L7, the Double Match post and Shoe Stories approved early, and consider a follow-driving ask (collabs, courses, exhibitions) in L7.",
-        "Inquiries can't be counted yet (0 logged, contact page 10 impressions and 1 click). Before the 17 Dec paid test, add UTM-tagged bio links on TikTok and LinkedIn and a contact-form event in GTM, so paid and organic can be judged on inquiries, not just views."
-      ],
-      "sources": "TikTok Studio (account Overview 7 and 28 days, per-post analytics), read 29 Nov 2026 about 08:00 Israel time, /workspace/kobi-tiktok-analytics/posts_2026-11-29.csv. Search Console read 29 Nov. KPI tracker and Posting Calendar read 29 Nov. LinkedIn from Kobi Platforms screenshots 28 Nov 15:06. Benchmark /workspace/kobi-research/benchmark_public_numbers_2026-11-28.csv. Not available: retention curve points (Studio showed 'not enough data'), per-post profile views, account-level audience and best times (locked under 100 followers)."
-    }
+  "7709165279489658134": {
+   "age": [
+    32,
+    43,
+    13,
+    8,
+    4
+   ],
+   "female": 74,
+   "male": 25,
+   "newViewers": 100,
+   "nonFollowers": 97,
+   "countries": [
+    [
+     "Others",
+     28.5
+    ],
+    [
+     "Israel",
+     20.9
+    ],
+    [
+     "Russia",
+     12.1
+    ],
+    [
+     "United States",
+     10.8
+    ],
+    [
+     "Germany",
+     6.2
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     94.4
+    ],
+    [
+     "Personal profile",
+     3.6
+    ],
+    [
+     "Other",
+     2
+    ],
+    [
+     "Search",
+     0.1
+    ]
+   ]
+  },
+  "7710672292266741014": {
+   "age": [
+    34,
+    39,
+    15,
+    6,
+    6
+   ],
+   "female": 65,
+   "male": 34,
+   "newViewers": 98,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "United Kingdom",
+     59.8
+    ],
+    [
+     "Others",
+     16.9
+    ],
+    [
+     "Israel",
+     3.4
+    ],
+    [
+     "Ireland",
+     3
+    ],
+    [
+     "Italy",
+     3
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     94.1
+    ],
+    [
+     "Personal profile",
+     4.6
+    ],
+    [
+     "Search",
+     1.3
+    ],
+    [
+     "Following",
+     0.1
+    ]
+   ]
+  },
+  "7710614763914398998": {
+   "age": [
+    44,
+    34,
+    14,
+    4,
+    4
+   ],
+   "female": 71,
+   "male": 28,
+   "newViewers": 91,
+   "nonFollowers": 99,
+   "countries": [
+    [
+     "Israel",
+     30.3
+    ],
+    [
+     "Others",
+     18.6
+    ],
+    [
+     "Belarus",
+     16
+    ],
+    [
+     "United States",
+     10.1
+    ],
+    [
+     "United Kingdom",
+     7.4
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     95.2
+    ],
+    [
+     "Personal profile",
+     4.8
+    ],
+    [
+     "Following",
+     0.1
+    ],
+    [
+     "Direct messages",
+     0.1
+    ]
+   ]
+  },
+  "7709154513973792022": {
+   "age": [
+    32,
+    41,
+    22,
+    3,
+    2
+   ],
+   "female": 73,
+   "male": 23,
+   "newViewers": 97,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "Others",
+     29.4
+    ],
+    [
+     "Israel",
+     21.3
+    ],
+    [
+     "United Kingdom",
+     18.9
+    ],
+    [
+     "Italy",
+     6.1
+    ],
+    [
+     "Poland",
+     4.9
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     95.1
+    ],
+    [
+     "Personal profile",
+     4.3
+    ],
+    [
+     "Search",
+     0.6
+    ],
+    [
+     "Sound",
+     0.1
+    ]
+   ]
+  },
+  "7709249350131518742": {
+   "age": [
+    32,
+    40,
+    16,
+    6,
+    6
+   ],
+   "female": 61,
+   "male": 39,
+   "newViewers": 95,
+   "nonFollowers": 99,
+   "countries": [
+    [
+     "Israel",
+     89
+    ],
+    [
+     "Belarus",
+     2.6
+    ],
+    [
+     "Others",
+     2.6
+    ],
+    [
+     "France",
+     1.1
+    ],
+    [
+     "Italy",
+     1.1
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     93.7
+    ],
+    [
+     "Personal profile",
+     6.3
+    ],
+    [
+     "Following",
+     0.1
+    ],
+    [
+     "Direct messages",
+     0.1
+    ]
+   ]
+  },
+  "7710711731185700099": {
+   "age": [
+    36,
+    37,
+    19,
+    4,
+    4
+   ],
+   "female": 85,
+   "male": 15,
+   "newViewers": 88,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "Israel",
+     89.6
+    ],
+    [
+     "Palestine",
+     2.5
+    ],
+    [
+     "Canada",
+     1.9
+    ],
+    [
+     "Netherlands",
+     1.2
+    ],
+    [
+     "United States",
+     1.2
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     92.6
+    ],
+    [
+     "Personal profile",
+     6.8
+    ],
+    [
+     "Direct messages",
+     0.6
+    ],
+    [
+     "Following",
+     0.1
+    ]
+   ]
+  },
+  "7548706264113564961": {
+   "age": [
+    14,
+    39,
+    28,
+    13,
+    6
+   ],
+   "female": 77,
+   "male": 21,
+   "newViewers": 88,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "Indonesia",
+     53.6
+    ],
+    [
+     "Others",
+     22.5
+    ],
+    [
+     "Israel",
+     14.2
+    ],
+    [
+     "United States",
+     2.8
+    ],
+    [
+     "Nigeria",
+     2.3
+    ]
+   ],
+   "traffic": [
+    [
+     "Search",
+     81.1
+    ],
+    [
+     "For You",
+     12.8
+    ],
+    [
+     "Other",
+     3.9
+    ],
+    [
+     "Personal profile",
+     2.2
+    ]
+   ]
+  },
+  "7548184727472131350": {
+   "age": [
+    31,
+    46,
+    13,
+    8,
+    2
+   ],
+   "female": 70,
+   "male": 23,
+   "newViewers": 94,
+   "nonFollowers": 99,
+   "countries": [
+    [
+     "Israel",
+     79.7
+    ],
+    [
+     "United Kingdom",
+     5.1
+    ],
+    [
+     "Others",
+     4.4
+    ],
+    [
+     "United States",
+     3.6
+    ],
+    [
+     "Germany",
+     2.2
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     72.3
+    ],
+    [
+     "Personal profile",
+     20.4
+    ],
+    [
+     "Other",
+     7.3
+    ],
+    [
+     "Following",
+     0.1
+    ]
+   ]
+  },
+  "7712076303955938582": {
+   "age": [
+    48,
+    37,
+    5,
+    5,
+    5
+   ],
+   "female": 66,
+   "male": 34,
+   "newViewers": 0,
+   "nonFollowers": 99,
+   "countries": [
+    [
+     "Israel",
+     33.1
+    ],
+    [
+     "Belarus",
+     17.8
+    ],
+    [
+     "Others",
+     17.2
+    ],
+    [
+     "United States",
+     6.5
+    ],
+    [
+     "Palestine",
+     5.3
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     99.4
+    ],
+    [
+     "Personal profile",
+     0.6
+    ],
+    [
+     "Following",
+     0.1
+    ],
+    [
+     "Direct messages",
+     0.1
+    ]
+   ]
+  },
+  "7712362138928467203": {
+   "age": [
+    42,
+    45,
+    7,
+    3,
+    3
+   ],
+   "female": 79,
+   "male": 19,
+   "newViewers": 95,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "Israel",
+     26
+    ],
+    [
+     "Ukraine",
+     17.6
+    ],
+    [
+     "Belarus",
+     13.7
+    ],
+    [
+     "Others",
+     10.4
+    ],
+    [
+     "Kazakhstan",
+     8.8
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     97.8
+    ],
+    [
+     "Personal profile",
+     2.2
+    ],
+    [
+     "Following",
+     0.1
+    ],
+    [
+     "Direct messages",
+     0.1
+    ]
+   ]
+  },
+  "7548414649495031073": {
+   "age": [
+    48,
+    32,
+    14,
+    4,
+    2
+   ],
+   "female": 69,
+   "male": 28,
+   "newViewers": 93,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "Israel",
+     87.1
+    ],
+    [
+     "United States",
+     4.1
+    ],
+    [
+     "United Kingdom",
+     2.4
+    ],
+    [
+     "Germany",
+     1.6
+    ],
+    [
+     "Ethiopia",
+     1
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     80.5
+    ],
+    [
+     "Personal profile",
+     19.5
+    ],
+    [
+     "Following",
+     0.1
+    ],
+    [
+     "Search",
+     0.1
+    ]
+   ]
+  },
+  "7551071023546780950": {
+   "age": [
+    0,
+    12,
+    37,
+    32,
+    19
+   ],
+   "female": 100,
+   "male": 0,
+   "newViewers": 79,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "United States",
+     96.2
+    ],
+    [
+     "Puerto Rico",
+     1.2
+    ],
+    [
+     "Others",
+     1.1
+    ],
+    [
+     "United Kingdom",
+     1
+    ],
+    [
+     "Canada",
+     1
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     98.7
+    ],
+    [
+     "Search",
+     0.7
+    ],
+    [
+     "Personal profile",
+     0.6
+    ],
+    [
+     "Following",
+     0.1
+    ]
+   ]
+  },
+  "7551071023546830102": {
+   "age": [
+    0,
+    11,
+    38,
+    33,
+    18
+   ],
+   "female": 100,
+   "male": 0,
+   "newViewers": 85,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "United States",
+     96.4
+    ],
+    [
+     "Puerto Rico",
+     1.2
+    ],
+    [
+     "Others",
+     1.1
+    ],
+    [
+     "Germany",
+     1
+    ],
+    [
+     "United Kingdom",
+     1
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     99
+    ],
+    [
+     "Personal profile",
+     0.6
+    ],
+    [
+     "Search",
+     0.4
+    ],
+    [
+     "Following",
+     0.1
+    ]
+   ]
+  },
+  "7551071023072824598": {
+   "age": [
+    0,
+    13,
+    37,
+    31,
+    19
+   ],
+   "female": 100,
+   "male": 0,
+   "newViewers": 79,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "United States",
+     95.3
+    ],
+    [
+     "Others",
+     1.5
+    ],
+    [
+     "Puerto Rico",
+     1.4
+    ],
+    [
+     "United Kingdom",
+     1
+    ],
+    [
+     "Germany",
+     1
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     99.1
+    ],
+    [
+     "Personal profile",
+     0.7
+    ],
+    [
+     "Search",
+     0.2
+    ],
+    [
+     "Following",
+     0.1
+    ]
+   ]
+  },
+  "7551071023546797334": {
+   "age": [
+    0,
+    14,
+    35,
+    31,
+    20
+   ],
+   "female": 100,
+   "male": 0,
+   "newViewers": 74,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "United States",
+     94.5
+    ],
+    [
+     "Others",
+     1.7
+    ],
+    [
+     "Puerto Rico",
+     1.4
+    ],
+    [
+     "United Kingdom",
+     1
+    ],
+    [
+     "Israel",
+     1
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     98.4
+    ],
+    [
+     "Search",
+     0.9
+    ],
+    [
+     "Personal profile",
+     0.7
+    ],
+    [
+     "Sound",
+     0.1
+    ]
+   ]
+  },
+  "7551071025107078422": {
+   "age": [
+    0,
+    13,
+    38,
+    30,
+    19
+   ],
+   "female": 100,
+   "male": 0,
+   "newViewers": 77,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "United States",
+     96.1
+    ],
+    [
+     "Puerto Rico",
+     1.3
+    ],
+    [
+     "Others",
+     1.1
+    ],
+    [
+     "United Kingdom",
+     1
+    ],
+    [
+     "Germany",
+     1
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     98.7
+    ],
+    [
+     "Search",
+     0.8
+    ],
+    [
+     "Personal profile",
+     0.5
+    ],
+    [
+     "Following",
+     0.1
+    ]
+   ]
+  },
+  "7550682208848153888": {
+   "age": [
+    33,
+    37,
+    9,
+    15,
+    6
+   ],
+   "female": 78,
+   "male": 22,
+   "newViewers": 64,
+   "nonFollowers": 99,
+   "countries": [
+    [
+     "Israel",
+     86
+    ],
+    [
+     "United States",
+     3
+    ],
+    [
+     "Others",
+     3
+    ],
+    [
+     "Finland",
+     1.5
+    ],
+    [
+     "Netherlands",
+     1.5
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     76.9
+    ],
+    [
+     "Personal profile",
+     21.6
+    ],
+    [
+     "Other",
+     1.5
+    ],
+    [
+     "Sound",
+     0.1
+    ]
+   ]
+  },
+  "7550479714817690902": {
+   "age": [
+    0,
+    10,
+    32,
+    36,
+    22
+   ],
+   "female": 100,
+   "male": 0,
+   "newViewers": 100,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "United States",
+     96.4
+    ],
+    [
+     "United Kingdom",
+     1
+    ],
+    [
+     "Puerto Rico",
+     1
+    ],
+    [
+     "Germany",
+     1
+    ],
+    [
+     "Guam",
+     1
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     98.7
+    ],
+    [
+     "Personal profile",
+     0.8
+    ],
+    [
+     "Search",
+     0.5
+    ],
+    [
+     "Following",
+     0.1
+    ]
+   ]
+  },
+  "7550478149054778646": {
+   "age": [
+    1,
+    16,
+    30,
+    32,
+    21
+   ],
+   "female": 99,
+   "male": 1,
+   "newViewers": 100,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "United States",
+     90.1
+    ],
+    [
+     "Others",
+     4
+    ],
+    [
+     "United Kingdom",
+     1.7
+    ],
+    [
+     "Germany",
+     1
+    ],
+    [
+     "Israel",
+     1
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     94
+    ],
+    [
+     "Search",
+     4.7
+    ],
+    [
+     "Personal profile",
+     1.2
+    ],
+    [
+     "Following",
+     0.1
+    ]
+   ]
+  },
+  "7550478149054762262": {
+   "age": [
+    3,
+    16,
+    31,
+    31,
+    19
+   ],
+   "female": 96,
+   "male": 4,
+   "newViewers": 99,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "United States",
+     86.1
+    ],
+    [
+     "Others",
+     6.1
+    ],
+    [
+     "United Kingdom",
+     2.4
+    ],
+    [
+     "Germany",
+     1.2
+    ],
+    [
+     "France",
+     1
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     87.6
+    ],
+    [
+     "Search",
+     11.6
+    ],
+    [
+     "Personal profile",
+     0.7
+    ],
+    [
+     "Following",
+     0.1
+    ]
+   ]
+  },
+  "7550479633121053974": {
+   "age": [
+    2,
+    16,
+    27,
+    31,
+    24
+   ],
+   "female": 97,
+   "male": 3,
+   "newViewers": 100,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "United States",
+     91.2
+    ],
+    [
+     "Others",
+     4.6
+    ],
+    [
+     "Philippines",
+     1.2
+    ],
+    [
+     "United Kingdom",
+     1
+    ],
+    [
+     "Puerto Rico",
+     1
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     92
+    ],
+    [
+     "Search",
+     6.6
+    ],
+    [
+     "Personal profile",
+     1.3
+    ],
+    [
+     "Following",
+     0.1
+    ]
+   ]
+  },
+  "7548482955769810208": {
+   "age": [
+    42,
+    41,
+    6,
+    6,
+    5
+   ],
+   "female": 81,
+   "male": 17,
+   "newViewers": 94,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "Israel",
+     84.8
+    ],
+    [
+     "Pakistan",
+     4.8
+    ],
+    [
+     "United States",
+     4
+    ],
+    [
+     "Germany",
+     1
+    ],
+    [
+     "United Kingdom",
+     1
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     83.9
+    ],
+    [
+     "Personal profile",
+     16.1
+    ],
+    [
+     "Search",
+     0.1
+    ],
+    [
+     "Other",
+     0.1
+    ]
+   ]
+  },
+  "7548187156825591062": {
+   "age": [
+    26,
+    42,
+    17,
+    11,
+    4
+   ],
+   "female": 58,
+   "male": 36,
+   "newViewers": 93,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "Israel",
+     71.8
+    ],
+    [
+     "United States",
+     8.1
+    ],
+    [
+     "Palestine",
+     7.3
+    ],
+    [
+     "Pakistan",
+     3.2
+    ],
+    [
+     "Others",
+     3.2
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     83.1
+    ],
+    [
+     "Personal profile",
+     16.9
+    ],
+    [
+     "Sound",
+     0.1
+    ],
+    [
+     "Following",
+     0.1
+    ]
+   ]
+  },
+  "7360085825830358304": {
+   "age": [
+    55,
+    28,
+    7,
+    7,
+    3
+   ],
+   "female": 80,
+   "male": 17,
+   "newViewers": 96,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "Others",
+     39.7
+    ],
+    [
+     "Netherlands",
+     12.7
+    ],
+    [
+     "United Kingdom",
+     9.3
+    ],
+    [
+     "Bulgaria",
+     8.5
+    ],
+    [
+     "Germany",
+     5.4
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     62.5
+    ],
+    [
+     "Search",
+     33.2
+    ],
+    [
+     "Personal profile",
+     3.3
+    ],
+    [
+     "Other",
+     1
+    ]
+   ]
+  },
+  "7359577893510384929": {
+   "age": [
+    49,
+    35,
+    9,
+    4,
+    3
+   ],
+   "female": 77,
+   "male": 18,
+   "newViewers": 98,
+   "nonFollowers": 100,
+   "countries": [
+    [
+     "Others",
+     44.7
+    ],
+    [
+     "United Kingdom",
+     9.1
+    ],
+    [
+     "Netherlands",
+     7.9
+    ],
+    [
+     "Hungary",
+     7.5
+    ],
+    [
+     "Germany",
+     5.7
+    ]
+   ],
+   "traffic": [
+    [
+     "For You",
+     51.1
+    ],
+    [
+     "Search",
+     43.7
+    ],
+    [
+     "Personal profile",
+     4.1
+    ],
+    [
+     "Other",
+     1.1
+    ]
+   ]
+  }
+ },
+ "snapshots": {
+  "tiktokFollowers": [
+   {
+    "date": "2026-11-16",
+    "v": 9,
+    "note": "approximate baseline, KPI tracker"
+   },
+   {
+    "date": "2026-11-23",
+    "v": 38,
+    "note": "KPI tracker, Weekly Snapshot week 1"
+   },
+   {
+    "date": "2026-11-28",
+    "v": 40,
+    "note": "TikTok public profile, read 28 Nov 2026"
+   },
+   {
+    "date": "2026-11-29",
+    "v": 40,
+    "note": "TikTok Studio account page, read 29 Nov 2026 07:57 Israel time"
+   },
+   {
+    "date": "2026-11-30",
+    "v": 51,
+    "note": "TikTok Studio analytics overview 'Total followers', read 30 Nov 2026 ~08:40 Israel time. Net +2 in last 7 days per the same page, so the jump from 40 is unexplained; recheck."
+   }
+  ],
+  "linkedinFollowers": [
+   {
+    "date": "2026-11-16",
+    "v": 651,
+    "note": "baseline, KPI tracker (approximate)"
+   },
+   {
+    "date": "2026-11-28",
+    "v": 657,
+    "note": "Kobi Platforms LinkedIn screenshots, 28 Nov 2026 at 15:06 Israel time (verified)"
+   },
+   {
+    "date": "2026-11-29",
+    "v": 657,
+    "note": "Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time (verified, +2% 7d)"
+   },
+   {
+    "date": "2026-11-30",
+    "v": 657,
+    "note": "No new LinkedIn export shared; carried over from 29 Nov 2026 screenshots (not re-read)"
+   }
+  ],
+  "linkedinPosts": [
+   {
+    "date": "2026-11-16",
+    "v": 0,
+    "note": "baseline, KPI tracker"
+   },
+   {
+    "date": "2026-11-24",
+    "v": 1,
+    "note": "Post #1 'For 25 years…', about 24 Nov; screenshots 28 Nov 2026, 15:06 Israel time"
+   },
+   {
+    "date": "2026-11-28",
+    "v": 2,
+    "note": "Post #2 Weissenfels museum post, live about 15:03, 28 Nov 2026; screenshots 28 Nov 2026, 15:06 Israel time"
+   }
+  ],
+  "inquiries": [
+   {
+    "date": "2026-11-28",
+    "v": 0,
+    "note": "KPI tracker Inquiry Log, read 28 Nov 2026"
+   },
+   {
+    "date": "2026-11-29",
+    "v": 0,
+    "note": "KPI tracker Inquiry Log (header only, no rows), read 29 Nov 2026"
+   },
+   {
+    "date": "2026-11-30",
+    "v": 0,
+    "note": "KPI tracker Inquiries/Inquiry Log tab, header only, read 30 Nov 2026. GA4 generate_lead not readable from this run (no GA4 connector)."
+   }
   ]
+ },
+ "linkedin": {
+  "windowPosts": [
+   {
+    "n": 1,
+    "date": "2026-11-24",
+    "dateNote": "about 24 Nov",
+    "title": "For 25 years…",
+    "url": "",
+    "impressions": 671,
+    "inNetworkPct": 42,
+    "outNetworkPct": 58,
+    "membersReached": 397,
+    "profileViewers": 6,
+    "followersGained": 3,
+    "socialEngagements": 43,
+    "engRate": 6.4,
+    "metricsNote": "Engagement is 6.4% of impressions (27 reactions, 13 comments, 2 reposts, 1 save per Platforms' page read). Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time. Was 611 impressions on 28 Nov 15:06."
+   },
+   {
+    "n": 2,
+    "date": "2026-11-28",
+    "dateNote": "live about 15:03, 28 Nov",
+    "title": "Weissenfels museum post",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532429068928151552/",
+    "impressions": 117,
+    "inNetworkPct": 74,
+    "outNetworkPct": 26,
+    "membersReached": 52,
+    "profileViewers": 0,
+    "followersGained": 0,
+    "socialEngagements": 5,
+    "engRate": 4.3,
+    "metricsNote": "24h read: 5 reactions, 0 comments, reposts or saves. Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time."
+   }
+  ],
+  "account": {
+   "profileViewers": 10,
+   "postImpressions": 790,
+   "source": "Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time (last 7 days; 9 search appearances 17-23 Nov)"
+  }
+ },
+ "searchConsole": {
+  "property": "sc-domain:kobilevidesign.com",
+  "start": "2026-08-30",
+  "clicks": [
+   9,
+   8,
+   16,
+   15,
+   22,
+   10,
+   14,
+   17,
+   22,
+   36,
+   31,
+   27,
+   18,
+   15,
+   14,
+   9,
+   16,
+   21,
+   33,
+   31,
+   22,
+   22,
+   21,
+   21,
+   15,
+   10,
+   6,
+   9,
+   15,
+   11,
+   23,
+   14,
+   14,
+   9,
+   11,
+   16,
+   14,
+   10,
+   16,
+   16,
+   12,
+   6,
+   8,
+   7,
+   13,
+   13,
+   13,
+   18,
+   27,
+   67,
+   63,
+   41,
+   29,
+   13,
+   24,
+   17,
+   10,
+   12,
+   8,
+   11,
+   14,
+   18,
+   14,
+   7,
+   8,
+   15,
+   9,
+   12,
+   13,
+   13,
+   12,
+   17,
+   20,
+   27,
+   23,
+   17,
+   8,
+   8,
+   10,
+   16,
+   22,
+   10,
+   16,
+   15,
+   4,
+   7,
+   24,
+   17,
+   11,
+   9,
+   14
+  ],
+  "impressions": [
+   366,
+   411,
+   472,
+   501,
+   513,
+   513,
+   470,
+   490,
+   502,
+   546,
+   546,
+   454,
+   455,
+   416,
+   458,
+   481,
+   517,
+   490,
+   515,
+   498,
+   474,
+   416,
+   396,
+   510,
+   459,
+   625,
+   565,
+   601,
+   649,
+   593,
+   540,
+   492,
+   421,
+   422,
+   453,
+   451,
+   450,
+   443,
+   448,
+   477,
+   590,
+   714,
+   798,
+   687,
+   640,
+   543,
+   569,
+   577,
+   643,
+   592,
+   563,
+   534,
+   534,
+   456,
+   482,
+   388,
+   381,
+   406,
+   419,
+   403,
+   383,
+   329,
+   327,
+   343,
+   360,
+   394,
+   332,
+   350,
+   369,
+   344,
+   401,
+   404,
+   432,
+   414,
+   470,
+   405,
+   390,
+   466,
+   492,
+   439,
+   376,
+   445,
+   424,
+   381,
+   354,
+   371,
+   395,
+   421,
+   409,
+   399,
+   477
+  ],
+  "fixedWindows": {
+   "Last 28 days": {
+    "range": "30 Oct - 26 Nov 2026",
+    "clicks": "393",
+    "impressions": "11,037",
+    "ctr": "3.56%",
+    "position": "4.40",
+    "queries": [
+     [
+      "kobi levi",
+      "109",
+      "293",
+      "37.2%",
+      "2.3"
+     ],
+     [
+      "kobi levi shoes",
+      "39",
+      "104",
+      "37.5%",
+      "2.2"
+     ],
+     [
+      "kobilevidesign",
+      "17",
+      "22",
+      "77.3%",
+      "1.0"
+     ],
+     [
+      "kobi levi design",
+      "9",
+      "14",
+      "64.3%",
+      "1.0"
+     ],
+     [
+      "kobi levi shoes (Hebrew)",
+      "7",
+      "24",
+      "29.2%",
+      "1.0"
+     ],
+     [
+      "kobi levi schuhe",
+      "5",
+      "17",
+      "29.4%",
+      "1.0"
+     ],
+     [
+      "where to buy",
+      "2",
+      "4",
+      "50.0%",
+      "6.5"
+     ],
+     [
+      "xxxpump",
+      "2",
+      "53",
+      "3.8%",
+      "7.2"
+     ],
+     [
+      "banana shoes",
+      "1",
+      "729",
+      "0.1%",
+      "2.7"
+     ],
+     [
+      "heart heels",
+      "1",
+      "105",
+      "1.0%",
+      "1.8"
+     ]
+    ],
+    "pages": [
+     [
+      "/ (home)",
+      "219",
+      "1,834",
+      "11.9%",
+      "4.0"
+     ],
+     [
+      "/shop/",
+      "88",
+      "766",
+      "11.5%",
+      "3.6"
+     ],
+     [
+      "/about/",
+      "20",
+      "713",
+      "2.8%",
+      "3.0"
+     ],
+     [
+      "/product/xxx-pump/",
+      "14",
+      "194",
+      "7.2%",
+      "8.0"
+     ],
+     [
+      "/product/harp-black/",
+      "12",
+      "121",
+      "9.9%",
+      "3.9"
+     ],
+     [
+      "/product/chewing-gum-oxfords/",
+      "9",
+      "581",
+      "1.5%",
+      "3.1"
+     ],
+     [
+      "/product/banana/ (sold out)",
+      "8",
+      "1,826",
+      "0.4%",
+      "3.1"
+     ],
+     [
+      "/product/chewing-gum/ (sold out)",
+      "7",
+      "251",
+      "2.8%",
+      "6.3"
+     ],
+     [
+      "/product/mallard-duck/",
+      "6",
+      "238",
+      "2.5%",
+      "3.4"
+     ],
+     [
+      "/product/violin/",
+      "4",
+      "174",
+      "2.3%",
+      "5.6"
+     ]
+    ],
+    "countries": [
+     [
+      "USA",
+      "127",
+      "5,016",
+      "2.5%",
+      "4.5"
+     ],
+     [
+      "Germany",
+      "45",
+      "335",
+      "13.4%",
+      "2.8"
+     ],
+     [
+      "Israel",
+      "41",
+      "303",
+      "13.5%",
+      "4.2"
+     ],
+     [
+      "UK",
+      "22",
+      "556",
+      "4.0%",
+      "3.6"
+     ],
+     [
+      "Spain",
+      "15",
+      "140",
+      "10.7%",
+      "2.9"
+     ],
+     [
+      "Canada",
+      "12",
+      "236",
+      "5.1%",
+      "4.6"
+     ]
+    ],
+    "devices": [
+     [
+      "Mobile",
+      "264",
+      "7,469",
+      "3.5%",
+      "4.5"
+     ],
+     [
+      "Desktop",
+      "116",
+      "3,440",
+      "3.4%",
+      "4.2"
+     ],
+     [
+      "Tablet",
+      "13",
+      "128",
+      "10.2%",
+      "3.2"
+     ]
+    ]
+   },
+   "Last 90 days": {
+    "range": "29 Aug - 26 Nov 2026",
+    "clicks": "1,513",
+    "impressions": "42,285",
+    "ctr": "3.58%",
+    "position": "4.17",
+    "queries": [
+     [
+      "kobi levi",
+      "419",
+      "1,006",
+      "41.7%",
+      "2.4"
+     ],
+     [
+      "kobi levi shoes",
+      "227",
+      "465",
+      "48.8%",
+      "1.5"
+     ],
+     [
+      "kobilevidesign",
+      "70",
+      "110",
+      "63.6%",
+      "1.0"
+     ],
+     [
+      "kobi levi design",
+      "25",
+      "35",
+      "71.4%",
+      "1.0"
+     ],
+     [
+      "kobi levi shoes (Hebrew)",
+      "23",
+      "90",
+      "25.6%",
+      "5.5"
+     ],
+     [
+      "kobi levi schuhe",
+      "20",
+      "58",
+      "34.5%",
+      "1.0"
+     ],
+     [
+      "banana shoes",
+      "10",
+      "3,468",
+      "0.3%",
+      "2.2"
+     ],
+     [
+      "duck heels",
+      "8",
+      "187",
+      "4.3%",
+      "1.8"
+     ],
+     [
+      "kobi levi heels",
+      "8",
+      "25",
+      "32.0%",
+      "1.0"
+     ],
+     [
+      "gum heels",
+      "7",
+      "99",
+      "7.1%",
+      "1.8"
+     ]
+    ],
+    "pages": [
+     [
+      "/ (home)",
+      "859",
+      "7,453",
+      "11.5%",
+      "4.5"
+     ],
+     [
+      "/shop/",
+      "323",
+      "2,805",
+      "11.5%",
+      "4.4"
+     ],
+     [
+      "/about/",
+      "52",
+      "2,504",
+      "2.1%",
+      "2.7"
+     ],
+     [
+      "/product/banana/ (sold out)",
+      "41",
+      "8,070",
+      "0.5%",
+      "2.8"
+     ],
+     [
+      "/product/chewing-gum-sneaker/",
+      "41",
+      "1,127",
+      "3.6%",
+      "3.7"
+     ],
+     [
+      "/product/chewing-gum-oxfords/",
+      "40",
+      "1,907",
+      "2.1%",
+      "3.2"
+     ],
+     [
+      "/product/chewing-gum/ (sold out)",
+      "39",
+      "843",
+      "4.6%",
+      "4.3"
+     ],
+     [
+      "/product/xxx-pump/",
+      "34",
+      "492",
+      "6.9%",
+      "8.2"
+     ],
+     [
+      "/product/mallard-duck/",
+      "30",
+      "716",
+      "4.2%",
+      "3.3"
+     ],
+     [
+      "/product/violin/",
+      "15",
+      "770",
+      "1.9%",
+      "4.2"
+     ]
+    ],
+    "countries": [
+     [
+      "USA",
+      "580",
+      "20,791",
+      "2.8%",
+      "4.3"
+     ],
+     [
+      "Israel",
+      "142",
+      "957",
+      "14.8%",
+      "5.4"
+     ],
+     [
+      "Germany",
+      "119",
+      "1,403",
+      "8.5%",
+      "2.7"
+     ],
+     [
+      "UK",
+      "93",
+      "2,594",
+      "3.6%",
+      "3.5"
+     ],
+     [
+      "Canada",
+      "51",
+      "1,018",
+      "5.0%",
+      "4.0"
+     ],
+     [
+      "Australia",
+      "39",
+      "1,001",
+      "3.9%",
+      "3.2"
+     ]
+    ],
+    "devices": [
+     [
+      "Mobile",
+      "1,124",
+      "26,290",
+      "4.3%",
+      "3.9"
+     ],
+     [
+      "Desktop",
+      "364",
+      "15,591",
+      "2.3%",
+      "4.7"
+     ],
+     [
+      "Tablet",
+      "25",
+      "404",
+      "6.2%",
+      "3.3"
+     ]
+    ]
+   }
+  }
+ },
+ "paid": {
+  "sep2025": {
+   "spend": 172.75,
+   "impressions": 61403,
+   "clicks": 352,
+   "profileVisits": 145,
+   "follows": 4
+  },
+  "facts": [
+   {
+    "item": "F1 boost",
+    "finding": "Carousel from 20 Nov, 1,799 views and 29 new followers. Cost unknown: it does not appear in the ad account, so it needs a receipt or the TikTok app Promote history.",
+    "source": "TikTok Studio, 28 Nov 2026; Growth Marketing Manager"
+   },
+   {
+    "item": "Sketch-to-shoe Promote (pending)",
+    "finding": "In-app TikTok Promote of Sketch-to-shoe (TikTok item 7710614763914398998, code Sketch #1). $50 budget, 7 days, US, women 18-44, follower goal. Charged in EUR, about €43-47. Set up 29 Nov 2026. Status: pending TikTok approval. Kobi Platforms will send numbers on 30 Nov and 6 Dec 2026. Metrics to track, all pending (null) until those reads: spend, views, follows, cost per follow, follows per 1,000 views. Benchmark: F1 (7710167159288335639) at 16 follows per 1,000 views. The post's organic numbers before the Promote stay in the organic baseline (posts[].paid remains false on this item). 30 Nov 2026 08:40 Studio read: Sketch post total views 261 (125 on 28 Nov), completion 8.5%, avg watch 6.41s, 0 new followers, traffic For You 91.5%. Part of the rise may be Promote delivery (not confirmed); spend/views/follows from the Promote not available yet.",
+    "source": "Growth Marketing Manager, 29 Nov 2026",
+    "status": "pending approval; no Promote status visible in TikTok Studio on 30 Nov 2026",
+    "postId": "7710614763914398998",
+    "budgetUsd": 50,
+    "durationDays": 7,
+    "spend": null,
+    "views": null,
+    "follows": null,
+    "costPerFollow": null,
+    "followsPer1000Views": null
+   },
+   {
+    "item": "Ad account spend, lifetime",
+    "finding": "$172.75, all on 16-19 Sep 2025: 61,403 impressions, 352 clicks, 145 profile visits, 4 follows.",
+    "source": "TikTok for Business, ad account Kobi Levi0909, 28 Nov 2026"
+   },
+   {
+    "item": "Last 30 days",
+    "finding": "$0 spent. No campaign spend 30 Oct to 28 Nov 2026.",
+    "source": "TikTok for Business, 28 Nov 2026"
+   },
+   {
+    "item": "Planned test",
+    "finding": "Spark Ads, $300 a month from 17 Dec 2026, after a 14 Dec Pixel check. The tracker Paid tab still shows an older $100 plan.",
+    "source": "Growth Marketing Manager 28 Nov; KPI tracker, 28 Nov 2026"
+   },
+   {
+    "item": "Pixel D302U5RC77U1PDQ6U6TG",
+    "finding": "Active. Events defined: PAGE_VIEW, LANDING_PAGE_VIEW, ENGAGED_SESSION. No Contact, Add to cart or Purchase event. Event counts are not readable here, so firing is unverified.",
+    "source": "TikTok for Business, 28 Nov 2026"
+   }
+  ]
+ },
+ "benchmark": {
+  "readLabel": "28 Nov 2026",
+  "accounts": [
+   {
+    "group": "kobi",
+    "account": "Kobi Levi Design",
+    "platform": "TikTok",
+    "handle": "@kobilevidesign",
+    "url": "https://www.tiktok.com/@kobilevidesign",
+    "followers": 40,
+    "likes": 219,
+    "posts": 26,
+    "posts30": 10,
+    "freq": "11 posts from 17-27 Nov (10 organic + 1 paid boost), about daily",
+    "recentN": 10,
+    "medianViews": 125,
+    "medianPct": 312.5,
+    "topDate": "2026-11-18",
+    "topTopic": "Things I turned into shoes (organic carousel). The 20 Nov F1 carousel had 1,799 views but was a paid boost.",
+    "topViews": 253,
+    "topUrl": "https://www.tiktok.com/@kobilevidesign/video/7709165279489658134",
+    "inChart": true,
+    "source": "Public profile + TikTok Studio, 28 Nov 2026",
+    "notes": "Organic median from Studio posts 17-27 Nov. Public embed last-10 median is also 125, and includes F1."
+   },
+   {
+    "group": "top5",
+    "account": "I Can Make Shoes",
+    "platform": "TikTok",
+    "handle": "@icanmakeshoes",
+    "url": "https://www.tiktok.com/@icanmakeshoes",
+    "followers": 33436,
+    "likes": 157561,
+    "posts": 584,
+    "posts30": 10,
+    "freq": "at least 10 posts dated 29 Oct-28 Nov among 13 embed videos",
+    "recentN": 10,
+    "medianViews": 2058.5,
+    "medianPct": 6.16,
+    "topDate": "2026-11-06",
+    "topTopic": "Making your own shoes from home really is easier than you'd think (teaching hook)",
+    "topViews": 111100,
+    "topUrl": "https://www.tiktok.com/@icanmakeshoes/video/7705113987515485473",
+    "inChart": true,
+    "source": "Public profile + embed, 28 Nov 2026",
+    "notes": "Last-10 are all from 6-27 Nov. Two older pins are not in the median."
+   },
+   {
+    "group": "top5",
+    "account": "Manuel Dreesmann",
+    "platform": "TikTok",
+    "handle": "@manuel.dreesmann",
+    "url": "https://www.tiktok.com/@manuel.dreesmann",
+    "followers": 13772,
+    "likes": 37507,
+    "posts": 405,
+    "posts30": 8,
+    "freq": "at least 8 posts dated 29 Oct-28 Nov among 10 embed videos",
+    "recentN": 10,
+    "medianViews": 43050,
+    "medianPct": 312.59,
+    "topDate": "2026-11-07",
+    "topTopic": "From the atelier",
+    "topViews": 89500,
+    "topUrl": "https://www.tiktok.com/@manuel.dreesmann/video/7705430417356115222",
+    "inChart": true,
+    "source": "Public profile + embed, 28 Nov 2026. Official video page confirmed 89,500 views.",
+    "notes": "Atelier process clips. Closest views-to-follower multiple to Kobi."
+   },
+   {
+    "group": "top5",
+    "account": "Miista",
+    "platform": "TikTok",
+    "handle": "@miista",
+    "url": "https://www.tiktok.com/@miista",
+    "followers": 26563,
+    "likes": 213957,
+    "posts": 309,
+    "posts30": 0,
+    "freq": "0 posts dated 29 Oct-28 Nov on the public embed list; latest visible is 23 Oct",
+    "recentN": 10,
+    "medianViews": 5548,
+    "medianPct": 20.89,
+    "topDate": "2026-09-03",
+    "topTopic": "GAURI courts process (\"witchy goth boot for weird art girls\")",
+    "topViews": 99800,
+    "topUrl": "https://www.tiktok.com/@miista/video/7681280774531829025",
+    "inChart": true,
+    "source": "Public profile + embed, 28 Nov 2026",
+    "notes": "Last-10 median is of earlier 2026 process videos, not of the last 30 days. Verified."
+   },
+   {
+    "group": "top5",
+    "account": "Carmina Shoemaker",
+    "platform": "TikTok",
+    "handle": "@carminashoemaker",
+    "url": "https://www.tiktok.com/@carminashoemaker",
+    "followers": 23503,
+    "likes": 90466,
+    "posts": 99,
+    "posts30": 6,
+    "freq": "at least 6 posts dated 29 Oct-28 Nov among 13 embed videos",
+    "recentN": 10,
+    "medianViews": 3642,
+    "medianPct": 15.5,
+    "topDate": "2026-10-06",
+    "topTopic": "SOLE EDGE TRIMMING (process, rotating cutter)",
+    "topViews": 21200,
+    "topUrl": "https://www.tiktok.com/@carminashoemaker/video/7693455338342780182",
+    "inChart": true,
+    "source": "Public profile + embed, 28 Nov 2026. Horween clip confirmed at 9,654 views on the official video page.",
+    "notes": "Last-10 median excludes older pins (2.9M brass toe plates, May 2025)."
+   },
+   {
+    "group": "top5",
+    "account": "Iris van Herpen",
+    "platform": "TikTok",
+    "handle": "@irisvanherpen",
+    "url": "https://www.tiktok.com/@irisvanherpen",
+    "followers": 51472,
+    "likes": 758165,
+    "posts": 135,
+    "posts30": 1,
+    "freq": "at least 1 post dated 29 Oct-28 Nov among 13 embed videos",
+    "recentN": 10,
+    "medianViews": 10800,
+    "medianPct": 20.98,
+    "topDate": "2026-10-15",
+    "topTopic": "Creative Constellations / Lumorphosis gown process with Casey Curran",
+    "topViews": 73100,
+    "topUrl": "https://www.tiktok.com/@irisvanherpen/video/7696923690688056609",
+    "inChart": true,
+    "source": "Public profile + embed, 28 Nov 2026",
+    "notes": "Only the 26 Nov Lisa / Architectonics clip (702 views) falls in the last 30 days."
+   },
+   {
+    "group": "big_house",
+    "account": "Schiaparelli",
+    "platform": "TikTok",
+    "handle": "not listed",
+    "url": "",
+    "followers": null,
+    "likes": null,
+    "posts": null,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Approved watchlist, 28 Nov 2026 (Instagram, YouTube and LinkedIn only)",
+    "notes": "No official TikTok handle was listed. Covered on Instagram and LinkedIn."
+   },
+   {
+    "group": "big_house",
+    "account": "Loewe",
+    "platform": "TikTok",
+    "handle": "@loewe",
+    "url": "https://www.tiktok.com/@loewe",
+    "followers": 2436767,
+    "likes": 70115159,
+    "posts": 640,
+    "posts30": 6,
+    "freq": "at least 6 posts dated 29 Oct-28 Nov among 10 embed videos",
+    "recentN": 10,
+    "medianViews": 1021050,
+    "medianPct": 41.9,
+    "topDate": "2026-10-27",
+    "topTopic": "On set of the Spring Summer 2027 precollection campaign",
+    "topViews": 1400000,
+    "topUrl": "https://www.tiktok.com/@loewe/video/7701355223184428321",
+    "inChart": true,
+    "source": "Public profile + embed, 28 Nov 2026",
+    "notes": "Verified. Campaign clips, not craft process. Two 27 and 23 Oct clips both show 1.4M views. Scale is not a like-for-like model for Kobi."
+   },
+   {
+    "group": "big_house",
+    "account": "United Nude",
+    "platform": "TikTok",
+    "handle": "@unitednude",
+    "url": "https://www.tiktok.com/@unitednude",
+    "followers": 12307,
+    "likes": 44818,
+    "posts": 191,
+    "posts30": 5,
+    "freq": "at least 5 posts dated 29 Oct-28 Nov among 10 embed videos",
+    "recentN": 10,
+    "medianViews": 301,
+    "medianPct": 2.45,
+    "topDate": "2026-10-18",
+    "topTopic": "threeasFOUR NYFW collab (product / campaign)",
+    "topViews": 4859,
+    "topUrl": "https://www.tiktok.com/@unitednude/video/7698044528992816414",
+    "inChart": true,
+    "source": "Public profile + embed, 28 Nov 2026",
+    "notes": "Similar follower size to Manuel Dreesmann, far lower median views."
+   },
+   {
+    "group": "rest",
+    "account": "Rose Anvil",
+    "platform": "TikTok",
+    "handle": "@rose_anvil",
+    "url": "https://www.tiktok.com/@rose_anvil",
+    "followers": 63255,
+    "likes": 874305,
+    "posts": 2463,
+    "posts30": 10,
+    "freq": "at least 10 posts dated 29 Oct-28 Nov among 12 embed videos, many of them sale posts",
+    "recentN": 10,
+    "medianViews": 241,
+    "medianPct": 0.38,
+    "topDate": "2026-11-27",
+    "topTopic": "Stitch a hidden pocket onto any boot (sale week)",
+    "topViews": 450,
+    "topUrl": "https://www.tiktok.com/@rose_anvil/video/7712619228200733966",
+    "inChart": true,
+    "source": "Public profile + embed, 28 Nov 2026",
+    "notes": "High cadence, low reach per post in this window. Older viral pins are not in the last-10 median."
+   },
+   {
+    "group": "rest",
+    "account": "The Shoe Surgeon",
+    "platform": "TikTok",
+    "handle": "@theshoesurgeon",
+    "url": "https://www.tiktok.com/@theshoesurgeon",
+    "followers": 127243,
+    "likes": 903494,
+    "posts": 206,
+    "posts30": 0,
+    "freq": "0 posts dated 29 Oct-28 Nov on the public embed list",
+    "recentN": 10,
+    "medianViews": 54200,
+    "medianPct": 42.6,
+    "topDate": "2024-11-27",
+    "topTopic": "Derrick Henry in the unreleased Pirarucu Fish Scale Backpack",
+    "topViews": 252700,
+    "topUrl": "https://www.tiktok.com/@theshoesurgeon/video/7442044571770473770",
+    "inChart": false,
+    "source": "Public profile + embed, 28 Nov 2026",
+    "notes": "Verified. Last 10 visible videos are all May-Nov 2024, so the median is not a current-cadence figure."
+   },
+   {
+    "group": "rest",
+    "account": "Cobbler G",
+    "platform": "TikTok",
+    "handle": "@cobbler_g",
+    "url": "https://www.tiktok.com/@cobbler_g",
+    "followers": 192208,
+    "likes": 2080793,
+    "posts": 133,
+    "posts30": 0,
+    "freq": "0 posts dated 29 Oct-28 Nov on the public embed list; latest visible is 30 Aug 2026",
+    "recentN": 10,
+    "medianViews": 71500,
+    "medianPct": 37.2,
+    "topDate": "2026-05-18",
+    "topTopic": "Burgundy red bottoms on Samuel Windsor shoes",
+    "topViews": 1700000,
+    "topUrl": "https://www.tiktok.com/@cobbler_g/video/7641266770099146006",
+    "inChart": true,
+    "source": "Public profile + embed, 28 Nov 2026",
+    "notes": "Last-10 median is of Mar-Aug 2026 repair videos, not of the last 30 days."
+   },
+   {
+    "group": "rest",
+    "account": "Robert Wun",
+    "platform": "TikTok",
+    "handle": "@robertwun",
+    "url": "https://www.tiktok.com/@robertwun",
+    "followers": 4779,
+    "likes": 2466,
+    "posts": 1,
+    "posts30": 0,
+    "freq": "0 posts in the last 30 days; only 1 video on the account, dated 20 Feb 2024",
+    "recentN": 1,
+    "medianViews": 24500,
+    "medianPct": 512.66,
+    "topDate": "2024-02-20",
+    "topTopic": "Spring Summer 2024 Couture Collection For Love",
+    "topViews": 24500,
+    "topUrl": "https://www.tiktok.com/@robertwun/video/7337520873173241121",
+    "inChart": false,
+    "source": "Public profile + embed, 28 Nov 2026",
+    "notes": "A single 2024 post, not comparable with active accounts."
+   },
+   {
+    "group": "rest",
+    "account": "MSCHF",
+    "platform": "TikTok",
+    "handle": "@mschf",
+    "url": "https://www.tiktok.com/@mschf",
+    "followers": 9138,
+    "likes": 41556,
+    "posts": 0,
+    "posts30": 0,
+    "freq": "not visible (0 videos on this handle)",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Public profile + embed, 28 Nov 2026",
+    "notes": "Verified handle with followers and likes, but 0 public videos. This may not be the posting account."
+   },
+   {
+    "group": "rest",
+    "account": "Alex the Cobbler",
+    "platform": "TikTok",
+    "handle": "@alex.cobbler",
+    "url": "https://www.tiktok.com/@alex.cobbler",
+    "followers": null,
+    "likes": null,
+    "posts": null,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Public profile returned status 10221 on 28 Nov 2026",
+    "notes": "The listed handle did not resolve to a public account today."
+   },
+   {
+    "group": "kobi",
+    "account": "Kobi Levi Design",
+    "platform": "Instagram",
+    "handle": "@kobilevidesign",
+    "url": "https://www.instagram.com/kobilevidesign/",
+    "followers": 35100,
+    "likes": null,
+    "posts": null,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Official Instagram profile via web search, 28 Nov 2026 (35.1K followers, 491 following)",
+    "notes": "Post count, total likes, posting frequency and post views were not on the public snippet."
+   },
+   {
+    "group": "top5",
+    "account": "I Can Make Shoes",
+    "platform": "Instagram",
+    "handle": "@icanmake_shoes",
+    "url": "https://www.instagram.com/icanmake_shoes/",
+    "followers": 64000,
+    "likes": null,
+    "posts": 2685,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Official Instagram profile via web search, 28 Nov 2026 (2,685 posts, 64K followers, 3,402 following)",
+    "notes": "Total likes, posting frequency and post views not visible."
+   },
+   {
+    "group": "top5",
+    "account": "Manuel Dreesmann",
+    "platform": "Instagram",
+    "handle": "@manuel_dreesmann",
+    "url": "https://www.instagram.com/manuel_dreesmann/",
+    "followers": null,
+    "likes": null,
+    "posts": null,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Official Instagram profile, 28 Nov 2026",
+    "notes": "Public follower and post counts were not visible today (the official page did not return a public count card; a direct fetch returned 429)."
+   },
+   {
+    "group": "top5",
+    "account": "Miista",
+    "platform": "Instagram",
+    "handle": "@miista",
+    "url": "https://www.instagram.com/miista/",
+    "followers": 879000,
+    "likes": null,
+    "posts": 7869,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Official Instagram profile via web search, 28 Nov 2026 (7,869 posts, 879K followers, 8,178 following, verified)",
+    "notes": "Total likes, posting frequency and post views not visible."
+   },
+   {
+    "group": "top5",
+    "account": "Carmina Shoemaker",
+    "platform": "Instagram",
+    "handle": "@carminashoemaker",
+    "url": "https://www.instagram.com/carminashoemaker/",
+    "followers": 276000,
+    "likes": null,
+    "posts": 2941,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Official Instagram profile via web search, 28 Nov 2026 (2,941 posts, 276K followers, 112 following, verified)",
+    "notes": "Total likes, posting frequency and post views not visible."
+   },
+   {
+    "group": "top5",
+    "account": "Iris van Herpen",
+    "platform": "Instagram",
+    "handle": "@irisvanherpen",
+    "url": "https://www.instagram.com/irisvanherpen/",
+    "followers": 2200000,
+    "likes": null,
+    "posts": 1898,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Official Instagram profile via web search, 28 Nov 2026 (1,898 posts, 2.2M followers, 349 following, verified)",
+    "notes": "Total likes, posting frequency and post views not visible."
+   },
+   {
+    "group": "big_house",
+    "account": "Schiaparelli",
+    "platform": "Instagram",
+    "handle": "@schiaparelli",
+    "url": "https://www.instagram.com/schiaparelli/",
+    "followers": 3700000,
+    "likes": null,
+    "posts": 1418,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Official Instagram profile via web search, 28 Nov 2026 (1,418 posts, 3.7M followers)",
+    "notes": "Total likes, posting frequency and post views not visible."
+   },
+   {
+    "group": "big_house",
+    "account": "Loewe",
+    "platform": "Instagram",
+    "handle": "@loewe",
+    "url": "https://www.instagram.com/loewe/",
+    "followers": 6900000,
+    "likes": null,
+    "posts": 7787,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Official Instagram profile via web search, 28 Nov 2026 (7,787 posts, 6.9M followers)",
+    "notes": "Total likes, posting frequency and post views not visible."
+   },
+   {
+    "group": "big_house",
+    "account": "United Nude",
+    "platform": "Instagram",
+    "handle": "@unitednude",
+    "url": "https://www.instagram.com/unitednude/",
+    "followers": 239000,
+    "likes": null,
+    "posts": 2435,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Official Instagram profile via web search, 28 Nov 2026 (2,435 posts, 239K followers)",
+    "notes": "Total likes, posting frequency and post views not visible."
+   },
+   {
+    "group": "top5",
+    "account": "Iris van Herpen",
+    "platform": "LinkedIn",
+    "handle": "company/irisvanherpen",
+    "url": "https://www.linkedin.com/company/irisvanherpen",
+    "followers": 37156,
+    "likes": null,
+    "posts": null,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Official LinkedIn company page, 28 Nov 2026: 37,156 followers",
+    "notes": "Post count, likes, frequency and post views not visible."
+   },
+   {
+    "group": "top5",
+    "account": "Carmina Shoemaker",
+    "platform": "LinkedIn",
+    "handle": "company/carmina-shoemaker",
+    "url": "https://www.linkedin.com/company/carmina-shoemaker/",
+    "followers": 2877,
+    "likes": null,
+    "posts": null,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Official LinkedIn company page, 28 Nov 2026: 2,877 followers",
+    "notes": "Post count, likes, frequency and post views not visible."
+   },
+   {
+    "group": "big_house",
+    "account": "Schiaparelli",
+    "platform": "LinkedIn",
+    "handle": "company/elsa-schiaparelli-sas",
+    "url": "https://www.linkedin.com/company/elsa-schiaparelli-sas/",
+    "followers": 201843,
+    "likes": null,
+    "posts": null,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Official LinkedIn company page, 28 Nov 2026: 201,843 followers",
+    "notes": "Post count, likes, frequency and post views not visible."
+   },
+   {
+    "group": "big_house",
+    "account": "Loewe",
+    "platform": "LinkedIn",
+    "handle": "company/loewe",
+    "url": "https://www.linkedin.com/company/loewe/",
+    "followers": 930956,
+    "likes": null,
+    "posts": null,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Official LinkedIn company page, 28 Nov 2026: 930,956 followers",
+    "notes": "Post count, likes, frequency and post views not visible."
+   },
+   {
+    "group": "big_house",
+    "account": "United Nude",
+    "platform": "LinkedIn",
+    "handle": "company/united-nude",
+    "url": "https://www.linkedin.com/company/united-nude",
+    "followers": 3925,
+    "likes": null,
+    "posts": null,
+    "posts30": null,
+    "freq": "not visible",
+    "recentN": null,
+    "medianViews": null,
+    "medianPct": null,
+    "topDate": null,
+    "topTopic": null,
+    "topViews": null,
+    "topUrl": null,
+    "inChart": false,
+    "source": "Official LinkedIn company page, 28 Nov 2026: 3,925 followers",
+    "notes": "Post count, likes, frequency and post views not visible."
+   }
+  ]
+ },
+ "tests": {
+  "items": [
+   {
+    "post_id": "K17",
+    "date": "2026-12-11",
+    "variable_changed": "opener (pending: street-worn vs macro studio)",
+    "description": "Chewing Gum Sneaker. Opener pending Alex's OK: street-worn, or a macro studio opener. Scored against the Gum runway opener (R0, 12% still watching at 3s). EE1 on 24 Dec uses a close-up of the gum heel, per Alex (28 Nov); that close-up is not this test.",
+    "ret_3s": null,
+    "completion": null,
+    "follows": null,
+    "views": null,
+    "scored_at": null,
+    "verdict": "",
+    "compare_ret3s": 12,
+    "compare_label": "Gum runway opener (R0), 12% at 3s"
+   }
+  ],
+  "baseline": {
+   "source": "TikTok Studio, posts_2026-11-28.csv, read 28 Nov 2026. Organic process-opener posts.",
+   "rows": [
+    {
+     "id": "7710614763914398998",
+     "date": "2026-11-22",
+     "name": "Sketch-to-shoe",
+     "ret3s": 58,
+     "completion": 8.6,
+     "follows": 0,
+     "views": 125
+    },
+    {
+     "id": "7710711731185700099",
+     "date": "2026-11-21",
+     "name": "Melting heels reveal",
+     "ret3s": 52,
+     "completion": 5,
+     "follows": 0,
+     "views": 125
+    },
+    {
+     "id": "7712362138928467203",
+     "date": "2026-11-26",
+     "name": "Mallard Duck",
+     "ret3s": 53,
+     "completion": 2.2,
+     "follows": 0,
+     "views": 103
+    },
+    {
+     "id": "7709249350131518742",
+     "date": "2026-11-19",
+     "name": "Heels with sneakers in the bag",
+     "ret3s": 45,
+     "completion": 10.1,
+     "follows": 0,
+     "views": 146
+    }
+   ],
+   "median_ret3s": 52.5,
+   "median_completion": 6.8,
+   "median_follows": 0
+  }
+ },
+ "weekly": [
+  {
+   "week": "22-28 Nov 2026",
+   "reportDate": "Sun 29 Nov 2026",
+   "headline": "Views flat at about 100 per post and follower growth near zero without paid. Carousels and process openers lead on quality. LinkedIn posts on track, LinkedIn followers and TikTok followers behind.",
+   "kpis": [
+    [
+     "TikTok median views per post (organic, 17 Nov window)",
+     "600+",
+     "125 (11 organic posts, 17-28 Nov). This week 104 (6 posts) vs 156 prior week (5 posts)",
+     "TikTok Studio, read 29 Nov",
+     "Behind: 21% of target"
+    ],
+    [
+     "TikTok followers",
+     "300 (stretch)",
+     "40. Net +4 in 21-27 Nov, +31 in 31 Oct-27 Nov (29 from paid F1)",
+     "TikTok Studio, read 29 Nov",
+     "Behind: needs about 15 a day to 16 Dec"
+    ],
+    [
+     "LinkedIn posts",
+     "7",
+     "2 (LI-1 about 24 Nov, LI-2 28 Nov); 5 scheduled 1-15 Dec, none approved yet",
+     "Posting Calendar + Kobi Platforms screenshots, 28 Nov",
+     "On track, zero buffer (tracker tab still shows 0)"
+    ],
+    [
+     "LinkedIn followers",
+     "750",
+     "657 (+6 vs 651 baseline)",
+     "Kobi Platforms screenshots, 28 Nov 15:06",
+     "Behind: needs +93 in 17 days"
+    ],
+    [
+     "Inquiries",
+     "Track",
+     "0 logged",
+     "KPI tracker Inquiries tab, read 29 Nov",
+     "Not measured yet"
+    ],
+    [
+     "Long term (16 Mar 2027)",
+     "5,000 TikTok / 1,500 LinkedIn",
+     "40 (0.8%) / 657 (43.8%)",
+     "As above",
+     "-"
+    ]
+   ],
+   "account": [
+    [
+     "Video views (account, incl. paid F1 tail)",
+     "2.8K",
+     "+1.8K vs prior 7 days"
+    ],
+    [
+     "Profile views",
+     "42",
+     "+33"
+    ],
+    [
+     "Likes / comments / shares",
+     "76 / 2 / 1",
+     "+54 / -3 / -2"
+    ],
+    [
+     "Net followers",
+     "4",
+     "-23 (prior week had the paid F1 boost)"
+    ],
+    [
+     "Traffic sources",
+     "For You 86.3%, Profile 9.1%, Sound 4%, Search 0.6%, Following 0%",
+     "-"
+    ],
+    [
+     "Audience (account level)",
+     "Locked until 100 followers",
+     "Per-post: 64-85% female, mostly 18-34, Israel top country on most posts, US 6.5-10.8% where shown"
+    ],
+    [
+     "Best posting times",
+     "Locked until 100 followers",
+     "-"
+    ]
+   ],
+   "posts": [
+    [
+     "22 Nov",
+     "Sketch #1 Sketch-to-shoe (Black drip pump)",
+     "Video",
+     "125",
+     "6.09s",
+     "8.6%",
+     "8.0%",
+     "0",
+     "0",
+     "Best watch time of the week"
+    ],
+    [
+     "24 Nov",
+     "R3 Twisted Sneakers",
+     "Video",
+     "59",
+     "5.61s",
+     "8.3%",
+     "11.9%",
+     "2",
+     "0",
+     "Low reach, good hold"
+    ],
+    [
+     "25 Nov",
+     "R-Bird Bird inspired heels (IG repost)",
+     "Carousel",
+     "99",
+     "3.48s",
+     "14.3%",
+     "26.3%",
+     "4",
+     "1",
+     "Best completion, engagement, saves; only follow"
+    ],
+    [
+     "26 Nov",
+     "NTS1 Mallard Duck (name the shoe)",
+     "Video",
+     "103",
+     "3.8s",
+     "2.2%",
+     "11.7%",
+     "0",
+     "0",
+     "Lowest completion"
+    ],
+    [
+     "27 Nov",
+     "K4 Fake-shoe comment reply (walking)",
+     "Video",
+     "106",
+     "4.39s",
+     "2.5%",
+     "0.9%",
+     "0",
+     "0",
+     "Walking opener, weak"
+    ],
+    [
+     "28 Nov",
+     "K12 Museum Weissenfels",
+     "Carousel",
+     "105",
+     "3.41s",
+     "2.9%",
+     "1.0%",
+     "0",
+     "0",
+     "Under 24h, Studio still processing"
+    ]
+   ],
+   "weekTotals": "Organic 22-28 Nov: 597 views, engagement rate 9.5% (57 likes+comments+shares+saves), 6 saves, 1 follow (1.7 per 1,000 views), view-weighted avg watch 4.44s, median completion 5.6%. Prior week organic 17-21 Nov: 875 views, 3.1% engagement, 3 saves, 0 follows, 3.72s, 6.3%. Paid: F1 (20 Nov, boosted) 1,799 views, 29 follows (16 per 1,000), excluded from organic. No paid running 22-28 Nov; Spark test planned from 17 Dec. ER = (likes+comments+shares+saves)/views.",
+   "site": [
+    [
+     "22-28 Nov",
+     "85",
+     "2,684",
+     "3.2%",
+     "5.3"
+    ],
+    [
+     "15-21 Nov",
+     "97",
+     "3,023",
+     "3.2%",
+     "4.4"
+    ],
+    [
+     "8-14 Nov",
+     "124",
+     "2,916",
+     "4.3%",
+     "4.5"
+    ]
+   ],
+   "siteNotes": "Search Console, sc-domain:kobilevidesign.com, read 29 Nov (includes provisional data for the last days). Clicks -12% week on week. Top queries are branded: 'kobi levi' 23 clicks / 62 impr., 'kobi levi shoes' 11 / 32. Top pages: home 54 clicks / 474 impr., /shop/ 16 / 202, /product/banana/ 2 / 347 (0.6% CTR, sold out), /product/swan/ 1 / 137, /contact-us/ 1 / 10. Top countries by clicks: US 22 (1,103 impr.), Israel 12, Germany 11, UK 8.",
+   "bench": "Public last-10 TikTok medians, read 28 Nov (not refreshed this week): Kobi 125 (40 followers); Manuel Dreesmann 43,050 (13.8K); Iris van Herpen 10,800 (51.5K); Miista 5,548 (26.6K); Carmina 3,642 (23.5K); I Can Make Shoes 2,058.5 (33.4K, top clip 111.1K); United Nude 301 (12.3K); Rose Anvil 241 (63.3K). Process-led accounts sit far above product-led ones of the same size.",
+   "recs": [
+    "Follows are the bottleneck, not posting volume. Organic 22-28 Nov: 597 views gave 1 follow (1.7 per 1,000). Paid F1 gave 29 follows from 1,799 views (16 per 1,000). At +4 a week TikTok ends near 50 by 16 Dec, not 300. Strategy should decide whether to propose a small Spark boost of the best process post before 17 Dec (needs Alex's explicit spend OK) or reset the 16 Dec follower goal.",
+    "Keep carousels of finished shoes. Bird carousel: 14.3% completion, 26.3% engagement, 4 of the week's 6 saves and its only follow. The 18 Nov 'Things I turned into shoes' carousel is still the top organic post (254 views). The exhibition carousel (K12) is weak so far (2.9%, under 24h), so the shoe should be the subject. Add a follow cue to the 9 Dec carousel test.",
+    "Process openers hold, walking and name-the-shoe openers don't. Sketch-to-shoe 6.09s and Twisted Sneakers 5.61s avg watch vs the K4 walking reply (4.39s, 2.5%) and NTS1 duck (3.8s, 2.2%). NTS2 on 4 Dec uses the same name-the-shoe format: rework its opener to the making-of, or log it as a test.",
+    "LinkedIn followers are at risk. LI-1 gave 3 followers from 611 impressions. At that rate the 5 remaining posts add about 15, short of +93. Get L7, the Double Match post and Shoe Stories approved early, and consider a follow-driving ask (collabs, courses, exhibitions) in L7.",
+    "Inquiries can't be counted yet (0 logged, contact page 10 impressions and 1 click). Before the 17 Dec paid test, add UTM-tagged bio links on TikTok and LinkedIn and a contact-form event in GTM, so paid and organic can be judged on inquiries, not just views."
+   ],
+   "sources": "TikTok Studio (account Overview 7 and 28 days, per-post analytics), read 29 Nov 2026 about 08:00 Israel time, /workspace/kobi-tiktok-analytics/posts_2026-11-29.csv. Search Console read 29 Nov. KPI tracker and Posting Calendar read 29 Nov. LinkedIn from Kobi Platforms screenshots 28 Nov 15:06. Benchmark /workspace/kobi-research/benchmark_public_numbers_2026-11-28.csv. Not available: retention curve points (Studio showed 'not enough data'), per-post profile views, account-level audience and best times (locked under 100 followers)."
+  }
+ ]
 }
