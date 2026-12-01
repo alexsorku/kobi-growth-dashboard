@@ -4,9 +4,9 @@
   "brand": "Kobi Levi Design",
   "product": "Growth data dashboard",
   "timezone": "Asia/Jerusalem",
-  "dataThrough": "2026-11-30",
-  "dataThroughLabel": "30 Nov 2026",
-  "asOf": "2026-11-30",
+  "dataThrough": "2026-12-01",
+  "dataThroughLabel": "1 Dec 2026",
+  "asOf": "2026-12-01",
   "winStart": "2026-11-17",
   "winEnd": "2026-12-16",
   "longTermBy": "2027-03-16",
@@ -676,7 +676,8 @@
     71,
     58,
     33
-   ]
+   ],
+   "note": " | 1 Dec 2026 ~08:40 Studio total (organic + Promote) 407 views, 36 likes, 5 saves, avg watch 6.41s, 8.5% watched full, 0 new followers in Studio. Organic baseline stays 125 views."
   },
   {
    "id": "7711782273040895235",
@@ -812,13 +813,13 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatch": 2.75,
-   "completion": 4.2,
+   "avgWatch": 2.81,
+   "completion": 4.1,
    "follows": 0,
    "reach": null,
    "profileViews": null,
    "ret": null,
-   "note": "TikTok Studio recheck 30 Nov 2026 08:37 Israel time. Calendar name: Listen to the bench. Caption: 'Turn the sound on Every sound here ends with a shoe #MadeByKobi'. URL: https://www.tiktok.com/@kobilevidesign/video/7713208845983583510. Shoe from the posting calendar: Studio process (no single model). Like/comment/share/save counters were unlabelled. Retention: 'most viewers stopped at 0:02'; 1/2/3/5s % not read (ret left null). Total play time 6m29s. Traffic: For You 98.6%, Personal profile 1.4%. Reach and profile views not read. Organic, paid false."
+   "note": "TikTok Studio recheck 30 Nov 2026 08:37 Israel time. Calendar name: Listen to the bench. Caption: 'Turn the sound on Every sound here ends with a shoe #MadeByKobi'. URL: https://www.tiktok.com/@kobilevidesign/video/7713208845983583510. Shoe from the posting calendar: Studio process (no single model). Like/comment/share/save counters were unlabelled. Retention: 'most viewers stopped at 0:02'; 1/2/3/5s % not read (ret left null). Total play time 6m29s. Traffic: For You 98.6%, Personal profile 1.4%. Reach and profile views not read. Organic, paid false. | Recheck 1 Dec 2026 ~08:40: 101 views, avg watch 2.81s, watched full 4.1%, 0 new followers; most viewers stopped at 0:02; retention % still not shown."
   }
  ],
  "audience": {
@@ -2249,6 +2250,11 @@
     "date": "2026-11-30",
     "v": 51,
     "note": "TikTok public profile and TikTok Studio, both 51, read 30 Nov 2026 08:37 Israel time (confirmed). Studio 7-day net +2 on the same read. The 40 read on 29 Nov 2026 07:57 is inconsistent with a confirmed 51 and a 7-day net of +2, so that 40 is a likely misread; today's 51 is kept. Public profile also showed following 59 and total likes 231. Paid vs organic (Promote screen, Kobi Platforms/GMM, 30 Nov 2026 16:16 Asia/Jerusalem): 40 followers attributed to boosts, so organic net gain since the mid-Nov baseline of 9 is about 2 (computed 51-9-40). Promote attribution may not match Studio exactly (Studio showed 0 follows on the Sketch post at 08:37)."
+   },
+   {
+    "date": "2026-12-01",
+    "v": 64,
+    "note": "TikTok Studio analytics overview, all-time followers, read 1 Dec 2026 ~08:40 Asia/Jerusalem. Paid vs organic split not recomputed: no new Promote read (next 6 Dec); with 40 Promote-attributed at 30 Nov 16:16, organic net would be about 15 (64-9-40) but Promote attribution is stale."
    }
   ],
   "linkedinFollowers": [
@@ -2305,6 +2311,11 @@
     "date": "2026-11-30",
     "v": 0,
     "note": "KPI tracker Inquiries/Inquiry Log tab, header only, read 30 Nov 2026. GA4 generate_lead not readable from this run (no GA4 connector). Purchase tracking baseline starts 30 Nov 2026 16:01 Israel time (GTM-PMC9R58 v49, GA4 purchase). Live purchase tracking was verified 30 Nov 2026 ~16:28 Asia/Jerusalem via PayPal test order #38816 (Penguin size 38, $690 USD, being refunded; GA4 purchase, TikTok CompletePayment and Meta Purchase each fired once with transaction_id 38816). Exclude transaction_id 38816 (test, refunded) from all revenue and conversion numbers. Also exclude purchase_test."
+   },
+   {
+    "date": "2026-12-01",
+    "v": 0,
+    "note": "KPI tracker Inquiries tab, header only, read 1 Dec 2026. GA4 unavailable this run (box browser not signed in; no GA connector), so generate_lead and shop funnel counts not read."
    }
   ]
  },
@@ -2443,7 +2454,8 @@
    17,
    11,
    9,
-   14
+   14,
+   9
   ],
   "impressions": [
    366,
@@ -2536,7 +2548,8 @@
    421,
    409,
    399,
-   477
+   477,
+   510
   ],
   "fixedWindows": {
    "Last 28 days": {
