@@ -58,11 +58,11 @@
       "tests.baseline": "TEST_BASELINE",
       "weekly": "WEEKLY"
     },
-    "lastUpdated": "2026-12-02 08:50 Asia/Jerusalem"
+    "lastUpdated": "2026-12-02 08:43 Asia/Jerusalem"
   },
   "sources": {
     "dataThrough": "TikTok Studio and public profile recheck 30 Nov 2026 08:37 (Asia/Jerusalem); TikTok Promote figures from Kobi Platforms/GMM, TikTok app on Alex's phone, 30 Nov 2026 16:16; GTM-PMC9R58 Version 49 published 30 Nov 2026 16:01; Search Console final to 28 Nov 2026",
-    "posts": "TikTok Studio per-post analytics, /workspace/kobi-tiktok-analytics/posts_2026-11-28.csv, read 28 Nov 2026. Reach above 1,000 is rounded by Studio. Format and shoe: posting calendar / earlier Page data (28 Nov). Profile views: only the Bird post (Alex's Studio screenshot, 28 Nov). Paid: F1 (20 Nov carousel) was a paid boost; the 9 Sep 2025 \"You Never Had Heels\" posts are ads. K6 (7713208845983583510, Listen to the bench) and K12 (7712141590059420950, museum carousel) rechecked in TikTok Studio 30 Nov 2026 08:37 Israel time by opening the post URLs directly; both are organic (paid false). Like/comment/share/save counters were unlabelled on both posts. For the organic median of posts published 17 Nov 2026 onward, Sketch-to-shoe (7710614763914398998) uses its pre-promote organic 125 views (28 Nov Studio read), not the 261 total read in Studio on 30 Nov ~08:40, which may include Promote delivery.",
+    "posts": "TikTok Studio per-post analytics, /workspace/kobi-tiktok-analytics/posts_2026-11-28.csv, read 28 Nov 2026. Reach above 1,000 is rounded by Studio. Format and shoe: posting calendar / earlier Page data (28 Nov). Profile views: only the Bird post (Alex's Studio screenshot, 28 Nov). Paid: F1 (20 Nov carousel) was a paid boost; the 9 Sep 2025 \"You Never Had Heels\" posts are ads. K6 (7713208845983583510, Listen to the bench) and K12 (7712141590059420950, museum carousel) rechecked in TikTok Studio 30 Nov 2026 08:37 Israel time by opening the post URLs directly; both are organic (paid false). Like/comment/share/save counters were unlabelled on both posts. For the organic median of posts published 17 Nov 2026 onward, Sketch-to-shoe (7710614763914398998) uses its pre-promote organic 125 views (28 Nov Studio read), not the 261 total read in Studio on 30 Nov ~08:40, which may include Promote delivery. K7 Stretch Twist carousel: MISSED 1 Dec 19:00 (session didn't happen), unscheduled, awaiting new date from Alex. Source: GMM/Platforms 2 Dec.",
     "k12": "K12 museum carousel (photo), item 7712141590059420950, https://www.tiktok.com/@kobilevidesign/photo/7712141590059420950, posted 28 Nov 2026. Caption: 'My shoes on show at Museum Weißenfels in Germany…'. TikTok Studio recheck 30 Nov 2026 08:37 Israel time: views 107, likes 1, comments 0, shares 0, saves 0 (counters unlabelled), avg watch 3.56s, watched full 3.5%, new followers 0, total play time 8m35s. Retention still processing (ret left null). Traffic: For You 97.2%, Personal profile 2.8%. Reach was not re-read; the 29 Nov 07:57 Israel time read (views 105, avg watch 3.41s, watched full 2.9%, reach 1, still processing, flagged unreliable) is not carried forward for reach. Organic, paid false.",
     "audience": "TikTok Studio audience and traffic CSVs (audience_2026-11-28.csv, traffic_2026-11-28.csv), read 28 Nov 2026. Top 5 countries and top 4 traffic sources per post, % of viewers. Bird post (7711268348696235286) audience: Alex's Studio screenshot, 28 Nov (gender shown only as \"mostly female\", so no %). R3 and 7550533573137255713 have no audience data in Studio.",
     "tiktokFollowers": "TikTok followers: ~16 Nov = approximate baseline (KPI tracker, master brief); 23 Nov = KPI tracker Weekly Snapshot week 1; 28 Nov = TikTok public profile, read 28 Nov 2026. 29 Nov: TikTok Studio account page, read 29 Nov 2026 07:57 Israel time (40; likely a misread, see 30 Nov). 30 Nov: public profile and TikTok Studio both 51, read 30 Nov 2026 08:37 Israel time (confirmed). Studio 7-day net +2 on the same read. The 40 read on 29 Nov is inconsistent with a confirmed 51 and a 7-day net of +2, so that 40 is a likely misread; today's 51 is kept. Public profile also showed following 59 and total likes 231.",
@@ -824,8 +824,8 @@
     {
       "id": "7714415153508322582",
       "date": "2026-12-01",
-      "code": "Drill",
-      "name": "Drill in the workshop",
+      "code": "K-Workshop drill",
+      "name": "K-Workshop drill: TikTok process post (Alex's album), TONIGHT Tue 1 Dec 22:00",
       "shoe": "Workshop process (no finished shoe)",
       "fmt": "Video",
       "paid": false,
@@ -840,7 +840,7 @@
       "reach": null,
       "profileViews": null,
       "ret": null,
-      "note": "TikTok Studio read 2 Dec 2026 ~08:40 Asia/Jerusalem. Posted 1 Dec 22:00. Studio: most viewers stopped at 0:01 (exact 1/2/3/5s retention not read). Traffic: For You 99.3%. Reach not shown (data still processing). Shares/saves order assumed from the page header. Organic."
+      "note": "TikTok Studio read 2 Dec 2026 ~08:40 Asia/Jerusalem. Posted 1 Dec 22:00. Studio: most viewers stopped at 0:01 (exact 1/2/3/5s retention not read). Traffic: For You 99.3%. Reach not shown (data still processing). Shares/saves order assumed from the page header. Organic. This is the workshop drill post (Todoist 6j6JMXH2f3Qhr7f7, title 'K-Workshop drill: TikTok process post (Alex's album), TONIGHT Tue 1 Dec 22:00'), not K8. K8 remains unposted in the bank. Source: GMM 2 Dec 2026 08:39 Asia/Jerusalem."
     }
   ],
   "audience": {
