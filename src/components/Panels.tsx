@@ -21,6 +21,13 @@ function followsPer1k(post: Post): string {
   return (((post.follows ?? 0) / post.views) * 1000).toFixed(1)
 }
 
+function retCell(post: Post, index: number): string {
+  if (!post.ret) return 'no data'
+  const value = post.ret[index]
+  if (typeof value !== 'number') return '–'
+  return value + '%'
+}
+
 function statusTone(text: string): string {
   const lower = text.toLowerCase()
   if (lower.startsWith('behind')) return 'pill pill-warn'
@@ -77,10 +84,10 @@ function PostsPanel({ data, view }: { data: DashboardData; view: ViewModel }) {
       engRate(post),
       post.avgWatch === null ? 'no data' : post.avgWatch.toFixed(2) + 's',
       post.completion === null ? 'no data' : post.completion.toFixed(1) + '%',
-      post.ret ? (post.ret[holdIndex] ?? 'no data') + (post.ret[holdIndex] === undefined ? '' : '%') : 'no data',
-      post.ret ? `${post.ret[1]}%` : 'no data',
-      post.ret ? `${post.ret[2]}%` : 'no data',
-      post.ret ? `${post.ret[4]}%` : 'no data',
+      retCell(post, holdIndex),
+      retCell(post, 1),
+      retCell(post, 2),
+      retCell(post, 4),
       post.follows === null ? 'no data' : String(post.follows),
       followsPer1k(post),
       post.profileViews === null ? 'no data' : String(post.profileViews),
