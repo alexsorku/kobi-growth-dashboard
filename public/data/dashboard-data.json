@@ -4,9 +4,9 @@
     "brand": "Kobi Levi Design",
     "product": "Growth data dashboard",
     "timezone": "Asia/Jerusalem",
-    "dataThrough": "2026-12-02",
-    "dataThroughLabel": "2 Dec 2026",
-    "asOf": "2026-12-02",
+    "dataThrough": "2026-12-03",
+    "dataThroughLabel": "3 Dec 2026",
+    "asOf": "2026-12-03",
     "winStart": "2026-11-17",
     "winEnd": "2026-12-16",
     "longTermBy": "2027-03-16",
@@ -687,7 +687,7 @@
       "shoe": "Twisted Sneakers",
       "fmt": "Video",
       "paid": false,
-      "views": 61,
+      "views": 62,
       "likes": 5,
       "comments": 0,
       "shares": 2,
@@ -704,7 +704,7 @@
         36,
         27
       ],
-      "note": "7-day check, 2 Dec 2026 ~09:10 Asia/Jerusalem: TikTok Studio lifetime totals (~8 days live), filed by Kobi Platforms in Todoist 6j4wX8gr45vFCcH7. 61 views (unchanged vs Studio 1 Dec ~09:05), 5 likes, 0 comments, 2 shares, avg watch 5.54s, 8.2% watched full, 0 new followers. Saves not shown in the 1 Dec and 2 Dec Studio reads (2 saves remains the 30 Nov ~10:10-10:25 Studio figure). Top countries hidden (under 100 views). Reach 128 and the retention curve are from an earlier Studio read, not this 7-day check. Organic. Versus organic median 116 views (17 Nov window; Sketch-to-shoe uses pre-promote 125) and target 600+: 61 is below the median and well below target."
+      "note": "7-day check, 2 Dec 2026 ~09:10 Asia/Jerusalem: TikTok Studio lifetime totals (~8 days live), filed by Kobi Platforms in Todoist 6j4wX8gr45vFCcH7. 61 views (unchanged vs Studio 1 Dec ~09:05), 5 likes, 0 comments, 2 shares, avg watch 5.54s, 8.2% watched full, 0 new followers. Saves not shown in the 1 Dec and 2 Dec Studio reads (2 saves remains the 30 Nov ~10:10-10:25 Studio figure). Top countries hidden (under 100 views). Reach 128 and the retention curve are from an earlier Studio read, not this 7-day check. Organic. Versus organic median 116 views (17 Nov window; Sketch-to-shoe uses pre-promote 125) and target 600+: 61 is below the median and well below target. | views refreshed from Studio content list, 3 Dec 2026 ~08:35."
     },
     {
       "id": "7711268348696235286",
@@ -714,7 +714,7 @@
       "shoe": "Bird heels",
       "fmt": "Carousel",
       "paid": false,
-      "views": 101,
+      "views": 102,
       "likes": 20,
       "comments": 1,
       "shares": 1,
@@ -725,7 +725,7 @@
       "reach": 205,
       "profileViews": 3,
       "ret": null,
-      "note": "7-day check, 2 Dec 2026 ~09:10 Asia/Jerusalem: TikTok Studio lifetime totals (~6.5 days live), filed by Kobi Platforms in Todoist 6j585cX4wp8pH3xf. 101 views, 20 likes, 1 comment, 1 share, 4 saves, avg watch 3.46s, 14.2% watched full, 1 new follower. Traffic: For You 90.7%, Personal profile 3.8%, Direct messages 1.7%. Countries: Belarus 28.1%, United States 14.4%, Israel 13.6%, Ukraine 8.2%, Kazakhstan 7.4%, United Kingdom 4.9%. Reach 205 and profile views 3 are from an earlier Studio read (Alex screenshot, 28 Nov), not this 7-day check. Organic. Versus organic median 116 views and target 600+: 101 is a little below the median and well below target. This is the TikTok IG-repost (item 7711268348696235286), not Instagram Insights."
+      "note": "7-day check, 2 Dec 2026 ~09:10 Asia/Jerusalem: TikTok Studio lifetime totals (~6.5 days live), filed by Kobi Platforms in Todoist 6j585cX4wp8pH3xf. 101 views, 20 likes, 1 comment, 1 share, 4 saves, avg watch 3.46s, 14.2% watched full, 1 new follower. Traffic: For You 90.7%, Personal profile 3.8%, Direct messages 1.7%. Countries: Belarus 28.1%, United States 14.4%, Israel 13.6%, Ukraine 8.2%, Kazakhstan 7.4%, United Kingdom 4.9%. Reach 205 and profile views 3 are from an earlier Studio read (Alex screenshot, 28 Nov), not this 7-day check. Organic. Versus organic median 116 views and target 600+: 101 is a little below the median and well below target. This is the TikTok IG-repost (item 7711268348696235286), not Instagram Insights. | views refreshed from Studio content list, 3 Dec 2026 ~08:35."
     },
     {
       "id": "7712362138928467203",
@@ -735,7 +735,7 @@
       "shoe": "Mallard Duck",
       "fmt": "Video",
       "paid": false,
-      "views": 103,
+      "views": 107,
       "likes": 11,
       "comments": 1,
       "shares": 0,
@@ -751,7 +751,8 @@
         68,
         53,
         21
-      ]
+      ],
+      "note": " | views refreshed from Studio content list, 3 Dec 2026 ~08:35."
     },
     {
       "id": "7712076303955938582",
@@ -761,7 +762,7 @@
       "shoe": "Split Sneakers",
       "fmt": "Video",
       "paid": false,
-      "views": 106,
+      "views": 109,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -779,7 +780,8 @@
         36
       ],
       "unreliable": true,
-      "reliabilityNote": "Studio shows 2 viewers, so reach, audience and hook rate are flagged and left out of totals and averages."
+      "reliabilityNote": "Studio shows 2 viewers, so reach, audience and hook rate are flagged and left out of totals and averages.",
+      "note": " | views refreshed from Studio content list, 3 Dec 2026 ~08:35."
     },
     {
       "id": "7712141590059420950",
@@ -789,7 +791,7 @@
       "shoe": "Museum Germany pieces",
       "fmt": "Carousel",
       "paid": false,
-      "views": 107,
+      "views": 108,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -800,7 +802,7 @@
       "reach": null,
       "profileViews": null,
       "ret": null,
-      "note": "TikTok Studio recheck 30 Nov 2026 08:37 Israel time. Caption: 'My shoes on show at Museum Weißenfels in Germany…'. URL: https://www.tiktok.com/@kobilevidesign/photo/7712141590059420950. Like/comment/share/save counters were unlabelled. Retention still processing (ret left null). Total play time 8m35s. Traffic: For You 97.2%, Personal profile 2.8%. Reach not re-read (29 Nov 07:57 read was 1, still processing, and is not carried forward). Organic, paid false."
+      "note": "TikTok Studio recheck 30 Nov 2026 08:37 Israel time. Caption: 'My shoes on show at Museum Weißenfels in Germany…'. URL: https://www.tiktok.com/@kobilevidesign/photo/7712141590059420950. Like/comment/share/save counters were unlabelled. Retention still processing (ret left null). Total play time 8m35s. Traffic: For You 97.2%, Personal profile 2.8%. Reach not re-read (29 Nov 07:57 read was 1, still processing, and is not carried forward). Organic, paid false. | views refreshed from Studio content list, 3 Dec 2026 ~08:35."
     },
     {
       "id": "7713208845983583510",
@@ -810,7 +812,7 @@
       "shoe": "Studio process (no single model)",
       "fmt": "Video",
       "paid": false,
-      "views": 101,
+      "views": 102,
       "likes": 1,
       "comments": 0,
       "shares": 0,
@@ -821,7 +823,7 @@
       "reach": null,
       "profileViews": null,
       "ret": null,
-      "note": "TikTok Studio recheck 30 Nov 2026 08:37 Israel time. Calendar name: Listen to the bench. Caption: 'Turn the sound on Every sound here ends with a shoe #MadeByKobi'. URL: https://www.tiktok.com/@kobilevidesign/video/7713208845983583510. Shoe from the posting calendar: Studio process (no single model). Like/comment/share/save counters were unlabelled. Retention: 'most viewers stopped at 0:02'; 1/2/3/5s % not read (ret left null). Total play time 6m29s. Traffic: For You 98.6%, Personal profile 1.4%. Reach and profile views not read. Organic, paid false. | Recheck 1 Dec 2026 ~08:40: 101 views, avg watch 2.81s, watched full 4.1%, 0 new followers; most viewers stopped at 0:02; retention % still not shown."
+      "note": "TikTok Studio recheck 30 Nov 2026 08:37 Israel time. Calendar name: Listen to the bench. Caption: 'Turn the sound on Every sound here ends with a shoe #MadeByKobi'. URL: https://www.tiktok.com/@kobilevidesign/video/7713208845983583510. Shoe from the posting calendar: Studio process (no single model). Like/comment/share/save counters were unlabelled. Retention: 'most viewers stopped at 0:02'; 1/2/3/5s % not read (ret left null). Total play time 6m29s. Traffic: For You 98.6%, Personal profile 1.4%. Reach and profile views not read. Organic, paid false. | Recheck 1 Dec 2026 ~08:40: 101 views, avg watch 2.81s, watched full 4.1%, 0 new followers; most viewers stopped at 0:02; retention % still not shown. | views refreshed from Studio content list, 3 Dec 2026 ~08:35."
     },
     {
       "id": "7714415153508322582",
@@ -831,18 +833,39 @@
       "shoe": "Workshop process (no finished shoe)",
       "fmt": "Video",
       "paid": false,
-      "views": 116,
+      "views": 121,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
-      "avgWatch": 4.53,
-      "completion": 21,
+      "avgWatch": 4.47,
+      "completion": 20.3,
       "follows": 0,
       "reach": null,
       "profileViews": null,
       "ret": null,
-      "note": "TikTok Studio read 2 Dec 2026 ~08:40 Asia/Jerusalem. Posted 1 Dec 22:00. Studio: most viewers stopped at 0:01 (exact 1/2/3/5s retention not read). Traffic: For You 99.3%. Reach not shown (data still processing). Shares/saves order assumed from the page header. Organic. This is the workshop drill post (Todoist 6j6JMXH2f3Qhr7f7, title 'K-Workshop drill: TikTok process post (Alex's album), TONIGHT Tue 1 Dec 22:00'), not K8. K8 remains unposted in the bank. Source: GMM 2 Dec 2026 08:39 Asia/Jerusalem. Filed as the 24h check on 2 Dec 2026 (GMM: the 08:40 Studio read can count). Todoist 24h check 6j6X4F6Fv7J4gP5f."
+      "note": "TikTok Studio read 2 Dec 2026 ~08:40 Asia/Jerusalem. Posted 1 Dec 22:00. Studio: most viewers stopped at 0:01 (exact 1/2/3/5s retention not read). Traffic: For You 99.3%. Reach not shown (data still processing). Shares/saves order assumed from the page header. Organic. This is the workshop drill post (Todoist 6j6JMXH2f3Qhr7f7, title 'K-Workshop drill: TikTok process post (Alex's album), TONIGHT Tue 1 Dec 22:00'), not K8. K8 remains unposted in the bank. Source: GMM 2 Dec 2026 08:39 Asia/Jerusalem. Filed as the 24h check on 2 Dec 2026 (GMM: the 08:40 Studio read can count). Todoist 24h check 6j6X4F6Fv7J4gP5f. | Updated TikTok Studio, read 3 Dec 2026 ~08:35 Asia/Jerusalem: 121 views, avg watch 4.47s, 20.3% watched full video, 0 new followers, For You 97.9%; 'most viewers stopped at 0:01'. 3s retention not shown as a number."
+    },
+    {
+      "id": "7712835829231635734",
+      "date": "2026-12-02",
+      "code": "K-Hint born this way",
+      "name": "Hint: she was born this way (TikTok, 2 Dec 22:00)",
+      "shoe": "Not confirmed",
+      "fmt": "Video",
+      "paid": false,
+      "views": 139,
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avgWatch": 5.44,
+      "completion": 9.9,
+      "follows": 1,
+      "reach": null,
+      "profileViews": null,
+      "ret": null,
+      "note": "Posted 2 Dec 2026 22:00 (scheduled post, Studio content list). TikTok Studio, read 3 Dec 2026 ~08:35 Asia/Jerusalem: 139 views, 6 likes, avg watch 5.44s, 9.9% watched full video, 1 new follower, For You 98.8%; most viewers stopped at 0:02. Organic. Test/format tag not confirmed. Retention 1/2/3/5s not shown as numbers."
     }
   ],
   "audience": {
@@ -2312,6 +2335,11 @@
         "date": "2026-12-02",
         "v": 81,
         "note": "TikTok Studio analytics, all-time followers, read 2 Dec 2026 ~08:40 Asia/Jerusalem. Studio 7-day net +24. Paid vs organic split unconfirmed until the next Promote read (6 Dec)."
+      },
+      {
+        "date": "2026-12-03",
+        "v": 102,
+        "note": "TikTok Studio analytics overview, all-time followers 102, 7-day net +39, read 3 Dec 2026 ~08:35 Asia/Jerusalem. Jump from 64 (1 Dec) is not explained by Promote reads (next Promote read 6 Dec); paid vs organic split unconfirmed. Traffic 7d: For You 84%, profile 9.2%, Following 6.3%, Search 0.4%."
       }
     ],
     "linkedinFollowers": [
@@ -2378,6 +2406,11 @@
         "date": "2026-12-02",
         "v": 0,
         "note": "KPI tracker Inquiries tab, header only, read 2 Dec 2026. GA4 unavailable this run: the box browser's Google account has no access to the property and there is no GA connector, so generate_lead and shop funnel counts were not read."
+      },
+      {
+        "date": "2026-12-03",
+        "v": 0,
+        "note": "KPI tracker 'Inquiry Log (ongoing)' tab, header only, read 3 Dec 2026. GA4 generate_lead and shop funnel not read: no GA4 connector and no browser access this run."
       }
     ]
   },
