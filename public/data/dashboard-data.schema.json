@@ -179,7 +179,7 @@
         "profileViews": { "type": ["number", "null"] },
         "ret": {
           "type": ["array", "null"],
-          "items": { "type": "number" },
+          "items": { "type": ["number", "null"] },
           "description": "Percent still watching at each meta.retentionSeconds point, or null when Studio showed no curve."
         },
         "unreliable": { "type": "boolean" },
