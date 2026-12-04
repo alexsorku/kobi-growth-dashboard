@@ -28,6 +28,11 @@ function retCell(post: Post, index: number): string {
   return value + '%'
 }
 
+function numCell(value: number | null | undefined, format: (n: number) => string = String): string {
+  if (typeof value !== 'number') return '–'
+  return format(value)
+}
+
 function statusTone(text: string): string {
   const lower = text.toLowerCase()
   if (lower.startsWith('behind')) return 'pill pill-warn'
@@ -75,23 +80,23 @@ function PostsPanel({ data, view }: { data: DashboardData; view: ViewModel }) {
       post.shoe,
       post.fmt,
       <span className={post.paid ? 'badge paid' : 'badge organic'} key="type">{typeWord(post)}</span>,
-      formatInt(post.views),
-      post.reach === null ? 'no data' : formatInt(post.reach),
-      String(post.likes),
-      String(post.comments),
-      String(post.shares),
-      String(post.saves),
+      numCell(post.views, formatInt),
+      numCell(post.reach, formatInt),
+      numCell(post.likes),
+      numCell(post.comments),
+      numCell(post.shares),
+      numCell(post.saves),
       engRate(post),
-      post.avgWatch === null ? 'no data' : post.avgWatch.toFixed(2) + 's',
-      post.completion === null ? 'no data' : post.completion.toFixed(1) + '%',
+      numCell(post.avgWatch, (n) => n.toFixed(2) + 's'),
+      numCell(post.completion, (n) => n.toFixed(1) + '%'),
       retCell(post, holdIndex),
       retCell(post, 0),
       retCell(post, 1),
       retCell(post, 2),
       retCell(post, 4),
-      post.follows === null ? 'no data' : String(post.follows),
+      numCell(post.follows),
       followsPer1k(post),
-      post.profileViews === null ? 'no data' : String(post.profileViews),
+      numCell(post.profileViews),
       post.reliabilityNote ?? '',
     ] as ReactNode[],
   }))
