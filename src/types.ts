@@ -22,7 +22,7 @@ export interface Post {
   follows: number | null
   reach: number | null
   profileViews: number | null
-  ret: number[] | null
+  ret: (number | null)[] | null
   unreliable?: boolean
   reliabilityNote?: string
 }

@@ -135,7 +135,7 @@ function HoldChart({ rows }: { rows: HoldPoint[] }) {
                   <TipBox
                     title={`${row.dateLabel} · ${row.name}`}
                     lines={[
-                      row.hold === null ? '3s hold: no curve' : `3s hold ${row.hold}%`,
+                      ...(row.curve ?? [row.hold === null ? '3s hold: no curve' : `3s hold ${row.hold}%`]),
                       row.completion === null ? 'Completion: no figure' : `Completion ${row.completion}%`,
                       row.unreliable ? 'Unreliable sample, left out of the hook average' : 'TikTok Studio',
                     ]}

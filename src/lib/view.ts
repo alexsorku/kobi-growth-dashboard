@@ -88,6 +88,7 @@ export interface HoldPoint {
   hold: number | null
   completion: number | null
   unreliable: boolean
+  curve: string[] | null
 }
 
 export interface GPoint {
@@ -521,6 +522,12 @@ export function buildView(data: DashboardData, filters: Filters): ViewModel {
       hold: post.ret && holdIndex >= 0 ? (post.ret[holdIndex] ?? null) : null,
       completion: post.completion,
       unreliable: Boolean(post.unreliable),
+      curve: post.ret
+        ? data.meta.retentionSeconds.map((second, index) => {
+            const value = post.ret?.[index]
+            return typeof value === 'number' ? `${second}s ${value}%` : `${second}s –`
+          })
+        : null,
     }))
 
   const mix = audienceMix(posts, data.audience, data.meta.ageBands)

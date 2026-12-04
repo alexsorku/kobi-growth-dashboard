@@ -85,6 +85,7 @@ function PostsPanel({ data, view }: { data: DashboardData; view: ViewModel }) {
       post.avgWatch === null ? 'no data' : post.avgWatch.toFixed(2) + 's',
       post.completion === null ? 'no data' : post.completion.toFixed(1) + '%',
       retCell(post, holdIndex),
+      retCell(post, 0),
       retCell(post, 1),
       retCell(post, 2),
       retCell(post, 4),
@@ -97,7 +98,7 @@ function PostsPanel({ data, view }: { data: DashboardData; view: ViewModel }) {
   rows.push({
     id: 'total',
     className: 'row-total',
-    cells: ['', 'Total', `${totals.n} posts`, '', '', '', formatInt(totals.views), '', '', '', '', '', totals.engRate === null ? 'no data' : totals.engRate.toFixed(1) + '%', totals.avgWatch === null ? 'no data' : totals.avgWatch.toFixed(2) + 's', totals.completion === null ? 'no data' : totals.completion.toFixed(1) + '%', totals.hook === null ? 'no data' : totals.hook.toFixed(1) + '%', '', '', '', String(totals.follows), totals.followsPer1k === null ? 'no data' : totals.followsPer1k.toFixed(1), '', ''],
+    cells: ['', 'Total', `${totals.n} posts`, '', '', '', formatInt(totals.views), '', '', '', '', '', totals.engRate === null ? 'no data' : totals.engRate.toFixed(1) + '%', totals.avgWatch === null ? 'no data' : totals.avgWatch.toFixed(2) + 's', totals.completion === null ? 'no data' : totals.completion.toFixed(1) + '%', totals.hook === null ? 'no data' : totals.hook.toFixed(1) + '%', '', '', '', '', String(totals.follows), totals.followsPer1k === null ? 'no data' : totals.followsPer1k.toFixed(1), '', ''],
   })
   return (
     <div className="panel">
@@ -116,8 +117,8 @@ function PostsPanel({ data, view }: { data: DashboardData; view: ViewModel }) {
         <p>Reach above 1,000 is rounded by Studio. Profile views exist only for the Bird post. A blank reliability note means the row was not flagged.</p>
       </div>
       <DataTable
-        columns={['Date', 'Code', 'Post', 'Shoe', 'Format', 'Type', 'Views', 'Reach', 'Likes', 'Comments', 'Shares', 'Saves', 'Eng.', 'Avg watch', 'Completion', '3s', '1s', '2s', '5s', 'Follows', '/1k', 'Profile views', 'Flag']}
-        numeric={[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]}
+        columns={['Date', 'Code', 'Post', 'Shoe', 'Format', 'Type', 'Views', 'Reach', 'Likes', 'Comments', 'Shares', 'Saves', 'Eng.', 'Avg watch', 'Completion', '3s', '0s', '1s', '2s', '5s', 'Follows', '/1k', 'Profile views', 'Flag']}
+        numeric={[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]}
         rows={rows}
       />
     </div>
