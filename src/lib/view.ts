@@ -163,12 +163,16 @@ export interface ViewModel {
   gscRanks: Record<string, { queries: RankRow[]; pages: RankRow[]; countries: RankRow[]; devices: RankRow[] }>
 }
 
+function text(value: string | null | undefined): string {
+  return value ?? ''
+}
+
 function matches(post: Post, from: string, to: string, kind: Kind, format: FormatName, shoe: string): boolean {
   if (post.date < from || post.date > to) return false
   if (kind === 'Organic' && post.paid) return false
   if (kind === 'Paid' && !post.paid) return false
   if (format !== 'All formats' && post.fmt !== format) return false
-  if (shoe !== ALL_SHOES && post.shoe !== shoe) return false
+  if (shoe !== ALL_SHOES && text(post.shoe) !== shoe) return false
   return true
 }
 
@@ -499,11 +503,11 @@ export function buildView(data: DashboardData, filters: Filters): ViewModel {
   }
 
   const viewsKind: Kind = filters.kind === 'Paid' ? 'Paid' : 'All'
-  const viewPosts = select(viewsKind, bounds.from, bounds.to).slice().sort((a, b) => (a.date === b.date ? a.code.localeCompare(b.code) : a.date < b.date ? -1 : 1))
+  const viewPosts = select(viewsKind, bounds.from, bounds.to).slice().sort((a, b) => (a.date === b.date ? text(a.code).localeCompare(text(b.code)) : a.date < b.date ? -1 : 1))
   const views: ViewsPoint[] = viewPosts.map((post) => ({
-    label: post.unreliable ? post.code + '*' : post.code,
-    name: post.name,
-    shoe: post.shoe,
+    label: post.unreliable ? text(post.code) + '*' : text(post.code),
+    name: text(post.name),
+    shoe: text(post.shoe) || 'Unassigned',
     dateLabel: formatDay(post.date),
     organic: post.paid ? 0 : post.views,
     paid: post.paid ? post.views : 0,
@@ -514,10 +518,10 @@ export function buildView(data: DashboardData, filters: Filters): ViewModel {
   const hold: HoldPoint[] = posts
     .filter((post) => post.ret !== null || post.completion !== null)
     .slice()
-    .sort((a, b) => (a.date === b.date ? a.code.localeCompare(b.code) : a.date < b.date ? -1 : 1))
+    .sort((a, b) => (a.date === b.date ? text(a.code).localeCompare(text(b.code)) : a.date < b.date ? -1 : 1))
     .map((post) => ({
-      label: post.unreliable ? post.code + '*' : post.code,
-      name: post.name,
+      label: post.unreliable ? text(post.code) + '*' : text(post.code),
+      name: text(post.name),
       dateLabel: formatDay(post.date),
       hold: post.ret && holdIndex >= 0 ? (post.ret[holdIndex] ?? null) : null,
       completion: post.completion,
@@ -583,7 +587,7 @@ export function buildView(data: DashboardData, filters: Filters): ViewModel {
     .map((item) => `${formatDay(item.date)} ${item.post_id}: ${item.variable_changed}. ${item.verdict ? item.verdict : 'Not scored yet'}. ${item.compare_label ?? 'Scored against the process-opener median.'}`)
     .join(' ')
 
-  const shoes = [ALL_SHOES, ...Array.from(new Set(data.posts.map((post) => post.shoe))).sort((a, b) => a.localeCompare(b))]
+  const shoes = [ALL_SHOES, ...Array.from(new Set(data.posts.map((post) => text(post.shoe)))).sort((a, b) => a.localeCompare(b))]
   const rangeNote =
     filters.rangeKey === 'KPI window'
       ? `KPI window is ${formatDay(data.meta.winStart)} to ${formatDay(data.meta.winEnd)}. Readings run through ${formatDay(bounds.to)}.`
@@ -667,7 +671,7 @@ export function buildView(data: DashboardData, filters: Filters): ViewModel {
       source: `${baseline.source} ${data.sources.tests}`,
     },
     linkedinBars: liShown.map((post) => ({
-      label: post.title,
+      label: text(post.title),
       value: post.impressions ?? 0,
       display: post.impressions === null ? 'no data yet' : formatInt(post.impressions),
       title: post.metricsNote,

@@ -76,7 +76,7 @@ function Dashboard({ data }: { data: DashboardData }) {
         <div className="side-section">
           <h2>Shoe</h2>
           <select value={filters.shoe} onChange={(event) => setFilters({ ...filters, shoe: event.target.value })}>
-            {view.shoes.map((shoe) => <option key={shoe}>{shoe}</option>)}
+            {view.shoes.map((shoe) => <option key={shoe || 'unassigned'} value={shoe}>{shoe || 'Unassigned'}</option>)}
           </select>
           <p className="side-note">Archive posts with an unknown format stay under All formats.</p>
         </div>

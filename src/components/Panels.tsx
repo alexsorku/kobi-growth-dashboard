@@ -77,7 +77,7 @@ function PostsPanel({ data, view }: { data: DashboardData; view: ViewModel }) {
       formatDay(post.date),
       post.code,
       post.name,
-      post.shoe,
+      post.shoe || 'Unassigned',
       post.fmt,
       <span className={post.paid ? 'badge paid' : 'badge organic'} key="type">{typeWord(post)}</span>,
       numCell(post.views, formatInt),
@@ -178,10 +178,10 @@ function BenchmarkPanel({ data }: { data: DashboardData }) {
       if (sort === 'Account') return null
       return row.medianPct
     }
-    if (sort === 'Account') return a.account.localeCompare(b.account)
+    if (sort === 'Account') return (a.account ?? '').localeCompare(b.account ?? '')
     const left = value(a)
     const right = value(b)
-    if (left === null && right === null) return a.account.localeCompare(b.account)
+    if (left === null && right === null) return (a.account ?? '').localeCompare(b.account ?? '')
     if (left === null) return 1
     if (right === null) return -1
     return right - left
