@@ -4,9 +4,9 @@
   "brand": "Kobi Levi Design",
   "product": "Growth data dashboard",
   "timezone": "Asia/Jerusalem",
-  "dataThrough": "2026-12-10",
-  "dataThroughLabel": "10 Dec 2026",
-  "asOf": "2026-12-10",
+  "dataThrough": "2026-12-11",
+  "dataThroughLabel": "11 Dec 2026",
+  "asOf": "2026-12-11",
   "winStart": "2026-11-17",
   "winEnd": "2026-12-16",
   "longTermBy": "2027-03-16",
@@ -58,10 +58,10 @@
    "tests.baseline": "TEST_BASELINE",
    "weekly": "WEEKLY"
   },
-  "lastUpdated": "2026-12-10 08:55 Asia/Jerusalem"
+  "lastUpdated": "2026-12-11 08:39 Asia/Jerusalem"
  },
  "sources": {
-  "dataThrough": "TikTok Studio and public profile recheck 30 Nov 2026 08:37 (Asia/Jerusalem); TikTok Promote figures from Kobi Platforms/GMM, TikTok app on Alex's phone, 30 Nov 2026 16:16; GTM-PMC9R58 Version 49 published 30 Nov 2026 16:01; Search Console final to 28 Nov 2026; R3 and R-Bird 7-day checks: TikTok Studio, 2 Dec 2026 ~09:10 Asia/Jerusalem (Kobi Platforms Todoist comments); K-Workshop drill 24h check: TikTok Studio, 2 Dec 2026 ~08:40 Asia/Jerusalem; TikTok Studio pass (K9 12h, drill re-read, account Last 7 days / actually 25 Nov–1 Dec, followers 105): Kobi Platforms, 3 Dec 2026 10:36–10:40 Asia/Jerusalem, screenshots in /workspace/kobi_tracking/studio_pass_3dec/. An earlier same-day Studio list/overview read at ~08:35 (followers 102; K9 139 views) is superseded for those fields by the 10:36–10:40 pass. | 4 Dec 2026 daily pull: TikTok Studio ~08:25–08:45 Asia/Jerusalem (K10 These heels fly 7713210295409495299; account followers 105, 7-day views 1.7K −38.6%, profile views 7 −84.8%). Platforms 7-day/24h lifetime reads, TikTok Studio ~09:10 Asia/Jerusalem: Mallard 3 Dec ~09:10 (Todoist 6j5Mc5GF79H6xG7f); K9 24h and K4 Angle-is-impossible 4 Dec ~09:10 (Todoist 6j6pWwQjfc4pHfC7, 6j5f5C2pPMCm75rf). Search Console sc-domain:kobilevidesign.com, query_search_analytics dataState=all, 4 Dec 2026 ~09:15 Asia/Jerusalem: 1 Dec 10 clicks / 463 impressions (updated from earlier partial 9/360); 2 Dec 16/464 (incomplete); 3 Dec 6/316, avg position 4.92 (incomplete). Kickoff daily pull had cited 3 Dec as 6 clicks, 288 impressions, avg position 4.8 (earlier partial); this file uses the later GSC read. firstIncompleteDate 2026-12-02. | 7 Dec 2026 daily pull ~08:30 Asia/Jerusalem: TikTok Studio (Blossom 7714415690886712598, No filter and K10 re-reads, followers 105); GSC 4–5 Dec; GA4 27 Nov–6 Dec. LinkedIn and Promote: Kobi Platforms, 6 Dec ~15:33 (LinkedIn) and ~19:51–20:05 (Studio Promote final). Organic median of unpaid window posts with a view count, including Sketch-to-shoe's organic 125 and excluding F1 and the removed 4 Dec Gum heels post, is 120 across 17 posts (was 121 across 16 before Blossom). | 8 Dec 2026 daily pull ~08:35–08:45 Asia/Jerusalem: TikTok Studio (K13 'Not AI' 7713234520329178390 posted 7 Dec 22:00: 148 views, 5 likes, 1 comment, 1 share, 0 saves, avg watch 4.36s, 16.1% watched full, 0 new followers; retention 1s 84%, 2s 63%, 3s 50%, 5s 29%; followers 105). Blossom content-list views 121. GSC sc-domain:kobilevidesign.com dataState=all, 8 Dec 2026: 6 Dec 14 clicks / 449 impressions (now complete); 7 Dec 11 clicks / 341 impressions is firstIncompleteDate and is not stored. GA4 377112761, 27 Nov–7 Dec: generate_lead 3 (all 29 Nov); 0 real purchases. LinkedIn: KPI tracker LinkedIn Posts tab and /workspace/kobi_tracking/kpi_7dec/linkedin_read.txt, Platforms 7 Dec ~10:20; Shoe Stories 24h screenshots 7 Dec 15:17. Organic median of unpaid window posts, including K13 and Sketch-to-shoe organic 125, excluding F1 and removed Gum heels: 121 across 18 posts. | 9 Dec 2026 daily pull ~08:33–08:45 Asia/Jerusalem: TikTok Studio (NTS3 Banana 7714411710676765974 posted 8 Dec 22:00: 132 views, 3 likes, 0 comments, 4 shares, 0 saves, avg watch 4.59s, 10.6% watched full, 1 new follower; retention 1s 90%, 2s 79%, 3s 65%, 5s 29%; K13, Blossom and No filter re-reads; followers 106). Toucan carousel scheduled 9 Dec 22:00 (not live yet). GSC sc-domain:kobilevidesign.com dataState=all, 9 Dec 2026: 7 Dec 13 clicks / 439 impressions (now complete); 8 Dec 5 clicks / 328 impressions is firstIncompleteDate and is not stored. GA4 377112761, 27 Nov–8 Dec: generate_lead 3 (all 29 Nov); 0 real purchases. LinkedIn L2: post analytics screenshot 8 Dec 22:41 (127 impressions). go.kobilevidesign.com CNAME: NXDOMAIN (dns.google, 9 Dec, SOA serial 2026020905). Organic median of unpaid window posts, including NTS3 and K13 and Sketch-to-shoe organic 125, excluding F1 and removed Gum heels: 122 across 19 posts.",
+  "dataThrough": "TikTok Studio and public profile recheck 30 Nov 2026 08:37 (Asia/Jerusalem); TikTok Promote figures from Kobi Platforms/GMM, TikTok app on Alex's phone, 30 Nov 2026 16:16; GTM-PMC9R58 Version 49 published 30 Nov 2026 16:01; Search Console final to 28 Nov 2026; R3 and R-Bird 7-day checks: TikTok Studio, 2 Dec 2026 ~09:10 Asia/Jerusalem (Kobi Platforms Todoist comments); K-Workshop drill 24h check: TikTok Studio, 2 Dec 2026 ~08:40 Asia/Jerusalem; TikTok Studio pass (K9 12h, drill re-read, account Last 7 days / actually 25 Nov–1 Dec, followers 105): Kobi Platforms, 3 Dec 2026 10:36–10:40 Asia/Jerusalem, screenshots in /workspace/kobi_tracking/studio_pass_3dec/. An earlier same-day Studio list/overview read at ~08:35 (followers 102; K9 139 views) is superseded for those fields by the 10:36–10:40 pass. | 4 Dec 2026 daily pull: TikTok Studio ~08:25–08:45 Asia/Jerusalem (K10 These heels fly 7713210295409495299; account followers 105, 7-day views 1.7K −38.6%, profile views 7 −84.8%). Platforms 7-day/24h lifetime reads, TikTok Studio ~09:10 Asia/Jerusalem: Mallard 3 Dec ~09:10 (Todoist 6j5Mc5GF79H6xG7f); K9 24h and K4 Angle-is-impossible 4 Dec ~09:10 (Todoist 6j6pWwQjfc4pHfC7, 6j5f5C2pPMCm75rf). Search Console sc-domain:kobilevidesign.com, query_search_analytics dataState=all, 4 Dec 2026 ~09:15 Asia/Jerusalem: 1 Dec 10 clicks / 463 impressions (updated from earlier partial 9/360); 2 Dec 16/464 (incomplete); 3 Dec 6/316, avg position 4.92 (incomplete). Kickoff daily pull had cited 3 Dec as 6 clicks, 288 impressions, avg position 4.8 (earlier partial); this file uses the later GSC read. firstIncompleteDate 2026-12-02. | 7 Dec 2026 daily pull ~08:30 Asia/Jerusalem: TikTok Studio (Blossom 7714415690886712598, No filter and K10 re-reads, followers 105); GSC 4–5 Dec; GA4 27 Nov–6 Dec. LinkedIn and Promote: Kobi Platforms, 6 Dec ~15:33 (LinkedIn) and ~19:51–20:05 (Studio Promote final). Organic median of unpaid window posts with a view count, including Sketch-to-shoe's organic 125 and excluding F1 and the removed 4 Dec Gum heels post, is 120 across 17 posts (was 121 across 16 before Blossom). | 8 Dec 2026 daily pull ~08:35–08:45 Asia/Jerusalem: TikTok Studio (K13 'Not AI' 7713234520329178390 posted 7 Dec 22:00: 148 views, 5 likes, 1 comment, 1 share, 0 saves, avg watch 4.36s, 16.1% watched full, 0 new followers; retention 1s 84%, 2s 63%, 3s 50%, 5s 29%; followers 105). Blossom content-list views 121. GSC sc-domain:kobilevidesign.com dataState=all, 8 Dec 2026: 6 Dec 14 clicks / 449 impressions (now complete); 7 Dec 11 clicks / 341 impressions is firstIncompleteDate and is not stored. GA4 377112761, 27 Nov–7 Dec: generate_lead 3 (all 29 Nov); 0 real purchases. LinkedIn: KPI tracker LinkedIn Posts tab and /workspace/kobi_tracking/kpi_7dec/linkedin_read.txt, Platforms 7 Dec ~10:20; Shoe Stories 24h screenshots 7 Dec 15:17. Organic median of unpaid window posts, including K13 and Sketch-to-shoe organic 125, excluding F1 and removed Gum heels: 121 across 18 posts. | 9 Dec 2026 daily pull ~08:33–08:45 Asia/Jerusalem: TikTok Studio (NTS3 Banana 7714411710676765974 posted 8 Dec 22:00: 132 views, 3 likes, 0 comments, 4 shares, 0 saves, avg watch 4.59s, 10.6% watched full, 1 new follower; retention 1s 90%, 2s 79%, 3s 65%, 5s 29%; K13, Blossom and No filter re-reads; followers 106). Toucan carousel scheduled 9 Dec 22:00 (not live yet). GSC sc-domain:kobilevidesign.com dataState=all, 9 Dec 2026: 7 Dec 13 clicks / 439 impressions (now complete); 8 Dec 5 clicks / 328 impressions is firstIncompleteDate and is not stored. GA4 377112761, 27 Nov–8 Dec: generate_lead 3 (all 29 Nov); 0 real purchases. LinkedIn L2: post analytics screenshot 8 Dec 22:41 (127 impressions). go.kobilevidesign.com CNAME: NXDOMAIN (dns.google, 9 Dec, SOA serial 2026020905). Organic median of unpaid window posts, including NTS3 and K13 and Sketch-to-shoe organic 125, excluding F1 and removed Gum heels: 122 across 19 posts. | 11 Dec 2026: TikTok Studio daily routine read (Kobi Data Analyst, read-only, no files saved): K16 Sneaker front / party back 7714415879785745666 (posted 10 Dec 22:00) 135 views, avg watch 3.79s, 5.2% full, 0 follows, retention 71/43/33/26% at 1/2/3/5s; K15 Toucan 158 views, 9.8% full, 0 follows; NTS3 Banana 143 views, 64% 3s hold, 11.1% full, 1 follow; K13 72h 151 views, 50% 3s hold, 15.9% full, 0 follows, verdict INCONCLUSIVE; followers 106. Kobi Platforms nightly Studio screenshots: posts lists 9 Dec ~22:37 and 10 Dec ~22:27–22:28 (views refreshed for older window posts), K10 overview 10 Dec ~22:28, K9 overview 9 Dec ~22:37, drill overview 8 Dec ~22:39. GSC sc-domain:kobilevidesign.com dataState=all, read 11 Dec ~08:40: 8 Dec 13 clicks / 443 impressions; 9 Dec 9 / 501 (both complete); 10 Dec 25 / 583 is firstIncompleteDate and is not stored. GA4 377112761, read 11 Dec ~08:40: generate_lead 3 (all 29 Nov); 0 real purchases; 9 Dec 71 sessions remains unexplained. go.kobilevidesign.com: NXDOMAIN (dns.google, 11 Dec, SOA serial 2026020905). LinkedIn kept as stored: 4 of 7 posts, 659 followers (7 Dec). A Platforms LinkedIn profile screenshot from 9 Dec ~09:02 (/workspace/kobi_tracking/2026-12-09_schedule/linkedin_profile_followers.png) shows 660 followers; not entered, pending confirmation. Organic median of unpaid window posts, including K16 and Sketch-to-shoe organic 125, excluding F1 and removed Gum heels: 125 across 21 posts. weeklyMetrics replaced with the Week 4 Thursday metrics (due 10 Dec, compiled 11 Dec).",
   "posts": "TikTok Studio per-post analytics, /workspace/kobi-tiktok-analytics/posts_2026-11-28.csv, read 28 Nov 2026. Reach above 1,000 is rounded by Studio. Format and shoe: posting calendar / earlier Page data (28 Nov). Profile views: only the Bird post (Alex's Studio screenshot, 28 Nov). Paid: F1 (20 Nov carousel) was a paid boost; the 9 Sep 2025 \"You Never Had Heels\" posts are ads. K6 (7713208845983583510, Listen to the bench) and K12 (7712141590059420950, museum carousel) rechecked in TikTok Studio 30 Nov 2026 08:37 Israel time by opening the post URLs directly; both are organic (paid false). Like/comment/share/save counters were unlabelled on both posts. For the organic median of posts published 17 Nov 2026 onward, Sketch-to-shoe (7710614763914398998) uses its pre-promote organic 125 views (28 Nov Studio read), not the 261 total read in Studio on 30 Nov ~08:40, which may include Promote delivery. K7 Stretch Twist carousel: MISSED 1 Dec 19:00 (session didn't happen); rescheduled to Fri 1 Jan 2027 22:00 Israel time. Source: GMM relaying Alex, 2 Dec. Todoist 6j37FXXg8jqwpP2f due date is 1 Jan 2027 22:00, which matches. S4 'This or that' story did NOT go out on 1 Dec (source: GMM relaying Alex, 2 Dec). 7-day checks for R3 (7711782273040895235) and R-Bird (7711268348696235286): TikTok Studio lifetime totals, 2 Dec 2026 ~09:10 Asia/Jerusalem, filed by Kobi Platforms in Todoist comments (6j4wX8gr45vFCcH7, 6j585cX4wp8pH3xf). The TikTok for Business identity APIs confirmed both posts still live at 2 Dec 09:16 Asia/Jerusalem but do not return organic view or watch metrics. | K9 Lady Gaga (7712835829231635734, organic, live 2 Dec 2026 22:00) 12h lifetime and drill (7714415153508322582) re-read: Kobi Platforms, TikTok Studio, 3 Dec 2026 10:36–10:40 Asia/Jerusalem. K9: 142 views, 6 likes, 0 comments/shares/saves, play time 14m46s, avg watch 5.37s, 9.7% watched full, 1 new follower. Retention (0:12): 0:00 100%, 0:01 83%, 0:02 60%, 0:03 46% (3s hold), 0:04 38%; 0:05 not read. Most stopped at 0:02. Views by hour ~38 at 1h, ~87 at 3h, ~0 after 4h. Traffic: For You 98.2%, Personal profile 1.2%, Other 0.6%, Following 0.1%. Viewers tab only 3 viewers (unreliable): Israel 57.5%, F74/M25. Drill: 121 views, 1 like, 0 comments/shares/saves, play time 11m03s, avg 4.46s, 20.1% full, 0 follows. Retention (0:08): 0:00 100%, 0:02 63%, 0:03 54% (3s hold), 0:04 44%; 0:01 and 0:05 not read. Most stopped at 0:02. Traffic: For You 97.3%, Personal profile 2.0%, Other 0.7%. Week 3 posts-list lifetime (same pass): 27 Nov K4 109/1, 28 Nov K12 108/1, 29 Nov K6 102/1, drill 121/1, K9 142/6. Sketch-to-shoe (7710614763914398998) all-time 779 views (organic + paid Promote) and 40 new followers in the Last 7 days Content tab (25 Nov–1 Dec window); organic baseline in posts[].views stays 125. Mallard Duck 7-day per-post analytics were not read in this pass (due tonight, 3 Dec 22:00). | Mallard 7-day (lifetime ~6.5 days, not a true 7-day snapshot): Kobi Platforms, TikTok Studio, 3 Dec 2026 ~09:10 Asia/Jerusalem, Todoist 6j5Mc5GF79H6xG7f. K9 24h (lifetime ~35h, not a true 24h snapshot) and K4 Angle-is-impossible 7-day (lifetime ~6.5 days): Kobi Platforms, TikTok Studio, 4 Dec 2026 ~09:10 Asia/Jerusalem, Todoist 6j6pWwQjfc4pHfC7 and 6j5f5C2pPMCm75rf. Neither of those three passes re-read a 1/2/3/5s retention curve. K10 These heels fly (7713210295409495299, organic, live 3 Dec 22:00): daily pull, TikTok Studio, 4 Dec 2026 ~08:25–08:45 Asia/Jerusalem. Platforms later at ~09:10 noted the post was still processing (109 views, 11.6% full); filed totals are the 08:25–08:45 pull. 4 Dec 2026 slot: 'Gum heels' (NTS2 Chewing Gum, id 7714379858540809494, 0:14) was posted and live from 22:00 Fri 4 Dec (Kobi Platforms' 22:17 go-live check), then removed by Alex on the morning of 5 Dec (per the Growth Marketing Manager). It isn't counted in the organic median. It's not a missed post. Whether it gets a new night or is dropped hasn't been decided yet.",
   "k12": "K12 museum carousel (photo), item 7712141590059420950, https://www.tiktok.com/@kobilevidesign/photo/7712141590059420950, posted 28 Nov 2026. Caption: 'My shoes on show at Museum Weißenfels in Germany…'. TikTok Studio recheck 30 Nov 2026 08:37 Israel time: views 107, likes 1, comments 0, shares 0, saves 0 (counters unlabelled), avg watch 3.56s, watched full 3.5%, new followers 0, total play time 8m35s. Retention still processing (ret left null). Traffic: For You 97.2%, Personal profile 2.8%. Reach was not re-read; the 29 Nov 07:57 Israel time read (views 105, avg watch 3.41s, watched full 2.9%, reach 1, still processing, flagged unreliable) is not carried forward for reach. Organic, paid false.",
   "audience": "TikTok Studio audience and traffic CSVs (audience_2026-11-28.csv, traffic_2026-11-28.csv), read 28 Nov 2026. Top 5 countries and top 4 traffic sources per post, % of viewers. Bird post (7711268348696235286) audience: Alex's Studio screenshot, 28 Nov (gender shown only as \"mostly female\", so no %). R3 and 7550533573137255713 have no audience data in Studio. Account-level viewers for Studio Last 7 days (25 Nov–1 Dec window), 3 Dec 2026 10:36–10:40: 1.1K viewers (−54.46%); F73/M26; age 18–24 39.6%, 25–34 36.8%, 35–44 14.7%, 45–54 2.9%, 55+ 6%; Israel 24.7%, Russia 22.4%, US 14.2%, Ukraine 5.9%, UK 4.2%. K9 post viewers tab had only 3 viewers and is flagged unreliable (not entered as audience[K9]).",
@@ -69,12 +69,12 @@
   "linkedin": "LinkedIn: 651 followers and 0 posts = baseline (KPI tracker, approximate mid-Nov). 657 followers, account dashboard and post metrics: Kobi Platforms LinkedIn screenshots, 28 Nov 2026 at 15:06 Israel time. Verified. 29 Nov follower snapshot: Kobi Platforms LinkedIn screenshots, 29 Nov 2026 at about 15:12 Israel time (verified, +2% 7d). 30 Nov follower snapshot: 658, Kobi Platforms, 30 Nov 2026 ~10:10-10:25 Asia/Jerusalem. | 5 Dec: 659 followers, Kobi Platforms ~15:34 Israel time; L1 and L2 7-day or later reads also filed then. 6 Dec ~15:33 Israel time (Kobi Platforms): still 659 followers, 500+ connections; dashboard last 7 days 17 profile views, 337 post impressions, 8 search appearances (sidebar at post view showed 17 and 331). L2 5-day read: 114 impressions (77% in / 23% out), 56 members, 6 reactions, 0 comments/reposts/saves/sends, 0 profile viewers, 0 followers from the post (vs 108 impressions and 6 reactions at 5 Dec 09:09). L10 Shoe Stories went live about 15:00, 6 Dec (https://www.linkedin.com/feed/update/urn:li:activity:7535327343188463616/), 5 impressions at ~15:33 (~32 min). LinkedIn window is 4 of 7 posts; remaining posts are on hold pending Alex and Kobi approval (Alex, 3 Dec). 24h Shoe Stories check later 7 Dec; 7-day check 13 Dec.",
   "inquiries": "Inquiries: KPI tracker, Inquiry Log (ongoing) tab has no rows, read 28 Nov 2026. 29 Nov read: header only, no rows (count 0, kept as is). 30 Nov read: still 0 (header only). From 29 Nov 2026, start counting inquiries from GA4 generate_lead (CF7 form 640), GTM version \"Inquiry tracking: CF7 generate_lead (29 Nov)\", per Growth Marketing Manager 29 Nov 2026. No GA4 generate_lead count has been read yet. Purchase tracking: GTM-PMC9R58 Version 49 published 30 Nov 2026 at 16:01 Israel time now sends GA4 events view_cart, begin_checkout, add_payment_info and purchase (lowercase), plus TikTok and Meta checkout and purchase events. 7 legacy tags paused (old 'Purchase' capital P stops). paypal.com excluded as a referral. Purchase data baseline starts 30 Nov 16:01. 'purchase' is not a GA4 key event yet. Live purchase tracking was verified 30 Nov 2026 ~16:28 Asia/Jerusalem via PayPal test order #38816 (Penguin size 38, $690 USD, being refunded). On PayPal return, GA4 purchase, TikTok CompletePayment and Meta Purchase each fired once with transaction_id 38816. Exclude transaction_id 38816 (test, refunded) from all revenue and conversion numbers. Also exclude purchase_test. | GA4 property 377112761, 7 Dec 2026 ~08:30 Asia/Jerusalem: generate_lead 27 Nov–6 Dec = 3 (all on 29 Nov, so 0 new inquiries since). Funnel 27 Nov–6 Dec: Product_View 206, Add_To_Cart 11, view_cart 4, begin_checkout 4, add_payment_info 1, purchase 1 (transaction_id 1439, tagassistant.google.com / referral, 30 Nov, excluded test order). 0 real purchases. Sessions 6 Dec: 3.",
   "baselines": "Baselines for pacing (KPI tracker, approximate mid-Nov): TikTok median views 112, TikTok followers 9, LinkedIn followers 651, LinkedIn posts 0.",
-  "gscDaily": "Google Search Console, sc-domain:kobilevidesign.com, daily clicks and impressions from 30 Aug 2026, final days to 26 Nov 2026, read 28 Nov 2026. | Re-read 4 Dec 2026 ~09:15 Asia/Jerusalem, Google Search Console query_search_analytics, sc-domain:kobilevidesign.com, dataState=all, type=web. 1 Dec updated 9/360 → 10 clicks / 463 impressions (now before firstIncompleteDate). 2 Dec (incomplete) 16 clicks / 464 impressions, avg position 6.49. 3 Dec (incomplete) 6 clicks / 316 impressions, avg position 4.92. The 4 Dec kickoff daily pull had 3 Dec as 6 clicks, 288 impressions, avg position 4.8 (earlier partial); the later GSC read is stored here. | 7 Dec 2026 daily pull, Google Search Console query_search_analytics, sc-domain:kobilevidesign.com: 4 Dec 12 clicks / 423 impressions; 5 Dec 15 / 457. 6 Dec was incomplete (10 / 345 so far) and was not stored.",
+  "gscDaily": "Google Search Console, sc-domain:kobilevidesign.com, daily clicks and impressions from 30 Aug 2026, final days to 26 Nov 2026, read 28 Nov 2026. | Re-read 4 Dec 2026 ~09:15 Asia/Jerusalem, Google Search Console query_search_analytics, sc-domain:kobilevidesign.com, dataState=all, type=web. 1 Dec updated 9/360 → 10 clicks / 463 impressions (now before firstIncompleteDate). 2 Dec (incomplete) 16 clicks / 464 impressions, avg position 6.49. 3 Dec (incomplete) 6 clicks / 316 impressions, avg position 4.92. The 4 Dec kickoff daily pull had 3 Dec as 6 clicks, 288 impressions, avg position 4.8 (earlier partial); the later GSC read is stored here. | 7 Dec 2026 daily pull, Google Search Console query_search_analytics, sc-domain:kobilevidesign.com: 4 Dec 12 clicks / 423 impressions; 5 Dec 15 / 457. 6 Dec was incomplete (10 / 345 so far) and was not stored. | 11 Dec 2026 ~08:40 read (dataState=all): 8 Dec 13 clicks / 443 impressions; 9 Dec 9 / 501; 10 Dec 25 / 583 incomplete, not stored.",
   "gscFixed": "Search Console fixed windows (28 days 30 Oct - 26 Nov, 90 days 29 Aug - 26 Nov), read 28 Nov 2026. Not date-filtered.",
   "paid": "TikTok for Business API (ad account Kobi Levi0909, read 28 Nov 2026): lifetime spend $172.75 on 16-19 Sep 2025, 61,403 impressions, 352 clicks, 145 profile visits, 4 follows. $0 in the last 30 days as of that 28 Nov read. In-app Promote figures: Kobi Platforms/GMM, read from the TikTok app on Alex's phone, 30 Nov 2026 16:16 Asia/Jerusalem. Active Sketch-to-shoe Promote (7710614763914398998, goal 'More followers', started 29 Nov): EUR 5.24, 136 views, 12 followers, EUR 0.43 per follower; 14 likes, 21.3h watch time, 2s 44.3%, 6s 20.6%, full 3.1%, like rate 10.3%; ages 18-24 34%, 25-34 35%, 35-44 31%; regions TX 13%, CA 12%, FL 9%, PA 9%, MI 8%. Total budget and length unconfirmed (setup notes $50/7 days, about EUR 43-47, not confirmed live). Computed about 88 follows per 1,000 views (12/136) vs F1's 16/1,000. Completed 21 Nov boost ('split sneaker video'): EUR 10, 1.47K views, 28 followers (computed EUR 0.36/follower, about 19/1,000 views). Possible match with F1 (7710167159288335639) is not confirmed (see paid facts). Promote totals: EUR 15.24, 1.61K views, 40 followers, 29 profile views. The Sketch post's organic numbers stay in the organic baseline (posts[].paid remains false). GTM-PMC9R58 Version 49 published 30 Nov 2026 16:01: see sources and the GTM v49 paid fact. | Final Studio check, Kobi Platforms, 6 Dec 2026 ~19:51–20:05 Asia/Jerusalem (Studio updated 12/5/2026): 70 follows attributed to Sketch-to-shoe, 780 lifetime views (655 in 29 Nov–5 Dec window; organic baseline stays 125; posts[].paid remains false). No spend in Studio. Cost per follow is $0.71 only if the full $50 was spent (unconfirmed). Delivery likely ended about 3 Dec.",
   "benchmark": "Public benchmark of the approved watchlist vs Kobi, read 28 Nov 2026 (Asia/Jerusalem). TikTok account totals: official public profile pages. TikTok recent views: public embed lists; last-10 median is the 10 most recent videos by date (older pins excluded). Kobi median views: organic TikTok Studio posts 17-27 Nov (F1 paid boost excluded); public last-10 median is also 125. Instagram: official profile cards via web search, 28 Nov 2026 (post-level views not visible without sign-in; sign-in was not used). LinkedIn: official company page descriptions, 28 Nov 2026, followers only. A missing figure was left null and was not estimated.",
-  "tests": "00_Kobi Posting Calendar (read 28 Nov 2026) and Alex, 28 Nov. K17 is not yet posted; scores stay empty until 72 hours after it goes live. 3-second hold for that test is compared with R0 Gum-heel runway (12%), TikTok Studio, read 28 Nov 2026, not the process-opener median. Opener pending Alex's OK: street-worn or a macro studio opener. The gum-heel close-up is for EE1 on 24 Dec (Alex, 28 Nov), not this test. EE1 is not a test slot. Baseline rows: TikTok Studio, posts_2026-11-28.csv, read 28 Nov 2026. Organic process-opener posts.",
-  "weekly": "Sunday weekly deep report for 22-28 Nov 2026, written 29 Nov 2026. The daily routine does not have to edit this array. Text is stored as written, including its own rounded figures. Thursday Week 3 metrics (Studio Last 7 days, actually 25 Nov–1 Dec) filed 3 Dec 2026 from the 10:36–10:40 Asia/Jerusalem Studio pass; stored in weeklyMetrics and in sources/posts. The Sunday 22–28 Nov report in weekly[] was not replaced.",
+  "tests": "00_Kobi Posting Calendar (read 28 Nov 2026) and Alex, 28 Nov. K17 is not yet posted; scores stay empty until 72 hours after it goes live. 3-second hold for that test is compared with R0 Gum-heel runway (12%), TikTok Studio, read 28 Nov 2026, not the process-opener median. Opener pending Alex's OK: street-worn or a macro studio opener. The gum-heel close-up is for EE1 on 24 Dec (Alex, 28 Nov), not this test. EE1 is not a test slot. Baseline rows: TikTok Studio, posts_2026-11-28.csv, read 28 Nov 2026. Organic process-opener posts. | K13 scored 11 Dec 2026 from the 72h Studio read (routine): INCONCLUSIVE.",
+  "weekly": "Sunday weekly deep report for 22-28 Nov 2026, written 29 Nov 2026. The daily routine does not have to edit this array. Text is stored as written, including its own rounded figures. Thursday Week 3 metrics (Studio Last 7 days, actually 25 Nov–1 Dec) filed 3 Dec 2026 from the 10:36–10:40 Asia/Jerusalem Studio pass; stored in weeklyMetrics and in sources/posts. The Sunday 22–28 Nov report in weekly[] was not replaced. Week 4 Thursday metrics compiled 11 Dec 2026 (due 10 Dec) and stored in weeklyMetrics.",
   "pacing": "Straight line from the KPI-tracker baseline on 17 Nov 2026 (winStart) to the 16 Dec 2026 target (winEnd). On pace when the current reading is at or above the line. Percent of target is current / target (the weekly report's '21% of target' is 125 / 600). From 29 Nov 2026 the 16 Dec follower targets used for pacing are TikTok 150 and LinkedIn 700. Stretch values (TikTok 300, LinkedIn 750) are shown on the target label and are not used for the pace line. Targets updated by the Growth Marketing Manager, 29 Nov 2026.",
   "paidNote": "Sketch-to-shoe Promote, final Studio check 6 Dec 2026 ~19:51–20:05: 70 follows, 780 lifetime views, no spend in Studio. Cost per follow is $0.71 only if the full $50 was spent (unconfirmed). Organic baseline stays 125 views; posts[].paid remains false. Delivery likely ended about 3 Dec. Earlier 30 Nov app read: EUR 5.24, 12 follows, EUR 0.43/follower.",
   "k6": "K6 Listen to the bench (calendar name), item 7713208845983583510, https://www.tiktok.com/@kobilevidesign/video/7713208845983583510, posted 29 Nov 2026. Caption: 'Turn the sound on Every sound here ends with a shoe #MadeByKobi'. Shoe from the posting calendar: Studio process (no single model). TikTok Studio recheck 30 Nov 2026 08:37 Israel time: views 101, likes 1, comments 0, shares 0, saves 0 (counters unlabelled), avg watch 2.75s, watched full 4.2%, new followers 0, total play time 6m29s. Retention: 'most viewers stopped at 0:02'; 1/2/3/5s % not read (ret left null). Traffic: For You 98.6%, Personal profile 1.4%. Reach and profile views were not read. Organic, paid false."
@@ -588,7 +588,7 @@
    "shoe": "Split Sneakers",
    "fmt": "Carousel",
    "paid": true,
-   "views": 1799,
+   "views": 1807,
    "likes": 24,
    "comments": 0,
    "shares": 0,
@@ -598,7 +598,8 @@
    "follows": 29,
    "reach": 1300,
    "profileViews": null,
-   "ret": null
+   "ret": null,
+   "note": "Views refreshed from TikTok Studio posts list, Kobi Platforms nightly screenshot 9 Dec 2026 ~22:37 Asia/Jerusalem (/workspace/kobi_tracking/nightly_2026-12-09/06_posts_list_scrolled_nov18_28.png): 1799 -> 1807. Watch/retention not re-read in that pass. This is the lifetime total including the paid boost; F1 stays paid:true and excluded from the organic median."
   },
   {
    "id": "7710672292266741014",
@@ -608,7 +609,7 @@
    "shoe": "Sliced Sneakers",
    "fmt": "Video",
    "paid": false,
-   "views": 193,
+   "views": 199,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -624,7 +625,8 @@
     39,
     32,
     23
-   ]
+   ],
+   "note": "Views refreshed from TikTok Studio posts list, Kobi Platforms nightly screenshot 9 Dec 2026 ~22:37 Asia/Jerusalem (/workspace/kobi_tracking/nightly_2026-12-09/06_posts_list_scrolled_nov18_28.png): 193 -> 199. Watch/retention not re-read in that pass."
   },
   {
    "id": "7710711731185700099",
@@ -634,7 +636,7 @@
    "shoe": "Pink melting pumps",
    "fmt": "Video",
    "paid": false,
-   "views": 125,
+   "views": 129,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -650,7 +652,8 @@
     59,
     52,
     32
-   ]
+   ],
+   "note": "Views refreshed from TikTok Studio posts list, Kobi Platforms nightly screenshot 9 Dec 2026 ~22:37 Asia/Jerusalem (/workspace/kobi_tracking/nightly_2026-12-09/06_posts_list_scrolled_nov18_28.png): 125 -> 129. Watch/retention not re-read in that pass."
   },
   {
    "id": "7710614763914398998",
@@ -687,7 +690,7 @@
    "shoe": "Twisted Sneakers",
    "fmt": "Video",
    "paid": false,
-   "views": 62,
+   "views": 63,
    "likes": 5,
    "comments": 0,
    "shares": 2,
@@ -704,7 +707,7 @@
     36,
     27
    ],
-   "note": "7-day check, 2 Dec 2026 ~09:10 Asia/Jerusalem: TikTok Studio lifetime totals (~8 days live), filed by Kobi Platforms in Todoist 6j4wX8gr45vFCcH7. 61 views (unchanged vs Studio 1 Dec ~09:05), 5 likes, 0 comments, 2 shares, avg watch 5.54s, 8.2% watched full, 0 new followers. Saves not shown in the 1 Dec and 2 Dec Studio reads (2 saves remains the 30 Nov ~10:10-10:25 Studio figure). Top countries hidden (under 100 views). Reach 128 and the retention curve are from an earlier Studio read, not this 7-day check. Organic. Versus organic median 116 views (17 Nov window; Sketch-to-shoe uses pre-promote 125) and target 600+: 61 is below the median and well below target. | views refreshed from Studio content list, 3 Dec 2026 ~08:35."
+   "note": "7-day check, 2 Dec 2026 ~09:10 Asia/Jerusalem: TikTok Studio lifetime totals (~8 days live), filed by Kobi Platforms in Todoist 6j4wX8gr45vFCcH7. 61 views (unchanged vs Studio 1 Dec ~09:05), 5 likes, 0 comments, 2 shares, avg watch 5.54s, 8.2% watched full, 0 new followers. Saves not shown in the 1 Dec and 2 Dec Studio reads (2 saves remains the 30 Nov ~10:10-10:25 Studio figure). Top countries hidden (under 100 views). Reach 128 and the retention curve are from an earlier Studio read, not this 7-day check. Organic. Versus organic median 116 views (17 Nov window; Sketch-to-shoe uses pre-promote 125) and target 600+: 61 is below the median and well below target. | views refreshed from Studio content list, 3 Dec 2026 ~08:35. | Views refreshed from TikTok Studio posts list, Kobi Platforms nightly screenshot 9 Dec 2026 ~22:37 Asia/Jerusalem (/workspace/kobi_tracking/nightly_2026-12-09/06_posts_list_scrolled_nov18_28.png): 62 -> 63. Watch/retention not re-read in that pass."
   },
   {
    "id": "7711268348696235286",
@@ -714,7 +717,7 @@
    "shoe": "Bird heels",
    "fmt": "Carousel",
    "paid": false,
-   "views": 102,
+   "views": 104,
    "likes": 20,
    "comments": 1,
    "shares": 1,
@@ -725,7 +728,7 @@
    "reach": 205,
    "profileViews": 3,
    "ret": null,
-   "note": "7-day check, 2 Dec 2026 ~09:10 Asia/Jerusalem: TikTok Studio lifetime totals (~6.5 days live), filed by Kobi Platforms in Todoist 6j585cX4wp8pH3xf. 101 views, 20 likes, 1 comment, 1 share, 4 saves, avg watch 3.46s, 14.2% watched full, 1 new follower. Traffic: For You 90.7%, Personal profile 3.8%, Direct messages 1.7%. Countries: Belarus 28.1%, United States 14.4%, Israel 13.6%, Ukraine 8.2%, Kazakhstan 7.4%, United Kingdom 4.9%. Reach 205 and profile views 3 are from an earlier Studio read (Alex screenshot, 28 Nov), not this 7-day check. Organic. Versus organic median 116 views and target 600+: 101 is a little below the median and well below target. This is the TikTok IG-repost (item 7711268348696235286), not Instagram Insights. | views refreshed from Studio content list, 3 Dec 2026 ~08:35."
+   "note": "7-day check, 2 Dec 2026 ~09:10 Asia/Jerusalem: TikTok Studio lifetime totals (~6.5 days live), filed by Kobi Platforms in Todoist 6j585cX4wp8pH3xf. 101 views, 20 likes, 1 comment, 1 share, 4 saves, avg watch 3.46s, 14.2% watched full, 1 new follower. Traffic: For You 90.7%, Personal profile 3.8%, Direct messages 1.7%. Countries: Belarus 28.1%, United States 14.4%, Israel 13.6%, Ukraine 8.2%, Kazakhstan 7.4%, United Kingdom 4.9%. Reach 205 and profile views 3 are from an earlier Studio read (Alex screenshot, 28 Nov), not this 7-day check. Organic. Versus organic median 116 views and target 600+: 101 is a little below the median and well below target. This is the TikTok IG-repost (item 7711268348696235286), not Instagram Insights. | views refreshed from Studio content list, 3 Dec 2026 ~08:35. | Views refreshed from TikTok Studio posts list, Kobi Platforms nightly screenshot 9 Dec 2026 ~22:37 Asia/Jerusalem (/workspace/kobi_tracking/nightly_2026-12-09/06_posts_list_scrolled_nov18_28.png): 102 -> 104. Watch/retention not re-read in that pass."
   },
   {
    "id": "7712362138928467203",
@@ -735,7 +738,7 @@
    "shoe": "Mallard Duck",
    "fmt": "Video",
    "paid": false,
-   "views": 107,
+   "views": 109,
    "likes": 11,
    "comments": 1,
    "shares": 0,
@@ -752,7 +755,7 @@
     53,
     21
    ],
-   "note": " | views refreshed from Studio content list, 3 Dec 2026 ~08:35. | 7-day check, lifetime totals at about 6.5 days (not a true 7-day snapshot), TikTok Studio, 3 Dec 2026 ~09:10 Asia/Jerusalem, Kobi Platforms Todoist 6j5Mc5GF79H6xG7f. 107 views, 11 likes, 1 comment, 0 shares, 0 saves, avg watch 3.8s (of 12s; most stopped at 0:04), 2.1% watched full, 0 new followers. Traffic: For You 95.7%, profile 4.3%. Countries: Israel 27.3%, Ukraine 17.1%, Belarus 13.4%, Kazakhstan 8.6%, US 7.5%, Germany 5.3%, UK 3.7%. Audience: 79% female, 94% new viewers, 99% non-followers; 25-34 45%, 18-24 41%. 3s hold / 1/2/3/5s retention not re-read on this pass (earlier ret curve left in place). Organic."
+   "note": "views refreshed from Studio content list, 3 Dec 2026 ~08:35. | 7-day check, lifetime totals at about 6.5 days (not a true 7-day snapshot), TikTok Studio, 3 Dec 2026 ~09:10 Asia/Jerusalem, Kobi Platforms Todoist 6j5Mc5GF79H6xG7f. 107 views, 11 likes, 1 comment, 0 shares, 0 saves, avg watch 3.8s (of 12s; most stopped at 0:04), 2.1% watched full, 0 new followers. Traffic: For You 95.7%, profile 4.3%. Countries: Israel 27.3%, Ukraine 17.1%, Belarus 13.4%, Kazakhstan 8.6%, US 7.5%, Germany 5.3%, UK 3.7%. Audience: 79% female, 94% new viewers, 99% non-followers; 25-34 45%, 18-24 41%. 3s hold / 1/2/3/5s retention not re-read on this pass (earlier ret curve left in place). Organic. | Views refreshed from TikTok Studio posts list, Kobi Platforms nightly screenshot 9 Dec 2026 ~22:37 Asia/Jerusalem (/workspace/kobi_tracking/nightly_2026-12-09/06_posts_list_scrolled_nov18_28.png): 107 -> 109. Watch/retention not re-read in that pass."
   },
   {
    "id": "7712076303955938582",
@@ -762,7 +765,7 @@
    "shoe": "Split Sneakers",
    "fmt": "Video",
    "paid": false,
-   "views": 109,
+   "views": 110,
    "likes": 1,
    "comments": 0,
    "shares": 0,
@@ -781,7 +784,7 @@
    ],
    "unreliable": true,
    "reliabilityNote": "Studio shows 2 viewers, so reach, audience and hook rate are flagged and left out of totals and averages.",
-   "note": " | views refreshed from Studio content list, 3 Dec 2026 ~08:35. | 7-day check, lifetime totals at about 6.5 days (not a true 7-day snapshot), TikTok Studio, 4 Dec 2026 ~09:10 Asia/Jerusalem, Kobi Platforms Todoist 6j5f5C2pPMCm75rf. 109 views, 1 like, 0 comments, 0 shares, 0 saves, avg watch 4.41s (of 15s; most stopped at 0:02), 2.4% watched full, 0 new followers. Traffic: For You 97.6%, profile 2.4%. Countries: Israel 34.3%, Belarus 17.4%, US 6.4%, Palestine 5.2%, UK 4.7%, Kazakhstan 4.7%. 3s hold / 1/2/3/5s retention not re-read on this pass (earlier ret curve left in place). Organic."
+   "note": "views refreshed from Studio content list, 3 Dec 2026 ~08:35. | 7-day check, lifetime totals at about 6.5 days (not a true 7-day snapshot), TikTok Studio, 4 Dec 2026 ~09:10 Asia/Jerusalem, Kobi Platforms Todoist 6j5f5C2pPMCm75rf. 109 views, 1 like, 0 comments, 0 shares, 0 saves, avg watch 4.41s (of 15s; most stopped at 0:02), 2.4% watched full, 0 new followers. Traffic: For You 97.6%, profile 2.4%. Countries: Israel 34.3%, Belarus 17.4%, US 6.4%, Palestine 5.2%, UK 4.7%, Kazakhstan 4.7%. 3s hold / 1/2/3/5s retention not re-read on this pass (earlier ret curve left in place). Organic. | Views refreshed from TikTok Studio posts list, Kobi Platforms nightly screenshot 9 Dec 2026 ~22:37 Asia/Jerusalem (/workspace/kobi_tracking/nightly_2026-12-09/06_posts_list_scrolled_nov18_28.png): 109 -> 110. Watch/retention not re-read in that pass."
   },
   {
    "id": "7712141590059420950",
@@ -833,13 +836,13 @@
    "shoe": "Workshop process (no finished shoe)",
    "fmt": "Video",
    "paid": false,
-   "views": 122,
+   "views": 125,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatch": 4.44,
-   "completion": 20,
+   "avgWatch": 4.52,
+   "completion": 20.4,
    "follows": 0,
    "reach": null,
    "profileViews": null,
@@ -850,7 +853,7 @@
     54,
     null
    ],
-   "note": "TikTok Studio read 2 Dec 2026 ~08:40 Asia/Jerusalem (24h check): 116 views, avg 4.53s, 21% watched full, 0 follows; most viewers stopped at 0:01 (exact 1/2/3/5s not read); For You 99.3%. Organic. Workshop drill post (Todoist 6j6JMXH2f3Qhr7f7 / 24h 6j6X4F6Fv7J4gP5f), not K8. Updated TikTok Studio, 3 Dec 2026 10:36–10:40 Asia/Jerusalem (Kobi Platforms): 121 views, 1 like, 0 comments/shares/saves, play time 11m03s, avg watch 4.46s, 20.1% watched full, 0 new followers. Retention (0:08): 0:00 100%, 0:02 63%, 0:03 54% (3s hold), 0:04 44%; 0:01 and 0:05 not read (ret slots null). Most viewers stopped at 0:02 (this pass). Traffic: For You 97.3%, Personal profile 2.0%, Other 0.7%. An earlier same-day ~08:35 list read (121 views, 4.47s, 20.3%) is superseded by this pass for watch/completion/retention. | 5 Dec 2026 ~08:40 Asia/Jerusalem Studio read: 122 views, avg watch 4.44s, 20% watched full, follows 0. Retention curve unreadable this pass (NaN), earlier ret kept. Organic."
+   "note": "TikTok Studio read 2 Dec 2026 ~08:40 Asia/Jerusalem (24h check): 116 views, avg 4.53s, 21% watched full, 0 follows; most viewers stopped at 0:01 (exact 1/2/3/5s not read); For You 99.3%. Organic. Workshop drill post (Todoist 6j6JMXH2f3Qhr7f7 / 24h 6j6X4F6Fv7J4gP5f), not K8. Updated TikTok Studio, 3 Dec 2026 10:36–10:40 Asia/Jerusalem (Kobi Platforms): 121 views, 1 like, 0 comments/shares/saves, play time 11m03s, avg watch 4.46s, 20.1% watched full, 0 new followers. Retention (0:08): 0:00 100%, 0:02 63%, 0:03 54% (3s hold), 0:04 44%; 0:01 and 0:05 not read (ret slots null). Most viewers stopped at 0:02 (this pass). Traffic: For You 97.3%, Personal profile 2.0%, Other 0.7%. An earlier same-day ~08:35 list read (121 views, 4.47s, 20.3%) is superseded by this pass for watch/completion/retention. | 5 Dec 2026 ~08:40 Asia/Jerusalem Studio read: 122 views, avg watch 4.44s, 20% watched full, follows 0. Retention curve unreadable this pass (NaN), earlier ret kept. Organic. | Views refreshed from TikTok Studio posts list, Kobi Platforms nightly screenshot 10 Dec 2026 ~22:27–22:28 Asia/Jerusalem (/workspace/kobi_tracking/nightly_2026-12-10/05_posts_list_fly_high.png): 122 -> 125. | Drill analytics overview, Platforms nightly 8 Dec 2026 ~22:39 (/workspace/kobi_tracking/nightly_2026-12-08/studio_analytics_drill_7714415153508322582_overview.png): 124 views, total play 0h:11m:27s, avg watch 4.52s, 20.4% watched full, 0 new followers; For You 96.1%."
   },
   {
    "id": "7712835829231635734",
@@ -860,13 +863,13 @@
    "shoe": "Double Boot",
    "fmt": "Video",
    "paid": false,
-   "views": 150,
+   "views": 156,
    "likes": 7,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "avgWatch": 5.31,
-   "completion": 9.6,
+   "avgWatch": 5.24,
+   "completion": 9.3,
    "follows": 1,
    "reach": null,
    "profileViews": null,
@@ -877,7 +880,7 @@
     46,
     null
    ],
-   "note": "Posted 2 Dec 2026 22:00. Organic. K9 Lady Gaga / Born This Way, Double Boot (Todoist 6j2vQVG9cHxxr47W). TikTok Studio 12h read, 3 Dec 2026 10:36–10:40 Asia/Jerusalem (Kobi Platforms): 142 views, 6 likes, 0 comments, 0 shares, 0 saves, play time 14m46s, avg watch 5.37s, 9.7% watched full, 1 new follower. Retention (0:12): 0:00 100%, 0:01 83%, 0:02 60%, 0:03 46% (3s hold), 0:04 38%; 0:05 not read (ret slot null). Most viewers stopped at 0:02. Views by hour: ~38 at 1h, ~87 at 3h, ~0 after 4h. Traffic: For You 98.2%, Personal profile 1.2%, Other 0.6%, Following 0.1%. Viewers tab (3 viewers, unreliable): Israel 57.5%, F74/M25. A same-day ~08:35 Studio read (139 views, 5.44s, 9.9%, 1 follow, For You 98.8%) is superseded by this 12h pass. | 24h check, lifetime totals at about 35h (not a true 24h snapshot), TikTok Studio, 4 Dec 2026 ~09:10 Asia/Jerusalem, Kobi Platforms Todoist 6j6pWwQjfc4pHfC7. 149 views, 7 likes, 0 comments, 0 shares, 0 saves, avg watch 5.32s (of 12s; most stopped at 0:02), 9.7% watched full, 1 new follower. Traffic: For You 95.5%, profile 2.8%. Countries: Israel 56.3%, Poland 3.3%, Belarus/Germany/Spain/Georgia/Palestine 2.7% each; US and UK not in top 10. 3s hold / retention curve not re-read (12h curve still stands). Organic. | 5 Dec 2026 ~08:40 Asia/Jerusalem Studio read: 150 views, avg watch 5.31s, 9.6% watched full, follows 1. Retention curve unreadable this pass (NaN), earlier ret kept. Organic."
+   "note": "Posted 2 Dec 2026 22:00. Organic. K9 Lady Gaga / Born This Way, Double Boot (Todoist 6j2vQVG9cHxxr47W). TikTok Studio 12h read, 3 Dec 2026 10:36–10:40 Asia/Jerusalem (Kobi Platforms): 142 views, 6 likes, 0 comments, 0 shares, 0 saves, play time 14m46s, avg watch 5.37s, 9.7% watched full, 1 new follower. Retention (0:12): 0:00 100%, 0:01 83%, 0:02 60%, 0:03 46% (3s hold), 0:04 38%; 0:05 not read (ret slot null). Most viewers stopped at 0:02. Views by hour: ~38 at 1h, ~87 at 3h, ~0 after 4h. Traffic: For You 98.2%, Personal profile 1.2%, Other 0.6%, Following 0.1%. Viewers tab (3 viewers, unreliable): Israel 57.5%, F74/M25. A same-day ~08:35 Studio read (139 views, 5.44s, 9.9%, 1 follow, For You 98.8%) is superseded by this 12h pass. | 24h check, lifetime totals at about 35h (not a true 24h snapshot), TikTok Studio, 4 Dec 2026 ~09:10 Asia/Jerusalem, Kobi Platforms Todoist 6j6pWwQjfc4pHfC7. 149 views, 7 likes, 0 comments, 0 shares, 0 saves, avg watch 5.32s (of 12s; most stopped at 0:02), 9.7% watched full, 1 new follower. Traffic: For You 95.5%, profile 2.8%. Countries: Israel 56.3%, Poland 3.3%, Belarus/Germany/Spain/Georgia/Palestine 2.7% each; US and UK not in top 10. 3s hold / retention curve not re-read (12h curve still stands). Organic. | 5 Dec 2026 ~08:40 Asia/Jerusalem Studio read: 150 views, avg watch 5.31s, 9.6% watched full, follows 1. Retention curve unreadable this pass (NaN), earlier ret kept. Organic. | Views refreshed from TikTok Studio posts list, Kobi Platforms nightly screenshot 10 Dec 2026 ~22:27–22:28 Asia/Jerusalem (/workspace/kobi_tracking/nightly_2026-12-10/05_posts_list_fly_high.png): 150 -> 156. | K9 analytics overview, Platforms nightly 9 Dec 2026 ~22:37 (/workspace/kobi_tracking/nightly_2026-12-09/08_k9_analytics_overview.png): 155 views, total play 0h:15m:59s, avg watch 5.24s, 9.3% watched full, 1 new follower; For You 92.4%, Personal profile 3.8%, Other 3.8%."
   },
   {
    "id": "7713210295409495299",
@@ -887,13 +890,13 @@
    "shoe": "Fly High Heels",
    "fmt": "Video",
    "paid": false,
-   "views": 112,
+   "views": 115,
    "likes": 1,
    "comments": null,
    "shares": null,
    "saves": null,
-   "avgWatch": 4.59,
-   "completion": 11.8,
+   "avgWatch": 4.6,
+   "completion": 11.6,
    "follows": 0,
    "reach": null,
    "profileViews": null,
@@ -904,7 +907,7 @@
     38,
     28
    ],
-   "note": "Posted 3 Dec 2026 22:00. Organic. Daily pull, TikTok Studio, 4 Dec 2026 ~08:25–08:45 Asia/Jerusalem: 108 views, 1 like, 0 follows, 12.3% watched full, 4.62s avg watch. Retention: 71% at 1s, 52% at 2s, 37% at 3s (3s hold), 27% at 5s; 0:00 not stated in this pull (ret[0] left null). Traffic: For You 97.9%. Comments, shares and saves were not in this pull (left null; not assumed to be 0). Length 9s from Kobi Platforms go-live check, 3 Dec 2026 ~22:19 Asia/Jerusalem. A later Platforms Studio comment at 4 Dec ~09:10 said the post was still processing (109 views, 11.6% watched full) and should not be treated as final; filed totals are the 08:25–08:45 daily pull. | 5 Dec 2026 ~08:40 Asia/Jerusalem Studio read: 111 views, avg watch 4.61s, 11.9% watched full, follows 0. Retention curve unreadable this pass (NaN), earlier ret kept. Organic. | 7 Dec 2026 ~08:30 Studio read: 112 views, 4.59s, 11.8% full, 0 follows, ret 71/52/38/28 at 1/2/3/5s (reload cleared NaN)."
+   "note": "Posted 3 Dec 2026 22:00. Organic. Daily pull, TikTok Studio, 4 Dec 2026 ~08:25–08:45 Asia/Jerusalem: 108 views, 1 like, 0 follows, 12.3% watched full, 4.62s avg watch. Retention: 71% at 1s, 52% at 2s, 37% at 3s (3s hold), 27% at 5s; 0:00 not stated in this pull (ret[0] left null). Traffic: For You 97.9%. Comments, shares and saves were not in this pull (left null; not assumed to be 0). Length 9s from Kobi Platforms go-live check, 3 Dec 2026 ~22:19 Asia/Jerusalem. A later Platforms Studio comment at 4 Dec ~09:10 said the post was still processing (109 views, 11.6% watched full) and should not be treated as final; filed totals are the 08:25–08:45 daily pull. | 5 Dec 2026 ~08:40 Asia/Jerusalem Studio read: 111 views, avg watch 4.61s, 11.9% watched full, follows 0. Retention curve unreadable this pass (NaN), earlier ret kept. Organic. | 7 Dec 2026 ~08:30 Studio read: 112 views, 4.59s, 11.8% full, 0 follows, ret 71/52/38/28 at 1/2/3/5s (reload cleared NaN). | Views refreshed from TikTok Studio posts list, Kobi Platforms nightly screenshot 10 Dec 2026 ~22:27–22:28 Asia/Jerusalem (/workspace/kobi_tracking/nightly_2026-12-10/05_posts_list_fly_high.png): 112 -> 115. | K10 analytics overview, same nightly pass 10 Dec ~22:28 (/workspace/kobi_tracking/nightly_2026-12-10/02_k10_analytics_overview.png): 115 views, total play 0h:11m:52s, avg watch 4.6s, 11.6% watched full, 0 new followers; For You 95.5%, Personal profile 3.9%. Viewers 141: F 67% / M 32% / other 1%; 18-24 39%, 25-34 45%; Israel 33.8%, Belarus 22.9%, US 12.7%."
   },
   {
    "id": "7714415385453284630",
@@ -985,7 +988,7 @@
     50,
     28
    ],
-   "note": "Test card 1 (hook text 'Not AI. My hands, my machine.'). Organic, not paid. Posted Mon 7 Dec 2026 22:00 Israel time (Studio list: Dec 7, 10:00 PM). Todoist 6j68VQRM4jG3H3v7 still shows 7 Dec 22:00, not rescheduled. TikTok Studio analytics, 8 Dec 2026 ~08:35–08:45 Asia/Jerusalem (Kobi Data Analyst, read-only): 148 views, 5 likes, 1 comment, 1 share, 0 saves, total play time 0h:12m:37s, average watch time 4.36s, watched full video 16.1%, 0 new followers, length 0:09. Retention hover: 1s 84%, 2s 63%, 3s 50%, 5s 29%. Page text: most viewers stopped watching at 0:02. Traffic: For You 98.9%, personal profile 1.1%. Early read (~10.5h), not the 72h score. 72h read is Thu 10 Dec ~22:00; scored in the 11 Dec run. Viewers tab showed 'Total viewers 1', which conflicts with 148 views, so reach is left null. | TikTok Studio analytics, 9 Dec 2026 ~08:33–08:45 Asia/Jerusalem (~34.5h live): 148 views, 5 likes, 1 comment, 1 share, 0 saves, total play 0h:12m:52s, avg watch 4.34s, 15.7% watched full, 0 new followers. Retention hover: 1s 85%, 2s 64%, 3s 50%, 5s 29%. Most viewers stopped at 0:02. For You 98.9%, profile 1.1%. Still before the 72h read (Thu 10 Dec ~22:00). | TikTok Studio, 10 Dec 2026 ~08:30 Asia/Jerusalem (Kobi Data Analyst, read-only): refreshed (~34-58h). Views/watch/retention per Studio."
+   "note": "Test card 1 (hook text 'Not AI. My hands, my machine.'). Organic, not paid. Posted Mon 7 Dec 2026 22:00 Israel time (Studio list: Dec 7, 10:00 PM). Todoist 6j68VQRM4jG3H3v7 still shows 7 Dec 22:00, not rescheduled. TikTok Studio analytics, 8 Dec 2026 ~08:35–08:45 Asia/Jerusalem (Kobi Data Analyst, read-only): 148 views, 5 likes, 1 comment, 1 share, 0 saves, total play time 0h:12m:37s, average watch time 4.36s, watched full video 16.1%, 0 new followers, length 0:09. Retention hover: 1s 84%, 2s 63%, 3s 50%, 5s 29%. Page text: most viewers stopped watching at 0:02. Traffic: For You 98.9%, personal profile 1.1%. Early read (~10.5h), not the 72h score. 72h read is Thu 10 Dec ~22:00; scored in the 11 Dec run. Viewers tab showed 'Total viewers 1', which conflicts with 148 views, so reach is left null. | TikTok Studio analytics, 9 Dec 2026 ~08:33–08:45 Asia/Jerusalem (~34.5h live): 148 views, 5 likes, 1 comment, 1 share, 0 saves, total play 0h:12m:52s, avg watch 4.34s, 15.7% watched full, 0 new followers. Retention hover: 1s 85%, 2s 64%, 3s 50%, 5s 29%. Most viewers stopped at 0:02. For You 98.9%, profile 1.1%. Still before the 72h read (Thu 10 Dec ~22:00). | TikTok Studio, 10 Dec 2026 ~08:30 Asia/Jerusalem (Kobi Data Analyst, read-only): refreshed (~34-58h). Views/watch/retention per Studio. | TikTok Studio, 11 Dec 2026 daily routine read (Kobi Data Analyst, read-only; routine saved no screenshots), 72h read: 151 views, 50% hold at 3s (process-opener baseline median 52.5%), 15.9% watched full, 0 follows. Verdict: INCONCLUSIVE."
   },
   {
    "id": "7714411710676765974",
@@ -995,13 +998,13 @@
    "shoe": "Banana (sold out)",
    "fmt": "Video",
    "paid": false,
-   "views": 142,
+   "views": 143,
    "likes": 3,
    "comments": 0,
    "shares": 4,
    "saves": 0,
    "avgWatch": 4.66,
-   "completion": 11.2,
+   "completion": 11.1,
    "follows": 1,
    "reach": null,
    "profileViews": null,
@@ -1009,10 +1012,10 @@
     100,
     90,
     79,
-    65,
+    64,
     30
    ],
-   "note": "Posted Tue 8 Dec 2026 22:00 Israel time (Studio list: Dec 8, 10:00 PM; posted, not scheduled). Organic. Todoist 6j4H7cfh79W77Cf7 'TikTok Name-the-shoe #3: Banana (22:00)' due 8 Dec. TikTok Studio analytics, 9 Dec 2026 ~08:33–08:45 Asia/Jerusalem (~10.5h live): 132 views, 3 likes, 0 comments, 4 shares, 0 saves, total play 0h:12m:19s, average watch time 4.59s, watched full video 10.6%, 1 new follower, length 0:09. Retention hover: 0s 100%, 1s 90%, 2s 79%, 3s 65%, 5s 29%. Page text: most viewers stopped watching at 0:04. Traffic: For You 100.0%. Night check 8 Dec ~22:39–22:42 (screenshots /workspace/kobi_tracking/nightly_2026-12-08/): 44 views, 5.72s avg watch, 13.5% full, 0 followers. | TikTok Studio, 10 Dec 2026 ~08:30 Asia/Jerusalem (Kobi Data Analyst, read-only): refreshed (~34-58h). Views/watch/retention per Studio."
+   "note": "Posted Tue 8 Dec 2026 22:00 Israel time (Studio list: Dec 8, 10:00 PM; posted, not scheduled). Organic. Todoist 6j4H7cfh79W77Cf7 'TikTok Name-the-shoe #3: Banana (22:00)' due 8 Dec. TikTok Studio analytics, 9 Dec 2026 ~08:33–08:45 Asia/Jerusalem (~10.5h live): 132 views, 3 likes, 0 comments, 4 shares, 0 saves, total play 0h:12m:19s, average watch time 4.59s, watched full video 10.6%, 1 new follower, length 0:09. Retention hover: 0s 100%, 1s 90%, 2s 79%, 3s 65%, 5s 29%. Page text: most viewers stopped watching at 0:04. Traffic: For You 100.0%. Night check 8 Dec ~22:39–22:42 (screenshots /workspace/kobi_tracking/nightly_2026-12-08/): 44 views, 5.72s avg watch, 13.5% full, 0 followers. | TikTok Studio, 10 Dec 2026 ~08:30 Asia/Jerusalem (Kobi Data Analyst, read-only): refreshed (~34-58h). Views/watch/retention per Studio. | TikTok Studio, 11 Dec 2026 daily routine read (Kobi Data Analyst, read-only; routine saved no screenshots): 143 views, 64% hold at 3s, 11.1% watched full, 1 new follower. Avg watch and 1/2/5s retention not reported by the routine; 10 Dec values kept (avg watch 4.66s; 1s 90%, 2s 79%, 5s 30%)."
   },
   {
    "id": "7713638537244986646",
@@ -1022,18 +1025,45 @@
    "shoe": "Toucan",
    "fmt": "Carousel",
    "paid": false,
-   "views": 151,
+   "views": 158,
    "likes": 9,
-   "comments": 1,
+   "comments": 2,
    "shares": 1,
    "saves": 1,
    "avgWatch": 4.8,
-   "completion": 9.4,
+   "completion": 9.8,
    "follows": 0,
    "reach": null,
    "profileViews": null,
    "ret": null,
-   "note": "Test card 2 (format: photo carousel vs Bird carousel 14.3% completion). Organic. Posted Wed 9 Dec 2026 22:00 (Studio list). Todoist 6j68RvrCR7XVF9pf still 9 Dec, not rescheduled. TikTok Studio, 10 Dec 2026 ~08:30 Asia/Jerusalem (Kobi Data Analyst, read-only): 151 views, 9 likes, 1 comment, 1 share, 1 save, avg watch 4.8s, 9.4% watched full, 0 new followers; no retention curve yet (processing); traffic For You 97.2%. Audience 18-24 46%, 25-34 44%; 81% female; Israel 62.2%. Early read (~10.5h), not the 72h score (12 Dec run)."
+   "note": "Test card 2 (format: photo carousel vs Bird carousel 14.3% completion). Organic. Posted Wed 9 Dec 2026 22:00 (Studio list). Todoist 6j68RvrCR7XVF9pf still 9 Dec, not rescheduled. TikTok Studio, 10 Dec 2026 ~08:30 Asia/Jerusalem (Kobi Data Analyst, read-only): 151 views, 9 likes, 1 comment, 1 share, 1 save, avg watch 4.8s, 9.4% watched full, 0 new followers; no retention curve yet (processing); traffic For You 97.2%. Audience 18-24 46%, 25-34 44%; 81% female; Israel 62.2%. Early read (~10.5h), not the 72h score (12 Dec run). | Platforms nightly Studio posts list 10 Dec 2026 ~22:27: 156 views, 9 likes, 2 comments. | TikTok Studio, 11 Dec 2026 daily routine read (Kobi Data Analyst, read-only; routine saved no screenshots) (~34.5h): 158 views, 9.8% watched full, 0 follows, retention still processing. Avg watch not reported; 10 Dec value 4.8s kept. Not the 72h score (72h read Sat 12 Dec ~22:00, scored 13 Dec)."
+  },
+  {
+   "id": "7714415879785745666",
+   "date": "2026-12-10",
+   "code": "K16",
+   "name": "Sneaker in the front, party in the back (Sneakers Interrupted, IG repost R5)",
+   "shoe": "Sneakers Interrupted",
+   "fmt": "Video",
+   "paid": false,
+   "views": 135,
+   "likes": null,
+   "comments": null,
+   "shares": null,
+   "saves": null,
+   "avgWatch": 3.79,
+   "completion": 5.2,
+   "follows": 0,
+   "reach": null,
+   "profileViews": null,
+   "ret": [
+    null,
+    71,
+    43,
+    33,
+    26
+   ],
+   "note": "Posted Thu 10 Dec 2026 22:00 Israel time. Studio list showed it scheduled for Dec 10, 10:00 PM on 8–9 Dec; live with 20 views, 0 likes, 1 comment in the Platforms nightly list 10 Dec ~22:27 (/workspace/kobi_tracking/nightly_2026-12-10/01_posts_list_dec10_dec11.png). Calendar code K16, Instagram repost R5 'Sneakers Interrupted' (posting calendar /workspace/kobi_strategy/drill_work/cal.csv). Organic. TikTok Studio, 11 Dec 2026 daily routine read (Kobi Data Analyst, read-only; routine saved no screenshots) (~10.5h): 135 views, avg watch 3.79s, 5.2% watched full, 0 follows, retention 71/43/33/26% at 1/2/3/5s (0s not reported, left null). Likes/comments/shares/saves not reported by the routine, left null. Early read, not a 72h score."
   }
  ],
  "audience": {
@@ -2539,6 +2569,11 @@
     "date": "2026-12-10",
     "v": 106,
     "note": "TikTok Studio, 10 Dec 2026 ~08:30 Asia/Jerusalem (Kobi Data Analyst, read-only): Studio all-time followers 106 (+1 since 105 on 8 Dec; 7-day net +7). Paid vs organic split unconfirmed: last Promote-screen read is 1 Dec (Sketch 31 followers). No second Promote running (Alex 6 Dec)."
+   },
+   {
+    "date": "2026-12-11",
+    "v": 106,
+    "note": "TikTok Studio, 11 Dec 2026 daily routine read (Kobi Data Analyst, read-only; routine saved no screenshots): Studio all-time followers 106, unchanged from 9–10 Dec. Account-level 7-day views, profile views, traffic and audience not refreshed on 11 Dec; latest stored account 7-day read is Studio Home, 9 Dec 2026 ~08:35 (Last 7 days, chart 1–7 Dec): video views 1.5K (+158, +11.4%), profile views 4, likes 85, comments 1, shares 1."
    }
   ],
   "linkedinFollowers": [
@@ -2660,6 +2695,11 @@
     "date": "2026-12-10",
     "v": 3,
     "note": "GA4 property 377112761 generate_lead, 27 Nov to 10 Dec 2026 = 3 (all on 29 Nov). Read 10 Dec 2026 via GA connector. Shop funnel: Product_View 289, Add_To_Cart 11, view_cart 4, begin_checkout 4, add_payment_info 1, purchase 1 (transaction_id 1439, tagassistant.google.com / referral, $660, the excluded test order). 0 real purchases. Sessions 9 Dec: 71 (66 direct/none, 3 google organic, 1 ig/social, 1 tiktok/social), up from 2 on 8 Dec."
+   },
+   {
+    "date": "2026-12-11",
+    "v": 3,
+    "note": "GA4 property 377112761 generate_lead, 27 Nov to 10 Dec 2026 = 3 (all on 29 Nov). Read 11 Dec 2026 ~08:40 Asia/Jerusalem via GA connector (Kobi Data Analyst). purchase: 1 on 30 Nov (transaction_id 1439, excluded test order); 0 real purchases. Sessions (GA4, same read): 9 Dec 71 (66 direct/none, 3 google organic, 1 ig/social, 1 tiktok/social; 62 engaged), still flagged UNEXPLAINED and not counted as interest unless inquiries follow; for context, 1 Dec also had 54 direct/none sessions. 10 Dec: 2 sessions (direct/none), 1 Product_View. Product_View 9 Dec: 75."
    }
   ]
  },
@@ -2839,7 +2879,9 @@
    12,
    15,
    14,
-   13
+   13,
+   13,
+   9
   ],
   "impressions": [
    366,
@@ -2941,7 +2983,9 @@
    423,
    457,
    449,
-   439
+   439,
+   443,
+   501
   ],
   "fixedWindows": {
    "Last 28 days": {
@@ -4170,13 +4214,13 @@
     "post_id": "K13",
     "date": "2026-12-07",
     "variable_changed": "hook",
-    "description": "Test card 1, 'Not AI'. Posts Mon 7 Dec 22:00; 72h read Thu 10 Dec, scored in the 11 Dec run. Scored against the organic process-opener baseline. Early read 10 Dec ~08:30: 151 views, 3s hold 50%, 15.9% full, 0 follows (not scored; 72h read tonight ~22:00).",
-    "ret_3s": null,
-    "completion": null,
-    "follows": null,
-    "views": null,
-    "scored_at": null,
-    "verdict": "",
+    "description": "Test card 1, 'Not AI'. Posted Mon 7 Dec 22:00; 72h read Thu 10 Dec, scored in the 11 Dec run. 72h read (TikTok Studio, 11 Dec 2026 daily routine): 151 views, 3s hold 50% vs process-opener baseline median 52.5%, 15.9% watched full (baseline median completion 6.8%), 0 follows. Verdict INCONCLUSIVE: 3s hold within about 2.5 points of the baseline, so the hook neither clearly beat nor clearly missed it.",
+    "ret_3s": 50,
+    "completion": 15.9,
+    "follows": 0,
+    "views": 151,
+    "scored_at": "2026-12-11",
+    "verdict": "INCONCLUSIVE",
     "compare_ret3s": 52.5,
     "compare_label": "Process-opener baseline median, 52.5% at 3s"
    },
@@ -4184,7 +4228,7 @@
     "post_id": "K15",
     "date": "2026-12-09",
     "variable_changed": "format",
-    "description": "Test card 2, Toucan photo carousel vs Bird carousel (14.3% completion). 72h read Sat 12 Dec ~22:00, scored in the 13 Dec run. Early read 10 Dec: 151 views, 9.4% watched full, 0 follows.",
+    "description": "Test card 2, Toucan photo carousel vs Bird carousel (14.3% completion). 72h read Sat 12 Dec ~22:00, scored in the 13 Dec run. Read 11 Dec (routine, ~34.5h): 158 views, 9.8% watched full, 0 follows; retention still processing.",
     "ret_3s": null,
     "completion": null,
     "follows": null,
@@ -4451,134 +4495,206 @@
   }
  ],
  "weeklyMetrics": {
-  "week": "Week 3 Thursday metrics",
-  "window": "Studio Last 7 days; overview tooltips and daily chart actually cover 25 Nov–1 Dec 2026",
-  "reportDate": "2026-12-03",
-  "readLabel": "3 Dec 2026 10:36–10:40 Asia/Jerusalem",
-  "source": "Kobi Platforms, TikTok Studio, 3 Dec 2026 10:36–10:40 Asia/Jerusalem, screenshots in /workspace/kobi_tracking/studio_pass_3dec/",
+  "week": "Week 4 Thursday metrics (due 10 Dec, compiled 11 Dec)",
+  "window": "Posts published 3–10 Dec 2026 (22:00 slots), lifetime reads. Account Last 7 days from the latest stored read (Studio Home 9 Dec 2026 ~08:35, chart 1–7 Dec); no fresh account-level 7-day read on 10 or 11 Dec.",
+  "reportDate": "2026-12-11",
+  "readLabel": "Compiled 11 Dec 2026 Asia/Jerusalem from stored reads",
+  "source": "TikTok Studio: Kobi Data Analyst daily pulls 9–10 Dec ~08:30 and the 11 Dec routine read (no screenshots saved); Kobi Platforms nightly screenshots 8–10 Dec in /workspace/kobi_tracking/nightly_2026-12-08, -09, -10; account 7-day overview: /workspace/kobi_tracking/daily_2026-12-09/home.png (9 Dec ~08:35); account traffic and audience: /workspace/kobi_tracking/kpi_7dec/tiktok_studio_read.txt (7 Dec ~10:10–10:30). GA4 377112761 and Search Console sc-domain:kobilevidesign.com read 11 Dec ~08:40 via connectors.",
   "account": {
-   "views": "1.6K",
-   "viewsDaily": [
-    208,
-    309,
-    186,
-    148,
-    272,
-    185,
-    313
-   ],
-   "viewsDailySum": 1621,
-   "viewsChange": "-44.2%",
-   "profileViews": 8,
-   "profileViewsChange": "-83.3%",
-   "likes": 83,
-   "likesChange": "+40.7%",
-   "comments": 2,
-   "commentsChange": "-60%",
-   "shares": 4,
-   "sharesChange": "+33.3%",
+   "views": "1.5K",
+   "viewsDaily": null,
+   "viewsDailySum": null,
+   "viewsChange": "+11.4% (+158)",
+   "profileViews": 4,
+   "profileViewsChange": null,
+   "likes": 85,
+   "likesChange": null,
+   "comments": 1,
+   "commentsChange": null,
+   "shares": 1,
+   "sharesChange": null,
    "traffic": [
     [
      "For You",
-     84
-    ],
-    [
-     "Personal profile",
-     9.2
+     85.9
     ],
     [
      "Following",
-     6.3
+     8.2
+    ],
+    [
+     "Personal profile",
+     5.3
     ],
     [
      "Search",
-     0.4
+     0.7
+    ],
+    [
+     "Sound",
+     0
     ]
    ],
-   "viewers": "1.1K",
-   "viewersChange": "-54.46%",
-   "female": 73,
-   "male": 26,
+   "viewers": "1.3K",
+   "viewersChange": null,
+   "female": 76,
+   "male": 23,
    "age": [
-    39.6,
-    36.8,
-    14.7,
-    2.9,
-    6
+    41.4,
+    38.6,
+    13.5,
+    2,
+    4.5
    ],
    "countries": [
     [
      "Israel",
-     24.7
-    ],
-    [
-     "Russia",
-     22.4
+     38.8
     ],
     [
      "United States",
-     14.2
+     22.4
     ],
     [
-     "Ukraine",
-     5.9
+     "Russia",
+     13.0
     ],
     [
-     "United Kingdom",
-     4.2
+     "Belarus",
+     2.7
+    ],
+    [
+     "Palestine",
+     2.7
     ]
    ],
-   "followersAllTime": 105,
-   "netFollowers7d": 39,
-   "followsByPost7d": 41,
+   "followersAllTime": 106,
+   "netFollowers7d": 7,
+   "followsByPost7d": null,
    "watchTimeAccount": null,
    "completionAccount": null,
    "linkClicks": null,
-   "linkClicksNote": "n/a, as in Weeks 1–2 (Studio shows no account-level watch time, completion or link clicks)"
+   "linkClicksNote": "n/a: Studio shows no account-level link clicks, watch time or completion (as in Weeks 1–3).",
+   "readNotes": "views, profileViews, likes, comments, shares: Studio Home Last 7 days, 9 Dec 2026 ~08:35 (chart 1–7 Dec). traffic, viewers, gender, age, countries: Studio Analytics Last 7 days, 7 Dec 2026 ~10:10–10:30. netFollowers7d +7: Studio, 10 Dec 2026 ~08:30. followersAllTime 106: Studio, 11 Dec routine read."
   },
   "followsPer1k": {
-   "total": 24.4,
-   "totalBasis": "39 net followers / 1.6K Studio views (daily-bar sum 1,621 = 24.1 per 1K)",
-   "organic": 0.6,
-   "organicBasis": "1 Bird follow after excluding 40 Sketch-to-shoe Promote follows; denominator is still the 1.6K account views, which include Promote views (split not shown in this pass)",
-   "byPostVsNetNote": "Studio's 41 by post vs 39 net is within rounding"
+   "total": 1.2,
+   "totalBasis": "1 new follower (NTS3 Banana) across the 6 organic posts published 5–10 Dec, 832 lifetime views summed (123+122+151+143+158+135) = 1.2 per 1,000. Post lifetime views, not the account window.",
+   "organic": 1.2,
+   "organicBasis": "Same as total: no paid delivery on these posts.",
+   "byPostVsNetNote": "Account all-time followers went from 105 (8 Dec) to 106 (9–11 Dec). Studio 7-day net +7 on 10 Dec ~08:30 still includes the tail of the Sketch-to-shoe Promote."
   },
   "postWatch": {
-   "note": "Views-weighted from the two posts with a 10:36–10:40 watch/retention read (lifetime totals, not the 25 Nov–1 Dec account window). K9 is outside that account window.",
+   "note": "Lifetime per-post reads for posts published 3–10 Dec; read dates differ by post (readDate). Views-weighted averages use these lifetime figures.",
    "posts": [
     {
-     "id": "7712835829231635734",
-     "code": "K9",
+     "id": "7713210295409495299",
+     "code": "K10",
      "paid": false,
-     "views": 142,
-     "avgWatch": 5.37,
-     "completion": 9.7,
-     "ret3s": 46,
-     "follows": 1
+     "views": 115,
+     "avgWatch": 4.6,
+     "completion": 11.6,
+     "ret3s": 38,
+     "follows": 0,
+     "readDate": "views/watch: Platforms nightly 10 Dec ~22:28; 3s hold 38% from 7 Dec ~08:30"
     },
     {
-     "id": "7714415153508322582",
-     "code": "K-Workshop drill",
+     "id": "7714415385453284630",
+     "code": "K-NoFilter",
      "paid": false,
-     "views": 121,
-     "avgWatch": 4.46,
-     "completion": 20.1,
-     "ret3s": 54,
-     "follows": 0
+     "views": 123,
+     "avgWatch": 4.25,
+     "completion": 8.2,
+     "ret3s": 49,
+     "follows": 0,
+     "readDate": "10 Dec ~08:30 daily pull (views also 123 in 10 Dec ~22:27 list)"
+    },
+    {
+     "id": "7714415690886712598",
+     "code": "K-Blossom",
+     "paid": false,
+     "views": 122,
+     "avgWatch": 3.21,
+     "completion": 3.9,
+     "ret3s": 29,
+     "follows": 0,
+     "readDate": "10 Dec ~08:30 daily pull (views also 122 in 10 Dec ~22:27 list)"
+    },
+    {
+     "id": "7713234520329178390",
+     "code": "K13",
+     "paid": false,
+     "views": 151,
+     "avgWatch": 4.62,
+     "completion": 15.9,
+     "ret3s": 50,
+     "follows": 0,
+     "readDate": "11 Dec routine (72h); avg watch 4.62s from 10 Dec ~08:30"
+    },
+    {
+     "id": "7714411710676765974",
+     "code": "NTS3",
+     "paid": false,
+     "views": 143,
+     "avgWatch": 4.66,
+     "completion": 11.1,
+     "ret3s": 64,
+     "follows": 1,
+     "readDate": "11 Dec routine; avg watch 4.66s from 10 Dec ~08:30"
+    },
+    {
+     "id": "7713638537244986646",
+     "code": "K15",
+     "paid": false,
+     "views": 158,
+     "avgWatch": 4.8,
+     "completion": 9.8,
+     "ret3s": null,
+     "follows": 0,
+     "readDate": "11 Dec routine (~34.5h); avg watch 4.8s from 10 Dec ~08:30; carousel, retention processing"
+    },
+    {
+     "id": "7714415879785745666",
+     "code": "K16",
+     "paid": false,
+     "views": 135,
+     "avgWatch": 3.79,
+     "completion": 5.2,
+     "ret3s": 33,
+     "follows": 0,
+     "readDate": "11 Dec routine (~10.5h)"
     }
    ],
-   "weightedAvgWatch": 4.95,
-   "weightedCompletion": 14.5,
-   "weightedRet3s": 49.7
+   "weightedAvgWatch": 4.31,
+   "weightedCompletion": 9.6,
+   "weightedRet3s": 44.5
+  },
+  "paidSplit": {
+   "organic": "7 organic posts published 3–10 Dec (K10, No filter, Blossom, K13, NTS3 Banana, K15 Toucan, K16); no paid delivery on them.",
+   "sketchPromote": "PAID. Sketch-to-shoe 7710614763914398998 Promote (started 29 Nov). Final Studio check 6 Dec ~19:51–20:05: 70 follows, 780 lifetime views; delivery likely ended about 3 Dec. Posts list 9 Dec ~22:37: 784 lifetime views. Organic baseline 125 stays in posts[].views; paid:false kept.",
+   "f1": "PAID boost. F1 7710167159288335639 (20 Nov): posts list 9 Dec ~22:37 shows 1,807 views (1,799 in the 28 Nov read); 29 follows (28 Nov Studio read). Excluded from the organic median.",
+   "running": "No paid promotion running after the Sketch Promote (Alex decided on 6 Dec against a second Promote). The $300/month paid test starts 17 Dec."
+  },
+  "k13At72h": {
+   "views": 151,
+   "ret3s": 50,
+   "baselineRet3s": 52.5,
+   "completion": 15.9,
+   "baselineCompletion": 6.8,
+   "follows": 0,
+   "verdict": "INCONCLUSIVE",
+   "source": "TikTok Studio, 11 Dec 2026 daily routine read"
+  },
+  "organicMedian": {
+   "value": 125,
+   "posts": 21,
+   "basis": "Unpaid window posts from 17 Nov, including Sketch-to-shoe organic 125 and K16 (10 Dec), excluding F1 and the removed 4 Dec Gum heels post. Recomputed 11 Dec.",
+   "previous": "124 across 20 posts (10 Dec)"
   },
   "followOn": {
-   "date": "2026-12-04",
-   "followersAllTime": 105,
-   "views7d": "1.7K",
-   "views7dChange": "-38.6%",
-   "profileViews7d": 7,
-   "profileViews7dChange": "-84.8%",
-   "source": "TikTok Studio account, 4 Dec 2026 daily pull"
+   "date": "2026-12-11",
+   "followersAllTime": 106,
+   "source": "TikTok Studio, 11 Dec 2026 daily routine read"
   }
  }
 }
